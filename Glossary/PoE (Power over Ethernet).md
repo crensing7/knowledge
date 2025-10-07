@@ -1,0 +1,29 @@
+- Allows PSE (Power Sourcing Equipment) to provide power to PD (Powered Devices)
+- PSE 
+	- Typically a switch
+	- Sends low power signals to the device to determine how much power it needs
+	- Power policing
+		- Can be configured to prevent a PD from taking too much power
+- PD
+	- IP Phones, IP cameras, WAP
+- Standards
+	- ILP (Cisco Inline Power)
+		- Standard   : Cisco
+		- Watts      : 7
+		- Wire Pairs : 2
+	- PoE
+		- Standard   : 802.3af
+		- Watts      : 15
+		- Wire Pairs : 2
+	- PoE+
+		- Standard   : 802.3at
+		- Watts      : 30
+		- Wire Pairs : 2
+	- UPoE
+		- Standard   : 802.3bt
+		- Watts      : 60
+		- Wire Pairs : 4
+	- UPoE+
+		- Standard   : 802.3bt
+		- Watts      : 100
+		- Wire Pairs : 4

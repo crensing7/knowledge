@@ -1,0 +1,1 @@
+- Device that accesses a service available by a [[Glossary/Server]]

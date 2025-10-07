@@ -1,0 +1,20 @@
+- Data storage virtualization technology that combines multiple physical hard drives into a single logical unit
+- Levels
+	- Raid 0 - Striping
+		- Splits data evenly across multiple drives
+		- High performance, no backups
+	- Raid 1 - Mirroring
+		- Duplicates data across drives
+		- High fault tolerance, expensive
+	- Raid 5 - Striping with Parity
+		- Distributes data and parity information across at least three drives
+		- Balances speed, redundancy, and capacity
+		- Can tolerate one drive failure
+	- Raid 6 - Striping with Double Parity
+		- Two parity blocks instead of blocks
+		- Requires at least four drives
+	- Raid 10 - Mirrored Striping
+		- Combination of 1 + 0
+		- Data is striped and mirrored
+		- High speed and fault tolerant
+		- Requires at least 4 drives, only half usable

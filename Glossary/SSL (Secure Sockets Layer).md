@@ -1,0 +1,7 @@
+- Developed by Netscape in 1990s to secure web communications
+- SSL 1.0 never released publicly
+- SSL 2.0 released in 1995
+- SSL 3.0 released in 1996
+- Weaknesses
+	- Weak [[HMAC (Message Authentication Code)|MAC]] algorithms, insufficient protection against [[MITM (Man In The Middle)|MITM]] attacks
+	- [[POODLE (Padding Oracle On Downgraded Legacy Encryption)|POODLE]] 

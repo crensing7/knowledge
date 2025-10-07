@@ -1,0 +1,2 @@
+- Open-source alternative to PGP
+- Adheres to the OpenPGP standard but is available without licensing fees

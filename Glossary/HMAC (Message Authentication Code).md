@@ -1,0 +1,2 @@
+- Keyed hash function, also known as HMAC
+- Ensures integrity and authenticity

@@ -1,0 +1,12 @@
+- FAT16
+	- 1981
+	- 16-bit addressing
+	- 2 GB max partition
+- FAT32
+	- 1996
+	- 32-bit addressing
+	- 2 TB max partition
+- exFAT (Extended FAT)
+	- 2006
+	- 64-bit addressing
+	- 128 PB max partition

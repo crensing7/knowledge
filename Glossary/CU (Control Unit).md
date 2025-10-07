@@ -1,0 +1,1 @@
+- Core component of CPU that manages and directs the operations of the hardware components

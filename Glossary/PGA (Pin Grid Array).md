@@ -1,0 +1,1 @@
+- AMD: Pins on the CPU

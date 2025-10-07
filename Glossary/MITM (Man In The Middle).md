@@ -1,0 +1,7 @@
+- Occurs when an attacker intercepts and possibly alters communication between two parties without their knowledge
+- Types
+	- Fake Wi-Fi
+	- ARP Spoofing
+	- DNS Spoofing
+	- SSL Stripping
+	- Browser Injection

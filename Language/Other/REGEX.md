@@ -1,0 +1,35 @@
+- abc
+	- Match 'abc'
+- \d
+	- Match digit
+- \w
+	- Match alphanumeric
+- \s
+	- Match whitespace
+- \t
+	- Match tab
+- \n
+	- Match newline
+- \r
+	- Match carriage return
+- .
+	- Match any
+- \[abc]
+	- Match a | b | c
+- \[^abc]
+	- Don't match a | b | c
+- \[0-4a-e]
+	- Match 0 | 1 | 2 | 3 | 4
+	- Match a | b | c | d | e 
+- a{3}
+	- Match aaa
+- a*
+	- Match '' | aaaaaaaa
+- a+
+	- Match a  | aaaaaaaa
+- a?
+	- Match '' | a
+- \^abc
+	- Match line start abc
+- abc$
+	- Match line end   abc

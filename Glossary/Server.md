@@ -1,0 +1,1 @@
+- A device that provides functions or services for [[Client|clients]]

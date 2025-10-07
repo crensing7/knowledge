@@ -1,0 +1,36 @@
+- Generally refers to an enterprise's private connections that connect their offices, data centers, and other sites
+- [[VPN (Virtual Private Network)|VPN]] can be used to create private WAN connections over public networks
+- There have been many different WAN technologies over the years
+- Hub and Spoke 
+	- Single connections from each endpoint to center
+- Leased Lines
+	- Dedicated physical link between two sites
+	- Serial connections [[PPP (Point-to-Point Protocol)|PPP]], HDLC
+	- T1 : 1.544 Mbps
+	- T2 : 6.312 Mbps
+	- T3 : 44.736 Mbps
+- MPLS (Multi Protocol Label Switching)
+	- Shared infrastructure because many customer enterprises connect to and share the same infrastructure to make connections
+	- Allow [[VPN (Virtual Private Network)|VPNs]] to be created through the use of labels
+		- Layer 3
+			- CE and PE routers peer using routing protocol (OSPF)
+		- Layer 2
+			- Routers do not make peer and simply forward traffic though the network
+			- Appears as though the CE routers are directly connected and have no knowledge of the routers in between
+			- CE can directly peer with each other using routing protocol (OSPF) 
+	- Routers
+		- CE (Customer Edge)
+		- PE (Provider Edge)
+		- P (Provider Core)
+- [[DSL (Digital Subscriber Line)|DSL]]
+- [[Cable]]
+- [[VPN (Virtual Private Network)|VPN]]
+- Redundancy
+	- 1 Connection <> 1 ISP
+		- Single Homed
+	- 2 Connection <> 1 ISP
+		- Dual Homed
+	- 1 Connection <> 2 ISP
+		- Multi Homed 
+	- 2 Connection <> 2 ISP
+		- Dual Multi Homed 

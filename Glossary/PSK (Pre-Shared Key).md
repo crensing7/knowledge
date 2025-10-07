@@ -1,0 +1,5 @@
+- Simpler than [[RADIUS (Remote Authentication Dial-In User Service)|RADIUS]]
+- All devices use the same passphrase to connect
+- Weaknesses
+	- Weak password can be guessed
+	- No individual user authentication

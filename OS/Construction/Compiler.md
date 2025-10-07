@@ -1,0 +1,11 @@
+- [[gcc (GNU Compiler Compilation)|gcc]] is commonly used for [[C]]
+- Translates high-level source code into machine code that the [[CPU]] can execute
+- Unlike an [[Interpreter]], a compiler translates the entire program at once before execution
+- Cross-Compiling
+	- Runs on host machine but generates code for another machine
+	- Build
+		- Machine where we build programs
+	- Host
+		- Machine where the built programs will run
+	- Target
+		- Machine the compiler produces code for

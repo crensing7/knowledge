@@ -1,0 +1,2 @@
+- Stores frequently accessed data or [[Instruction|instructions]]
+- Acts as a buffer between faster and slower [[Process|processes]]

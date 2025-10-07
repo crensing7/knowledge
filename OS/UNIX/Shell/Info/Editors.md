@@ -1,0 +1,7 @@
+- Vim
+- Emacs
+- Nano
+- VSCode
+- Sublime
+- Atom
+- JetBrains

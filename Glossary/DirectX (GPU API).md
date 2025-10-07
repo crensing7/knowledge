@@ -1,0 +1,5 @@
+- Microsoft [[API (Application Programming Interface)|API]], designed for Windows
+- 11
+	- High-level with simplified programming for game developers
+- 12
+	- Low-level for fine-grained control and better performance

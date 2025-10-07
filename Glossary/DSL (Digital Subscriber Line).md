@@ -1,0 +1,13 @@
+- Family of technologies that provides internet access by transmitting digital data over telephone lines
+- Unlike [[Dial-Up]] it allows for simultaneous phone calls and internet usage through different frequencies
+- ADSL (Asymmetric)
+	- Most common, provides faster download speeds than upload speeds
+- SDSL (Symmetric)
+	- Offers equal upload and download speeds, used for businesses
+- VDSL (Very High Bitrate)
+	- Faster than both A and S, with speeds up to 100 Mbps over short range
+- HDSL (High Bitrate)
+	- Used for business applications requiring symmetrical speeds over longer range
+- IDSL (ISDN)
+	- Lower-speed variant that operates similar to ISDN
+- 

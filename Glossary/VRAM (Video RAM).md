@@ -1,0 +1,1 @@
+- Dedicated memory used to store textures, frame buffers, other data

@@ -1,0 +1,3 @@
+- Endpoint for sending or receiving data across a network
+- Defined by a combination of an [[IP Address (Internet Protocol Address)|IP address]] and [[TCP-UDP Ports|Port number]]
+- [[TCP (Transport Control Protocol)|TCP]] or [[UDP (User Datagram Protocol)|UDP]]

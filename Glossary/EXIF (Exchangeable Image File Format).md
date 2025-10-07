@@ -1,0 +1,6 @@
+- Standard that specifies the format for images, sound and ancillary tags
+- Metadata standard
+- File Formats
+	- JPEG
+	- TIFF
+	- WAV

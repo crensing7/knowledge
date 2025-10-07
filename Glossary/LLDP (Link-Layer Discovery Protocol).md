@@ -1,0 +1,6 @@
+- Industry standard 802.1AB, disabled by default 
+- [[Multicast Address|Multicast MAC]] : 0180.c200.000e 
+	- Interval default is 30 seconds
+	- Dead timer is 120 seconds
+	- Reinitialization delay is 2 seconds
+	- Message is not forwarded

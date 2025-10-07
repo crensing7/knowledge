@@ -1,0 +1,2 @@
+- Widely used protocol for securing email communications through encryption and [[Digital Signature|digital signatures]]
+- Uses X.509 certificates from [[PKI (Public Key Infrastructure)|PKI]]

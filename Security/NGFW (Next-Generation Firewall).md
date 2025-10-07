@@ -1,0 +1,9 @@
+- [[Firewall]] that has additional capabilities
+	- [[IPS (Intrusion Prevention System)|IPS]] features
+- Works at [[OSI Model (Open Systems Interconnection Model)#^df93b1|OSI Layer 7]]
+	- Analyzes all data in every packet
+	- Every packet must be analyzed and categorized before a security decision is determined
+- Names
+	- Application layer gateway
+	- Stateful multiplayer inspection
+	- Deep packet inspection

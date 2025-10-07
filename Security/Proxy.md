@@ -1,0 +1,14 @@
+- Sits between the users and the external network
+- May be unseen to the end user (transparent proxy)
+- Receives user requests and sends the request on their behalf
+- Useful for caching information, access control, [[URL (Uniform Resource Locator)|URL]] filtering, content scanning
+- Applications may need to know how to use the proxy
+- Examples
+	- [[NAT (Network Address Translation)|NAT]]
+	- [[HTTP (Hypertext Transfer Protocol)|HTTP]]
+	- [[SOCKS5]]
+- Types
+	- Forward
+		- Internal user > Proxy > External resource
+	- Reverse
+		- External resource > Proxy > Internal server

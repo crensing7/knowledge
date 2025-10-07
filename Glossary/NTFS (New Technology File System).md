@@ -1,0 +1,3 @@
+- 1993 (Windows)
+- Journaling, file permissions, encryption
+- 16 EB max file size

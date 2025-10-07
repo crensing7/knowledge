@@ -1,0 +1,4 @@
+- Text-based interface that allows users to interact with a computer system
+- Early computers used physical terminals to connect to mainframes
+- Modern systems use terminal emulators
+- Terminal does not process commands, it only displays text and sends user input to the [[Shell]]

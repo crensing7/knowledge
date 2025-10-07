@@ -1,0 +1,10 @@
+- Runs the build process as defined in the [[Makefile]]
+- Typically compiles the source code into binary executable or [[Library|libraries]]
+- -j\[#]
+	- Indicates how many processors to use
+- -n
+	- Preview build process
+- install
+	- Installs the binaries in the pre-specified locations
+- clean
+	- Removes stale object files

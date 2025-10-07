@@ -1,0 +1,5 @@
+- Network protocol used for remote access to computers and network devices over a command line
+- Allows users to control a remote system as if they were physically present at its terminal
+- Commands are sent in plain text
+- Very lightweight and simple but extremely insecure
+- [[TCP-UDP Ports#^5da07a|Port 23]] - [[TCP (Transport Control Protocol)|TCP]]

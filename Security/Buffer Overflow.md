@@ -1,0 +1,4 @@
+- Overwriting a buffer of memory spills into other areas
+- Developers must perform bounds checking
+- Not a simple exploit, takes time to avoid crashing things
+- Must be repeatable to be useful

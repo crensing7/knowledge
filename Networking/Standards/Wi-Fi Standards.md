@@ -1,0 +1,29 @@
+- Speeds
+	- 802.11a  : 54  Mbps / 5   Ghz
+	- 802.11b  : 11  Mbps / 2.4 Ghz
+	- 802.11g  : 54  Mbps / 2.4 Ghz
+	- 802.11n  : 600 Mbps / BOTH
+		- WIFI 4
+	    - 4x MIMO
+	- 802.11ac : 6.9 Gbps / 5 Ghz ^590af3
+		- WIFI 5
+	    - 8x DL MU-MIMO
+	- 802.11ax : 9.6 Gbps / BOTH + 6 Ghz
+		- WIFI 6
+	    - 8x DL+UL MU-MIMO
+- Additional
+	- 802.11w
+		- MFP (Management Frame Protection)
+			- Helps protect against spoofed management frames
+	- 802.11r
+		- Fast transition roaming
+		- PMK (Pairwise Master Key)
+			- Authentication is pre-calculated and does not need to be redone for each [[WAP (Wireless Access Point)|WAP]]
+	- 802.11k
+		- Assisted roaming
+		- Client can request list of known [[WAP (Wireless Access Point)|WAP]]
+	- 802.11v
+		- Network-assisted power savings
+		- DMS (Directed Multicast Service)
+			- Enables a client to request that certain multicast message be delivered as unicast messages instead
+			- Client can then ignore multicast message during sleep and save power

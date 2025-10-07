@@ -1,0 +1,12 @@
+- Set of guidelines and standards that allow multimedia devices to communicate and share digital content over a local network
+- Enables media streaming across devices using [[UPnP (Universal Plug 'n Play)|UPnP]] 
+- Has been replaced with Plex, ChromeCast, AirPlay
+- Components
+	- [[Glossary/Server]]
+		- Stores and shared media
+	- [[Client|Player]]
+		- Finds and plays content
+	- Renderer
+		- Plays content but requires an external controller
+	- Controller
+		- Finds content on a server and sends to renderer

@@ -1,0 +1,5 @@
+- Any device in a network that has a unique [[IP Address (Internet Protocol Address)|IP Address]] and can send or receive data
+- Examples
+	- [[Client]]
+	- [[Glossary/Server]]
+	- [[Router]]

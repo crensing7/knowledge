@@ -1,0 +1,15 @@
+- Collection of precompiled code that developers can use to build software applications
+- Provides reusable functions and tools to simplify programming tasks
+- Types
+	- Static
+		- Linked directly into an application at compile time
+	- DLL ^d60523
+		- Windows version of SO
+		- Contains compiled code that can be shared by multiple programs at runtime
+		- Help add modularity code, improve efficiency, reduce memory usage
+		- Allow programs to call functions stored externally instead of embedding all functionality within their own executable
+	- SO
+		- Linux equivalent of DLL
+		- Contains compiled code that can be shared by multiple programs at runtime
+		- Help add modularity code, improve efficiency, reduce memory usage
+		- Allow programs to call functions stored externally instead of embedding all functionality within their own executable

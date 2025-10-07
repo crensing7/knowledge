@@ -1,0 +1,2 @@
+- Browser security flaws that all information to be taken from one site to another
+- One of the most common web application vulnerabilities

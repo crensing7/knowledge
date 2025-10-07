@@ -1,0 +1,9 @@
+- Digital or Analog
+- Versions
+	- DVI-A : Analog
+	- DVI-D : Digital
+	- DVI-I : Both
+- Link
+	- Single : 1920x1080 at 60hz
+	- Dual   : 1920x1080 at 120hz
+	- Dual   : 2560x1440 at 60hz

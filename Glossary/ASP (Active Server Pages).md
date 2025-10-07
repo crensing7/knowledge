@@ -1,0 +1,1 @@
+- Server-side language that allows developers to create dynamic web pages by embedding code within HTML

@@ -1,0 +1,7 @@
+- Standard C library for most Linux distributions
+- Provides standard [[API (Application Programming Interface)|API]] for system calls and basic functionalities
+	- File I/O
+	- Memory allocation
+	- Process management
+	- Threading
+	- Networking

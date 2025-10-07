@@ -1,0 +1,5 @@
+- Have fewer network interfaces that [[Switch|switches]]
+- Are used to provide connectivity between [[LAN (Local Area Network)|LANs]]
+- Used to send data over the internet
+- [[Broadcast Address|Broadcasts]] are kept within LAN
+- Store [[Routing|routes]] within a routing table

@@ -1,0 +1,1 @@
+- Network protocol used to relay traffic between peers when direct communication is blocked by [[NAT (Network Address Translation)|NAT]] or [[Firewall|firewall]]

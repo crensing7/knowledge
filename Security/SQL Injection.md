@@ -1,0 +1,2 @@
+- Puts malicious request into [[SQL (Structured Query Language)|SQL]]
+- Syntax bullshit that returns extra results beyond what was intended

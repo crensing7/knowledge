@@ -1,0 +1,1 @@
+- Bundle of software, metadata, and dependencies distributed in a format that can be installed by a package manager

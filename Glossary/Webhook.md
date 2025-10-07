@@ -1,0 +1,3 @@
+- User-defined [[HTTP (Hypertext Transfer Protocol)|HTTP]] callback
+	- When an event happens in one system, it sends a [[HTTP (Hypertext Transfer Protocol)#^e66124|POST]] to a [[URL (Uniform Resource Locator)|URL]] with data about the event
+- Reverse [[API (Application Programming Interface)|API]]

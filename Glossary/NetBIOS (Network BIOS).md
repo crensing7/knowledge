@@ -1,0 +1,12 @@
+- Older networking protocol that provides communication and name resolution services for devices on a [[LAN (Local Area Network)|LAN]]
+- Allows communication without [[IP Address (Internet Protocol Address)|IP addresses]]
+- Enables device-to-device communication in a [[LAN (Local Area Network)|LAN]]
+- Supports file and printer sharing
+- Works with [[SMB (Server Message Block)|SMB]]
+- Uses [[Broadcast Address|broadcast]] and unicast
+- Name Service
+	- [[TCP-UDP Ports#^b267e9|Port 137]]-[[UDP (User Datagram Protocol)|UDP]]
+- Datagram Service
+	- [[TCP-UDP Ports#^b9796d|Port 138]]-[[UDP (User Datagram Protocol)|UDP]]
+- Session Service
+	- [[TCP-UDP Ports#^79f38a|Port 139]]-[[TCP (Transport Control Protocol)|TCP]]

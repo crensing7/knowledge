@@ -1,0 +1,9 @@
+- Standard for connecting storage devices
+- Supports connecting multiple devices to a single bus
+- Speeds
+	- 1        : 5    MB/s
+	- Fast     : 10   MB/s
+	- Ultra    : 20   MB/s
+	- Ultra2   : 40   MB/s
+	- Ultra160 : 160  MB/s
+	- Ultra320 : 320  MB/s

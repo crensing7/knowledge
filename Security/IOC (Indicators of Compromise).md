@@ -1,0 +1,13 @@
+- Unusual amount of network traffic
+- Change to file hash values
+- Irregular international traffic
+- Changes to DNS data
+- Uncommon login patterns
+- Spikes of read requests to certain files
+- Concurrent session usage
+- Blocked updates
+- Resource consumption
+- Resource inaccessibility
+- Out-of-cycle logging
+- Missing logs
+- Classified data publication

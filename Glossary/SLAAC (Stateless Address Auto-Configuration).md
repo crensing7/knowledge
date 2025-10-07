@@ -1,0 +1,1 @@
+- Hosts use [[NDP (Neighbor Discovery Protocol)#^24eea8|NDP RS/RA]] messages to learn the [[IP Address (Internet Protocol Address)#^978817|IPv6]] prefix of the local link and then automatically generate an address

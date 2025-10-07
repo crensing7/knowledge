@@ -1,0 +1,14 @@
+- Cisco proprietary protocol that allows a [[WLC (Wireless LAN Controller)|WLC]] to manage multiple [[WAP (Wireless Access Point)#^a71dca|Lightweight WAP]] across the network
+- Older than [[CAPWAP (Control and Provisioning of WAP)|CAPWAP]]
+- Manage configuration
+- Handle firmware updates
+- Control which SSID are active
+- Monitor and manage traffic
+- Supports authentication, doesn't fully encrypt
+- Creates two tunnels
+	- Control
+		- Management traffic
+		- [[TCP-UDP Ports#^eb413d|Port 12222]] - [[UDP (User Datagram Protocol)|UDP]]
+	- Data
+		- Client traffic
+		- [[TCP-UDP Ports#^1c38ea|Port 12223]] - [[UDP (User Datagram Protocol)|UDP]]

@@ -1,0 +1,20 @@
+- Allows user to run multiple OS on a single physical server
+- Each instance is called VM (Virtual Machine)
+- Hypervisor manages the VMs
+	- Type 1 : Run directly on top of the hardware
+	- Type 2 : Run as a program inside another operating system
+- Usage
+	- Partitioning
+		- Run multiple operating systems on one physical machine
+		- Divide system resources between virtual machines
+	- Isolation
+		- Provide fault and security isolation at the hardware level
+		- Preserve performance with advanced resource controls
+	- Encapsulation
+		- Save the entire state of a virtual machine to file system
+		- Move and copy virtual machines as easily as moving and copying files
+	- Independence
+		- Provision or migrate any virtual machine to any physical server
+- Networking
+	- Connected to each other and external network through a virtual switch on the hypervisor
+	- Virtual switch connects to physical NIC of host server

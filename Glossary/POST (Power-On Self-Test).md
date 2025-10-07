@@ -1,0 +1,4 @@
+- CPU initialization
+- RAM connection and integrity
+- Peripheral detection
+- Storage Device check

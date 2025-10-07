@@ -1,0 +1,4 @@
+- Smallest unit of execution within a [[Process|process]]
+- Represents a sequence of [[Instruction|instructions]] that a [[CPU]] can execute independently
+- A [[Process|process]] can have one or more threads
+	- Share heap memory, global variables, open files

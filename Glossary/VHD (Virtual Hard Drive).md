@@ -1,0 +1,2 @@
+- Used to represent a virtual machine's [[HDD (Hard Disk Drive)|hard drive]] 
+- Can contain an entire [[Operating Systems/WINDOWS/File System|File System]] and is used by [[Virtualization]] [[Software]]

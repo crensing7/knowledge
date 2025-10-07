@@ -1,0 +1,20 @@
+- Network protocol used to synchronize the clocks of computers
+- Crucial for network security, logging, coordination across systems
+- Single device may be client and server for NTP
+- Single client can sync to multiple servers
+- Reference clock
+	- Extremely accurate clock that other servers pull the time information from
+- Stratum
+	- Distance of a server from the original reference clock
+	- Maximum of 15 hops
+	- Devices at the same stratum may sync with each other
+	- Primary Server
+		- Stratum 1
+	- Secondary Server
+		- All others
+- [[TCP-UDP Ports#^30ce90|Port 123]] - [[UDP (User Datagram Protocol)|UDP]]
+- Modes
+	- Client
+	- Server
+	- Symmetric Active Mode
+		- Syncs with other stratum of the same level

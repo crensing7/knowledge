@@ -1,0 +1,5 @@
+- [[IPC (Inter-Process Communication)|IPC]] system that lets different programs on the system talk to each other
+- Session Bus
+	- For user apps and GUI interactions
+- System Bus
+	- For system-wide services and daemons

@@ -1,0 +1,4 @@
+- Add code into the memory of an existing process
+- Get access to the same rights and permissions
+- Perform privilege escalation
+- Inject a path to a malicious [[DLL (Dynamic Linked Library)|DLL]]

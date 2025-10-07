@@ -1,0 +1,15 @@
+- Largest size in bytes of data  that can be transmitted over a network link without fragmentation
+- Includes payload but excludes headers
+- If data exceeds MTU it may be fragmented or dropped based on config
+- [[IP Address (Internet Protocol Address)#^978817|IPv6]] does not allow fragmentation by routers, uses [[PMTUD (Path MTU Discovery)|PMTUD]]
+- Larger
+	- More efficient
+	- More loss
+- Smaller
+	- Less efficient
+	- Less loss
+- Sizes
+	- Standard
+		- 1500
+	- Jumbo
+		- 9000

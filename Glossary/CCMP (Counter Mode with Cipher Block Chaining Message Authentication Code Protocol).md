@@ -1,0 +1,8 @@
+- [[WPA2 (Wi-Fi Protected Access 2)|WPA2]]
+- [[AES (Advanced Encryption Standard)|AES]]
+- Message is divided into fixed-size blocks
+- Each block is encrypted using CBC mode
+	- First block is XOR with IV
+	- Each subsequent block if XOR with the previous block
+	- Final encrypted block is the MAC
+- Receiver computes the MAC and compares with the received MAC to check if the message was altered

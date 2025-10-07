@@ -1,0 +1,9 @@
+- User awareness programs
+	- Designed to make employees aware of potential security threats and risks
+	- Company might send out fake phishing email to see if any employees click on the bad link, and then send inform those employees of that mistake
+- User training programs
+	- More formal that user awareness programs
+	- Dedicated training sessions which educate users on the corporate policies, how to create strong passwords, how to avoid potential threats
+- Physical access control
+	- Protects equipment and data from potential attackers by only allowing authorized users into protected areas such as network closets or data center floors
+	- Multifactor locks can protect access to restricted areas

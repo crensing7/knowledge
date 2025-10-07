@@ -1,0 +1,6 @@
+- Set of rules that allows different software applications to communicate
+- Acts as a bridge between two systems
+- Simplified interface to access complex systems
+- In [[SDN (Software Defined Networking)|SDN]], used to communicate between both the NBI and SBI
+	- NBI uses [[REST (Representational State Transfer)|REST]]
+	- SBI uses NETCONF or RESTCONF

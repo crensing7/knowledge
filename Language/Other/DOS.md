@@ -1,0 +1,342 @@
+## Basic
+- cls
+    - Clear screen
+- refreshenv (choco)
+    - Refresh environment variables
+- exit
+    - Exit terminal
+- /[flag]
+    - Add arguments and options to commands
+- [command] /?
+    - Provides help information about command
+- help [command]
+    - Provides help information about command
+- shutdown
+    - /s
+        - Shutdown
+    - /r
+        - Restart
+    - /t [seconds]
+        - Wait
+    - /a
+        - Abort shutdown
+## Files 
+- cd
+    - Change directory
+- dir [path] [string]
+    - List directories
+    - /a
+        - Lists hidden files
+    - /b
+        - Lists only filenames
+- md (mkdir)
+    - Make dir
+- rd (rmdir)
+    - Remove dir
+    - /s
+        - Remove subdirectories
+- move
+    - Move files
+- ren
+    - Rename files
+- copy [old] [new]
+    - Copy files
+    - /v
+        - Verify files are written correctly
+- xcopy [old] [new]
+    - Copies entire folders
+    - /s
+        - Subdirectories
+- robocopy
+    - Extensive features for copying files
+- del
+    - Delete files    
+- echo > [file] 
+    - Create empty file
+- find ["string"] [file]
+    - Finds strings in files
+    - /i
+        - Ignore case
+    - /r
+        - Recursive search
+    - /v
+        - Reverse search
+    - /n
+        - Line numbers
+- findstr ["string"] 
+    - Grep replacement, takes standard input
+    - /i
+        - Ignore case
+    - /s
+        - Recursive
+    - /v
+        - Reverse search
+    - /n
+        - Line numbers
+    - /r
+        - Regex
+## Editing
+- type
+    - Prints contents of a file
+- attrib
+    - Change file attributes
+## System
+- systeminfo
+    - Display system information
+- hostname
+    - Display the computer's hostname
+- winver
+    - Prints current Windows version information
+## WMIC (Windows Management Instrumentation Command-line)
+- [flags]
+    - /value
+        - Returns value
+    - /format:
+        - List
+        - Table
+        - CSV
+    - /all 
+- get
+    - baseboard
+        - Motherboard information
+    - cpu
+        - CPU informaiton
+    - path win32_videocontroller
+        - GPU information
+    - memorychip
+        - RAM information
+    - diskdrive
+        - HDD/SSD drive information
+    - logicaldisk
+        - Logical disk drive information
+    - nic
+        - Network Adapter information
+    - product
+        - Software information
+    - bios
+        - BIOS information
+    - bootconfig
+        - Boot configuration information
+## Management
+- tasklist
+    - List currently running processes
+- taskkill
+    - Terminate running process
+- reg
+    - Registry editor
+- sc [option] [service] 
+    - start
+        - Start service
+    - stop
+        - Stop service
+    - pause
+        - Pause service
+    - query
+        - Return status of service
+    - config
+        - Configure service
+    - create
+        - Make new service
+    - delete
+        - Delete service
+- gpupdate /target:\[computer/user] /force
+    - Force a Group Policy Update
+- gpresult
+    - Verify policy settings for a computer or user
+## Networking
+- ipconfig
+    - Prints network information
+	- /all
+		- Prints all information
+	- /displaydns
+		- Shows dns cache information
+	- /flushdns
+		- Remove all entries in the [[DNS (Domain Name System)|DNS]] cache
+	- /release
+		- Remove [[IP Address (Internet Protocol Address)|IP]] address gained from [[DHCP (Dynamic Host Configuration Protocol)|DHCP]]
+	- /renew
+		- Attempts to get [[IP Address (Internet Protocol Address)|IP]] address from [[DHCP (Dynamic Host Configuration Protocol)|DHCP]] 
+- ping
+    - Test reachability of end host 
+    - Uses ICMP packets
+- tracert
+    - Determine the route a packet takes to a destination
+    - Uses ICMP TTL (Time to Live) referring to hops 
+    - /d
+        - Disable name resolution
+- pathping
+    - Combine ping and traceroute
+    - /n
+        - Do not resolve names 
+- netstat
+    - Display network statistics
+    - /a
+        - Show all active connections
+    - /b
+        - Show binaries for connections
+    - /n
+        - Numerical form 
+- nslookup
+    - Lookup information from DNS servers
+- net
+    - share
+        - Managed shared resources
+    - session
+        - List sessions on the current computer
+    - statistics
+        - Shows network statistics for the local computer
+    - computer
+        - Add or remove computers from a domain
+    - view
+        - \\servername
+        - /workgroup:[name]
+        - View resources being shared on a computer
+    - use [drive] [path]
+        - Connect to shared resource
+        - Display information about computer connections
+    - user
+        - View user account information and reset passwords
+        - [username] [password] /add
+            - Adds a user
+    - localgroup
+        - Changes group membership
+        - [group] [user] /add
+            - Add user to group 
+    - start
+        - Start a service
+    - stop
+        - Stop a service
+    - pause
+        - Pause a service
+    - continue
+        - Resume a service
+## Storage
+- mountvol
+    - Manages volume mount points
+- format
+    - Format a disk or partition
+- fsutil
+    - Various functions for working with volumes and drives
+    - volume
+        - diskfree
+            - Display volume information
+        - mount
+            - Mounts volume
+    - hardlink create
+        - Creates a hard link between files
+- diskpart
+    - Disk partitioning utility
+    - list disk
+        - Display all the disks on the system
+    - select disk [number]
+        - Selects a specific disk to perform operations on
+    - list volume
+        - Display all volumes on the system
+    - select volume [number]
+        - Selects a specific volume to perform operations on
+    - create partition [name]
+        - Creates a new partition on the selected disk
+    - format 
+        - Formats the selected partition
+    - assign
+        - Assigns drive letter to partition
+    - remove
+        - Removes drive letter from partition
+- sfc (System File Checker)
+    - Scans and repairs corrupted system files on the computer
+    - /scannow
+        - Scans all protected system files and replaces corrupted files with a cached copy
+    - /verifyonly
+        - Scans the integrity of all protected systems but no repairs
+    - /scanfile=[path]
+        - Only scan specific file
+    - /verifyfile=[path]
+        - Only verify specific file
+- chkdsk
+    - Checks the file system and metadata for logical and physical errors
+    - /r
+        - Locates bad sectors and recovers readable information
+        - Physical errors
+    - /f
+        - Logical errors 
+    - /x
+        - Forces volume to dismount if necessary
+    - /v
+        - Displays full path and name of every file on the disk
+    - /i
+        - Less vigorous check
+    - /c
+        - Skips checking of cycles within the folder structure
+    - /b
+        - Re-evaluates bad-clusters
+    - /scan
+        - Scans the volume without attempting to repair
+    - /spotfix
+        - Performs spot fixing on the volume
+### dism.exe
+- Location
+    - /online
+        - Current OS
+    - /image
+        - Specify offline image
+    - /wimfile
+        - Specify offline image
+- Cleanup
+    - /cleanup-image
+        - /checkhealth
+            - Check if a image has been flagged as corrupted
+        - /scanhealth
+            - More detailed scan for corruption
+        - /restorehealth
+            - Scans the image for corruption and attempts to repair the issues
+        - /analyzecomponentstore
+            - Analyzes the size of WinSxS folder and determines whether cleanup is needed
+        - /startcomponentcleanup
+            - Cleans up the WinSxS folder by removing older versions that have been replaced
+        - /resetbase
+            - Removes all older versions of every component in the component store
+            - Cannot uninstall any updates that were installed before running this command
+        - /revertpendingactions
+            - Reverts any pending actions allowing the system to recover from failed updates
+- Mounting
+    - /mount-wim /wimfile:[source] /index:[index] /mountdir:[destination]
+        - Mounts a Windows image file to a specified directory 
+    - /unmount-wim /mountdir:[source]
+        - /commit
+            - Save changes
+        - /discard
+            - Discard changes
+    - /capture-image /imagefile:[destination] /capturedir:[source] /name:[name]
+        - Creates a Windows image file from a source to be used for deployment
+    - /apply-image /imagefile:[source] /index:[index] /applydir:[destination]
+- Features
+    - /get-features
+        - List features
+    - /get-packages
+        - List packages
+    - /get-drivers
+        - List drivers
+    - /enable-feature
+        - Enable feature
+    - /disable-feature
+        - Disable feature
+    - /add-package
+        - Adds package
+    - /remove-package
+        - Remove package
+    - /add-driver
+        - Adds driver
+    - /remove-driver
+        - Remove driver
+
+
+
+
+
+
+
+
+
+
+
+

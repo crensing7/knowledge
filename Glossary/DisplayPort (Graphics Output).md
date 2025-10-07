@@ -1,0 +1,7 @@
+- Digital
+- Video and Audio
+- Versions
+	- 1.2 : 4K at 60hz
+	- 1.4 : 8K at 60hz
+	- 2.0 : 16K at 60hz
+	- 2.0 : 8K at 240hz

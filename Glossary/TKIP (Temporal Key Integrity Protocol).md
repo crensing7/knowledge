@@ -1,0 +1,8 @@
+- [[WPA (Wi-Fi Protected Access)|WPA]]
+- Provides temporary solution to WEP until new hardware could be created
+- [[MIC (Message Integrity Check)|MIC]] used to protect the integrity of messages
+	- Includes sender [[MAC Address (Media Access Control Address)|MAC]] address
+	- Timestamp added
+- Key mixing algorithm is used to create a unique key for every frame
+- IV is doubled
+- TKIP sequence number used to keep track of frames sent from each source address

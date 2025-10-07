@@ -1,0 +1,8 @@
+- Cisco proprietary, enabled by default
+- [[Multicast Address|Multicast MAC]] : 0100.0ccc.cccc
+	- Interval default is 60 seconds
+	- Dead timer is 180 seconds
+	- Message is not forwarded
+- Versions
+	- 1 : Legacy
+	- 2 : Used now by default

@@ -1,0 +1,12 @@
+- Cisco proprietary
+- Load balances among multiple [[Router|Routers]] within a single [[Subnet]]
+- AVG (Active Virtual Gateway)
+	- One chosen per subnet
+	- May be an AVF
+- AVF (Active Virtual Forwarders)
+	- Up to four are assigned by the AVG
+	- Act as the default gateway for a portion of the hosts in the subnet 
+- [[Multicast Address]] : 224.0.0.102
+- Virtual MAC : 0007.b400.xxyy
+	- x = GLBP group
+	- y = AVF number

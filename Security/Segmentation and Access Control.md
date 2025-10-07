@@ -1,0 +1,6 @@
+- Physical, logical, virtual
+	- [[VLAN (Virtual LAN)|VLAN]], [[Subnet]]
+- Mandated for compliance
+- Users should not talk to databases
+- [[ACL (Access Control List)|ACL]]
+- Allow/Deny

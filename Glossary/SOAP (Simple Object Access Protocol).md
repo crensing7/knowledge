@@ -1,0 +1,3 @@
+- Messaging protocol used for exchanging structured data between applications over a network
+- Protocol-independent, [[XML (Extended Markup Language)|XML]] based
+- Strong security, built-in error handling, strict message format

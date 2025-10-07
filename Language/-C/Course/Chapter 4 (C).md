@@ -1,0 +1,10 @@
+- Functions cannot be declared inside another function
+- External linkage
+	- All references to variable or function are the same
+- Variable types
+	- External 
+		- Globally accessible
+		- Used to reduce arguments and return values
+	- Static
+		- File accessible
+	- [[Register]]

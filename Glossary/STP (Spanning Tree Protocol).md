@@ -1,0 +1,179 @@
+- [[OSI Model (Open Systems Interconnection Model)#^07bd7e|Layer 2]] protocol 802.1D used in Ethernet networks to prevent loops in a redundant switch topology
+- By selecting which ports are forwarding and blocking, STP creates a single path between each host in the network
+- PVST+ Destination MAC
+	- 01:00:0c:cc:cc:cd
+- STP   Destination MAC
+	- 01:80:c2:00:00:00 
+- Broadcast Storm
+	- When broadcast frames are sent around the network indefinitely due to looped network topology
+- BPDU (Bridge Protocol Data Units)
+	- Switches only forward BPDU from designated ports
+	- Bridge ID
+		- Used to elect a root bridge for the network
+		- Bridge Priority
+			- 4 bits
+			- 16 bits when combined with VLAN ID
+			- Default is 32768
+			- Smallest increment is 4096 because that is the smallest bit in the field
+		- [[VLAN (Virtual LAN)|VLAN]] ID
+			- 12 bits
+			- VLAN number of the interface
+		- [[MAC Address (Media Access Control Address)|MAC address]]
+			- 48 bits
+- Root Bridge
+	- Switch with the lowest Bridge ID
+	- All switches assume they are the root when powered on until receiving other information
+	- Once topology converges only the root bridge will send BPDUs
+- Root Port
+	- Add all port costs between switch and root bridge
+	- Hubs do not count
+	- Costs
+		- 10  Mbps : 100
+		- 100 Mbps : 19
+		- 1   Gbps : 4
+		- 10  Gbps : 2
+- Logic
+	- Root bridge has all designated ports
+	- Root always connected to designated port 
+	- Every switch must have root port
+	- Every collision domain has a single STP designated port
+- Operation
+	- Root bridge election
+		- Lowest Bridge ID
+	- Root port election
+		- Lowest root cost
+		- Lowest neighbor Bridge ID
+		- Lowest neighbor port ID 
+	- Designated port election
+		- Lowest root cost
+		- Lowest Bridge ID
+	- Blocking port election
+		- All other ports in collision domain
+- Port States
+	- Blocking
+		- Non-designated ports
+		- Does not send or receive network traffic
+		- Receives, does not forward BPDU
+		- Does not learn [[MAC Address (Media Access Control Address)|MAC addresses]]
+	- Listening
+		- Root, designated ports
+		- Does not send or receive network traffic
+		- Receives and forwards BDPU
+		- Does not learn [[MAC Address (Media Access Control Address)|MAC addresses]] 
+		- 15 seconds default, determined by Forward Delay timer
+	- Learning
+		- Root, designated ports
+		- Does not send or receive network traffic
+		- Receives and forwards BDPU
+		- Learns [[MAC Address (Media Access Control Address)|MAC addresses]]
+		- 15 seconds default, determined by Forward Delay timer
+	- Forwarding
+		- Root, designated ports
+		- Sends and receives network traffic
+		- Receives and forwards BDPU
+		- Learns [[MAC Address (Media Access Control Address)|MAC addresses]]
+- Timers
+	- Timers on root bridge determine timers for the rest of the network
+	- Hello
+		- 2 sec
+		- How often the root bridge sends Hello BPDU
+	- Forward Delay
+		- 15 sec
+		- How long switch stays in listening and learning states
+	- Max Age
+		- 20 sec
+		- How long an interface will wait after ceasing to receive Hello BPDU to change STP topology
+- Frame
+	- Protocol Identifier
+		- 0x0000
+	- Version Identifier
+		- 0 : STP
+		- 2 : RSTP
+	- BPDU Type
+		- 0x00 : Configuration
+		- 0x02 : R/MSTP
+	- Flags
+		- STP
+			- Only first and last bit
+		- RSTP
+			- All 8 bits
+	- Root Identifier
+		- Root Priority
+			- Priority
+		- Root System ID Ext
+			- [[VLAN (Virtual LAN)|VLAN]] ID
+		- Root System ID 
+			- [[MAC Address (Media Access Control Address)|MAC address]]
+	- Root Cost
+	- Bridge Identifier
+		- Bridge Priority
+			- Priority
+		- Bridge System ID Ext
+			- [[VLAN (Virtual LAN)|VLAN]] ID
+		- Bridge System ID 
+			- [[MAC Address (Media Access Control Address)|MAC address]]
+	- Port Identifier
+		- Port which sent to BPDU
+	- Message Age
+		- TTL
+	- Max Age
+	- Hello Time
+	- Forward Delay
+- Toolkit
+	- Portfast
+		- Enabled on interfaces connected to end hosts
+		- Skips 30 second delay to enable forwarding on the port
+		- Only works when interface is in non-trunking mode
+		- If interface receives BPDU it will remove portfast
+	- BPDU Guard
+		- Prevents issues from portfast being connected to switch instead of end host
+		- If a portfast interface receives a BPDU it changes state 
+		- ErrDisable State
+			- Interface will be disabled until manually reset through the CLI
+		- ErrDisable Recovery
+			- Ports will automatically be re-enabled after timeout period
+			- Default is 300 seconds
+	- BPDU Filter
+		- Prevents interface from sending or processing received BPDUs
+	- Root Guard
+		- Interface will ignore superior BPDU and interface changes state
+		- Root Inconsistent State
+			- Port will not forward or receive frames 
+		- Issue must be resolved to re-enable port
+	- Loop Guard
+		- If interface stops receiving BPDUs, it will not start forwarding and will change state
+		- Should be enabled on root and non-designated ports
+		- Loop Inconsistent State
+			- Port will not forward or receive frames
+		- Unidirectional link
+			- [[OSI Model (Open Systems Interconnection Model)#^4960d4|Layer 1]] issue that caused traffic to only flow in one direction
+- Load-Balancing
+	- Configuring different root bridge for each [[VLAN (Virtual LAN)|VLAN]] to separate traffic
+- Versions
+	- Industry Standards
+		- 802.1D (Spanning Tree Protocol)
+			- Original
+			- All [[VLAN (Virtual LAN)|VLANs]] share one STP instance
+			- Cannot load balance
+		- 802.1W (Rapid STP)
+			- Much faster at converging than 802.1D
+			- All [[VLAN (Virtual LAN)|VLANs]] share one STP instance
+			- Cannot load balance
+		- 802.1S (Multiple STP)
+			- Groups [[VLAN (Virtual LAN)|VLANs]] into instances that can be assigned primary or secondary
+			- Faster than Rapid PVST+
+	- Cisco Versions
+		- PVST+ (Per-Vlan Spanning Tree)
+			- Cisco 802.1D
+			- Each [[VLAN (Virtual LAN)|VLAN]] has its own instance
+			- Can load balance
+		- Rapid PVST+
+			- Cisco 802.1W
+			- Each [[VLAN (Virtual LAN)|VLAN]] has its own instance
+			- Can load balance
+
+
+
+
+
+

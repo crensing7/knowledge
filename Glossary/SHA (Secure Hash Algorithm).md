@@ -1,0 +1,10 @@
+- SHA 1
+	- Hash Length: 160-bit
+	- Deprecated, broken collisions
+- SHA 2
+	- Hash Length: 256, 512-bit
+	- Secure, Most Used
+- SHA 3
+	- Hash Length: 256, 512-bit
+	- New algorithm 
+- 

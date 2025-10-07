@@ -1,0 +1,34 @@
+- High availability
+	- Redundancy doesn't always mean always available
+	- Higher costs for more resources
+- Server clustering
+	- Combines servers
+	- Increase capacity and availability
+	- Servers are all aware of each other
+- Load balancing
+	- Combines servers
+	- Balancer communicates with the servers and they do not know about each other
+- Site resiliency
+	- Recovery site preparation
+		- Site type
+		- Geographic separation
+	- Disaster is called
+	- Problem is addressed
+	- Revert to primary location
+	- Recovery sites
+		- Hot site
+			- Exact replica
+			- Stocked with hardware
+			- Constantly updated
+		- Cold site
+			- No hardware
+			- No data
+			- No people
+		- Warm site
+			- In between Hot and Cold
+- Platform diversity
+	- Use different operating systems for different purposes
+- Multi-cloud systems
+	- Use different cloud providers 
+- COOP (Continuity of Operations Planning)
+	- Fall back method that does not rely on technology to achieve goal and provide service

@@ -1,0 +1,39 @@
+- Twisted Cable
+	- 10BASE-T
+		- 802.3i
+		- Speed  : 10 Mbps
+		- Length : 100m
+		- 2 Pairs
+	- 100BASE-T
+		- 802.3u
+		- Speed  : 100 Mbps
+		- Length : 100m
+		- 2 Pairs
+	- 1000BASE-T
+		- 802.3ab
+		- Speed  : 1 Gbps 
+		- Length : 100m
+		- 4 Pairs
+	- 10GBASE-T
+		- 802.3an
+		- Speed  : 10 Gbps
+		- Length : 100m
+		- 4 Pairs
+- Fiber
+	- 1000BASE-LX
+		- 802.3z
+		- Speed  : 1 Gbps
+		- Length : Multi 550m, Single 5km
+	- 10GBASE-SR
+		- 802.3ae
+		- Speed  : 10 Gbps
+		- Length : Multi 400m
+	- 10GBASE-LR
+		- 802.3ae
+		- Speed  : 10 Gbps
+		- Length : Single 10km
+	- 10GBASE-ER
+		- 802.3ae
+		- Speed  : 10 Gbps
+		- Length : Single 30km
+- [[PoE (Power over Ethernet)|PoE]] 

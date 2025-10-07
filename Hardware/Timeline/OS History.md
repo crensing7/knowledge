@@ -1,0 +1,97 @@
+## Operating Systems
+- (1945) ENIAC 
+	- Electronic Numerical Integrator and Computer
+- (1951) UNIVAC 
+	- Universal Automatic Computer
+- (1957) FMS 
+	- Fortran Monitor System
+- (1965) Multics 
+	- Multiplexed Information and Computing Service
+- (1969) UNIX 
+	- Uniplexed Information and Computing Service
+- (1971) MS-DOS 
+	- Microsoft Disk Operating System
+- (1984) Macintosh 
+- (1985) Windows 
+- (1991) LINUX 
+## Windows
+- (1985) Windows 1.0
+    - First attempt at graphical user interface
+    - Basic programs like Paint, Notepad, simple word processor
+- (1987) Windows 2.0
+    - Better graphics
+    - Support for expanded memory
+- (1990) Windows 3.0
+    - **Significant milestone**
+    - Enhanced performance
+    - Better graphics
+    - Program Manager, File Manager
+- (1995) Windows 95
+    - **Major release**
+    - Start Menu, Taskbar, Windows Explorer
+    - Native support for long filenames, Plug and Play hardware installation
+- (1998) Windows 98
+    - Version added features like Internet Explorer, Windows Update
+    - USB support
+- (2000) Windows Millenium Edition
+    - Introduced features like System Restore, Windows Movie Maker
+    - Had major issues with stability and compatibility
+- (2000) Windows 2000
+    - Merged the consumer and business version of Windows into one product
+    - Improved stability, security, support for new technologies
+    - Moved away from MS-DOS to Windows NT, the new Windows kernel
+- (2001) Windows XP
+    - **GODLIKE**
+    - Introduced features like Windows Firewall, Remote Desktop
+- (2006) Windows Vista
+    - Redesigned interface with the Aero visual style
+    - Enhanced security with UAC
+    - Improved search funtionality
+    - Performance and compatibility issues
+- (2009) Windows 7
+    - Improved performance, stability, compatibility
+    - Features like Libraries, Aero Snap, enhanced touch support
+- (2012) Windows 8
+    - **Biggest fucking mistake the company ever made**
+    - Got rid of the start menu and turned the goddamn computer into a tablet
+    - I cannot fathom how they thought this would be a good idea
+    - Literally just open and immediately go to desktop don't ever use the fucking tablet mode
+- (2013) Windows 8.1
+    - Everyone got so fucking mad that they patched shit
+    - ALLOWED BOOTING STRAIGHT TO DESKTOP
+        - HOW IS THIS EVEN SOMETHING THAT NEEDED TO BE ADDED
+- (2015) Windows 10
+    - **Major Release**
+    - Unified Windows ecosystem
+    - MOTHERFUCKING CORTANA I WANNA KILL MYSELF
+        - SELECTING 'DONT INSTALL' ON BOOT STILL INSTALLS IT
+            - READ THE ABOVE SENTENCE AGAIN
+            - HOLY FUCK
+    - Also added Microsoft Edge, Windows Store
+    - Literally just go back to Windows 7 on god no cap in the stew chillin w my homies
+- (2021) Windows 11
+    - THERE IS A GODDAMN PROGRAM THAT SCREENSHOTS THE MONITOR EVERY 10 SECONDS
+    - WE ARE LITERALLY IN COMMUNIST CHINA
+    - THIS HAS BEEN WRITTEN ABOUT IN NOVELS BEFORE I WAS BORN
+## Apple
+- (2001) Mac OS X Cheetah
+- (2002) Mac OS X Puma
+- (2003) Mac OS X Jaguar
+- (2004) Mac OS X Panther
+- (2005) Mac OS X Tiger
+- (2007) Mac OS X Leopard
+- (2009) Mac OS X Snow Leopard
+- (2011) OS X Lion
+- (2012) OS X Mountain Lion
+- (2013) OS X Mavericks
+- (2014) OS X Yosemite 
+- (2015) OS X El Capitan
+- (2016) macOS Sierra
+- (2017) macOS High Sierra
+- (2018) macOS Mojave
+- (2019) macOS Catalina
+- (2020) macOS Big Sur 
+- (2021) macOS Monterey
+- (2022) macOS Ventura
+- (2023) macOS Sonoma
+- (2024) macOS Sequioa

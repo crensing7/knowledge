@@ -1,0 +1,3 @@
+- ISP that delivers internet access wirelessly instead of using traditional wired infrastructure
+- Alternative to [[Fiber]], [[Cable]], [[DSL (Digital Subscriber Line)|DSL]]
+- Main connection uses one of the above methods, but then transmits the signal wirelessly to customer receiving devices

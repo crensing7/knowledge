@@ -1,0 +1,38 @@
+- Protocol that translate human-readable [[Domain|domain]] names into [[IP Address (Internet Protocol Address)|IP addresses]]
+- Standard queries use [[UDP (User Datagram Protocol)|UDP]], but messages larger than 512 bytes use [[TCP (Transport Control Protocol)|TCP]]
+- [[TCP-UDP Ports#^0f657c|Port 53]]
+- Operation
+	- User enters a [[Domain|domain]] name in a browser
+	- Device checks its local DNS [[Cache|cache]] for the [[IP Address (Internet Protocol Address)|IP address]]
+	- If not found, it queries the DNS resolver
+	- Resolver contacts root DNS [[Glossary/Server|servers]], [[TLD (Top-Level Domain)|TLD]] [[Glossary/Server|servers]], authoritative [[Glossary/Server|servers]]
+	- [[IP Address (Internet Protocol Address)|IP address]] is returned to the device, which then connects to the site
+- Types
+	- Recursive
+		- Queries multiple [[Glossary/Server|servers]] on behalf of the client
+	- Root
+		- First step, resolves requests to [[TLD (Top-Level Domain)|TLD]] [[Glossary/Server|servers]]
+	- [[TLD (Top-Level Domain)|TLD]] 
+		- Handles specific [[Domain|domains]] like .com, .net, .org
+	- Authoritative
+		- Provides the final answer for [[Domain|domain]] [[IP Address (Internet Protocol Address)|IP address]]
+- Records
+	- A
+		- [[Domain]] -> [[IP Address (Internet Protocol Address)#^5985f9|IPv4 Address]]
+	- AAAA
+		- [[Domain]] -> [[IP Address (Internet Protocol Address)#^978817|IPv6 Address]]
+	- CNAME
+		- Alias for another [[Domain|domain]]
+	- MX
+		- Mail server for the [[Domain|domain]]
+	- PTR
+		- [[IP Address (Internet Protocol Address)|IP Address]] -> [[Domain]] 
+- Public Providers
+	- 8.8.8.8 - 8.8.4.4
+		- Google
+	- 1.1.1.1 - 1.0.0.1
+		- Cloudflare
+	- 208.67.222.222 - 208.67.220.220
+		- OpenDNS
+- mDNS
+	- Multicasts hostname to all local devices instead of checking with nameserver

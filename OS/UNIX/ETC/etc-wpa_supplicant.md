@@ -1,0 +1,2 @@
+- User-space daemon
+- Manages wireless network authentication

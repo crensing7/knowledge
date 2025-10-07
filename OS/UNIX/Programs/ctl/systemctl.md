@@ -1,0 +1,30 @@
+- systemctl \[command] \[unit]
+    - status
+        - Checks the status of a service
+    - start
+        - Starts a service
+    - stop
+        - Stops a service
+    - restart
+        - Restarts a service
+    - enable
+        - Enables a service at boot
+		- --now
+    - disable
+        - Disables a service from running at boot
+		- --now
+    - reload
+        - Reloads config without restarting
+    - suspend
+        - Will sleep computer
+	- poweroff
+		- Shutdown computer
+    - daemon-reload
+        - Reloads the config of systemd itself
+## Units
+- NetworkManager
+	- nmcli
+- systemd-networkd
+	- Network configuration
+- systemd-resolved
+	 - DNS resolver service

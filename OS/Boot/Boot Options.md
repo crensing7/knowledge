@@ -1,0 +1,81 @@
+- Intel
+	- IRST (Intel Rapid Start Technology)
+	    - Hibernation from and [[SSD (Solid State Drive)|SSD]] instead of [[HDD (Hard Disk Drive)|HDD]]
+	- Intel Adaptive Thermal Monitor
+	    - Throttles [[CPU]] when overheating
+	- Intel VT-x
+	    - Enables basic virtualization
+	- Intel VT-d
+	    - Enables virtualization to access/control hardware
+	- Intel Enhanced SpeedStep Technology
+	    - Adjust clock speed and voltage based on workload
+	- Intel Smart Connect Technology
+	    - Temporarily wake up to install updates 
+- Performance
+	- Hyperthreading
+	    - Allows each [[CPU]] core to execute multiple [[Thread|threads]]
+	- Turbo
+	    - Increases the clock speed above base
+- Power
+	- ASPM (Active State Power Management)
+	    - Power management for [[PCIe (PCI Express)|PCIe]]
+	- ALPM (Aggressive Link Power Management)
+	    - Power management for [[SATA (Serial Attached Technology Attachment)|SATA]]
+	- Render Standby
+	    - Power management for integrated [[GPU]]
+	- PEG ASPM
+	    - Power management for discrete [[GPU]]
+	- DMI ASPM
+	    - Power management for chipset
+- Boot
+	- Power on by [[PCIe (PCI Express)|PCIe]]/LAN
+	    - Wake computer from magic packet
+	- Power on by Ring
+	    - Wake computer from modem
+	- Power on by RTC
+	    - Wake computer based on Real-Time Clock
+- CPU
+	- CPU C States
+	    - Determines [[CPU]] power during idle
+	- Execute Disable Bit
+	    - Marks areas of memory as non-executable, prevents buffer overflow attacks
+	- Hardware Prefetcher
+	    - Preloads data into the [[CPU]] based on prediction
+	- Adjacent Cache Line Prefetch
+	    - Preloads two [[Cache|cache]] lines when data accessed
+	- Limit CPUID Maximum
+	    - Limits the number of [[How A Processor Works|instructions]] a processor can execute
+- GPU
+	- iGPU Memory
+	    - Memory allocation for integrated [[GPU]]
+	- iGPU Multi Monitor
+	    - Allows discrete and integrated [[GPU]]'s for multiple monitors
+- Memory
+	- Memory Scrambler
+	    - Encrypts data to prevent physical attacks
+	- Memory Remap
+	    - Remap hardware addresses to higher address range
+- Chipset
+	- PCH (Platform Controller Hub)
+	    - Chipset architecture that acts as the central hub for IO
+	    - Replaces the older [[MOTHERBOARD|Northbridge]] and [[MOTHERBOARD|Southbridge]]
+	- MCH (Memory Controller Hub)
+	    - Bridge between [[CPU]] and [[RAM|memory]]
+	- DMI (Direct Media Interface)
+	    - Connection between the [[CPU]] and the chipset
+	- ACPI (Advanced Configuration and Power Interface)
+	    - Provides hardware power management configuration to the operating system 
+- USB
+	- Legacy
+	    - Allows [[USB (Universal Serial Bus)|USB]] in systems without drivers
+	- xHCI
+	    - [[USB (Universal Serial Bus)|USB]] 3.0 control
+	- EHCI
+	    - [[USB (Universal Serial Bus)|USB]] 2.0 control
+
+
+
+
+
+
+

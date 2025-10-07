@@ -1,0 +1,9 @@
+- Address used to access resources on the internet
+- Points to a specific location such as webpage, image, or file
+- Components
+	- Protocol
+		- https://
+	- Domain name
+		- example.com
+	- Path
+		- Exact location of the resource on the server

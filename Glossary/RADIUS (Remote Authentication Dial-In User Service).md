@@ -1,0 +1,4 @@
+- Network Authentication Protocol
+- Stores user credentials and verifies login requests
+- Used in WPA-Enterprise
+- Supports EAP

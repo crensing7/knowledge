@@ -1,0 +1,106 @@
+## CPU
+- (1940:50)
+	- Vacuum Tubes
+- (1950:60)
+	- Transistors
+- (1960:70)
+	- Integrated Circuits
+- (1970:2000)
+	- Microprocessor
+- (2000:Present)
+	- Multi-Core Processor
+## GPU
+- (1980)
+    - Raster Graphics
+        - Directly manipulated pixels on the screen
+        - Framebuffers and simple bit-mapped graphics
+    - IBM Monochrome Display Adapter
+        - First graphics adapters
+        - Capable of displaying text and simple monochrome graphics
+- (1990)
+    - 2D Graphics Accelerators
+        - Accelerators that offloaded tasks such as window bit-blitting and GUI rendering from the [[CPU]]
+    - 3dfx Voodoo
+        - One of the first 3D graphics cards
+        - Introduced hardware acceleration
+    - NVIDIA RIVA 128
+        - One of the first [[CPU]]s from NVIDIA
+        - Offered strong 2D and 3D performance
+- (2000)
+    - NVIDIA GeForce 256
+        - Often credited as the first '[[GPU]]'
+        - Introduced hardware transform and lighting, offloading from [[CPU]]
+    - ATI Radeon 9700
+        - Introduced fully programmable shaders, allowing more complex and realistic graphics rendering
+- (2006)
+    - GPGPU (General Purpose Computing on [[GPU]])
+        - Concept of using [[GPU]]s for non-graphical tasks
+        - Researchers use parallel nature for scientific calculations
+    - NVIDIA CUDA
+        - Platform that allowed developers to use [[Language History#^a21d33|C]] language for parallel computing
+- (2010)
+    - NVIDIA Tesla
+        - Targeted high-performance computing and AI workloads
+    - Deep Learning Boom
+        - GPUs became essential for training deep neural networks due to their parallel processing
+        - Frameworks
+            - TensorFlow
+            - PyTorch
+    - NVIDIA Kepler
+        - Introduced significant improvements in energy efficiency and compute performance
+        - Better performance support for double-precision calculations
+- (2018)
+    - NVIDIA Turing
+        - Real-time ray tracing with RT Cores
+        - AI-driven image enhancement with Tensor Cores
+    - AMD RDNA
+        - Focused on gaming performance and efficiency
+        - Significant uplift in performance-per-watt
+- (2020)
+    - NVIDIA Ampere
+        - Offererd improved ray tracing, Tensor Core performance
+        - New level of power for AI and HPC tasks
+    - AMD RDNA 2
+        - Enhanced performance and introduced hardware-acclerated ray tracing
+    - Intel Xe
+        - Intel entry into [[GPU]] market
+        - Targets both integrated graphics and discrete [[GPU]] markets
+## RAM
+- (1940:50)
+    - Early [[RAM]] consisted of vacuum tubes and magnetic drum memory
+- (1960)
+    - Magnetic Core Memory
+        - Store bits of data by magnetizing tiny ferrite cores
+- (1970)
+    - DRAM (Dynamic Random Access Memory)
+        - Stores each bit of data as an electric charge in a capacitor within an IC
+        - Cheaper and denser
+    - SRAM (Static Random Access Memory)
+        - Uses flip-flops to store each bit of data, providing faster times and lower power
+        - More expensive, less dense
+- (1980)
+    - [[DRAM (Dynamic RAM)|DRAM]] higher densities and faster access times
+        - Higher integration levels
+        - Smaller cell sizes
+        - New fabrication processes
+    - VRAM
+        - Developed for use in graphics cards
+        - Optimized for high speed transfer between the GPU and display
+- (1990)
+    - SDRAM (Synchronous [[DRAM (Dynamic RAM)|DRAM]])
+        - Faster data transfer rates
+        - Imrpoved synchronization with the system clock
+    - [[DDR (Double Data Rate)|DDR]] 
+        - Allowed data to be transferred on both the rising and falling edges of the clock signal
+    - DDR2, DDR3
+        - Offer further improvements in speed, efficiency, and capacity
+- (2000)
+    - DDR4
+        - Higher data transfer rates, lower power consumption, increased capacity
+        - Becomes the standard memory
+    - NVDIMM (Non-Volatile Dual In-Line Memory Module)
+        - Combine the speed of [[DRAM (Dynamic RAM)|DRAM]] with the non-volatile storage capabilities of flash memory
+        - Used for applications requiring fast access to large datasets and persistence in the event of power loss
+- (2010)
+    - DDR5
+        - Even higher data transfer rates, increased capacity, improved power efficiency

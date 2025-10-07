@@ -1,0 +1,11 @@
+- [[Terraform]]
+- IaC (Infrastructure as Code)
+	- Practice of provisioning and managing resources using code instead of manual configuration
+	- Creates, modifies, deletes infrastructure resources such as server and other devices
+- Types
+	- Procedural
+		- User must define each action to configure the infrastructure
+		- Provides greater control
+	- Declarative
+		- Tool figures out the steps needed to achieve the goal
+		- Easier to maintain and ensures consistency

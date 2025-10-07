@@ -1,0 +1,25 @@
+- Function as a packet filter, instructing the router to permit or discard specific traffic
+- All entries that do not match are automatically denied
+- Rules
+	- ICMP traffic is acceptable inbound
+	- Inbound traffic should be blocked because router can differentiate between requests and responses
+	- 101 : Outbound
+	- 102 : Inbound
+- Filters
+	- Source/Destination [[IP Address (Internet Protocol Address)|IP]] address
+	- Source/Destination [[TCP-UDP Ports|Port]] numbers
+- ACE (Access Control Entry)
+	- List of rules in a single ACL
+	- Must be applied to interface
+	- Can be inbound or outbound
+	- Checked in order
+	- All entries below match are ignored
+- Types
+	- Standard : Source IP
+		- Should be applied as close to the destination as possible
+		- Numbered : 1-99, 1300-1999
+		- Named    : 'string'
+	- Extended : Source/Dest IP, Source/Dest Port
+		- Should be applied as close to the source as possible
+		- Numbered : 100-199, 2000-2699
+		- Named    : 'string'

@@ -1,0 +1,4 @@
+- Distributed file system protocol that allows [[Client|clients]] to access files as if they were local files
+- Enables file sharing between [[LINUX|Linux]] and [[WINDOWS|Windows]]
+- Popular choice for [[NAS (Network Attached Storage)|NAS]] systems 
+- Supports authentication and permissions

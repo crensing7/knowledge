@@ -1,0 +1,3 @@
+- Special partition on a hard drive formatted in FAT32
+- Contains .efi files such as bootloaders or firmware drivers
+- Usually around 100-500 MB in size

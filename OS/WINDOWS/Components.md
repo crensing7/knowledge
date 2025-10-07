@@ -1,0 +1,113 @@
+- WDS (Windows Development Server)
+    - Allows for deployment of windows images over PXE
+- WMI (Windows Management Instrumentation)
+    - Provides a standardized way for administrators to interact with the OS
+    - Allows users to query system information, manage devices, configure settings
+- WinSAT (System Assessment Tool)
+    - Assesses various hardware components of your computer and provides performance score
+    - Used by WEI (Windows Experience Index) to rate the performance of a computer's hardware
+- WEI (Windows Experience Index)
+    - Gives users an overview of their system's performance
+    - cmd:winsat formal
+    - ps :get-wmiobject -class win32_winsat
+- WaaS (Windows as a Service)
+    - Microsoft approach to continuous development and feature delivery
+    - Instead of major version releases every few years Win10 follow a servicing model
+    - Also includes Windows Insider Program, allowing users to receive updates at different time intervals
+    - Feature Updates
+        - Major updates to add new capabilities
+    - Quality Updates
+        - Monthly security patches and bug fixes
+- WCD (Windows Configuration Designer)
+    - Tool to create provisioning packages to configure devices running Windows client
+- WIP (Windows Information Protection)
+    - Protects against potential leakage of enterprise data
+- WIA (Windows Image Acquisition)
+    - [[API (Application Programming Interface)|API]] that allows Windows applications to communicate with imaging devices
+- WCS (Windows Cryptographic Services)
+    - Provides cryptographic functions, encryption, decryption, digital signing, certificate management
+- WDK (Windows Driver Kit)
+    - Set of tools and [[API (Application Programming Interface)|APIs]] to help devs create device [[Driver|drivers]] for Windows
+- WCP (Windows Codecs Pack)
+    - Set of codes and [[Library|libraries]] used to handle various types of media files
+- WMF (Windows Management Framework)
+    - Set of tools that enables IT admins to manage Windows environments more effectively
+    - Contains PowerShell, WinRM, DSC
+- WinRM (Windows Remote Management)
+    - Based on the WS-Management protocol, which provides secure remote connections
+- MSDTC (Microsoft Distributed Transaction Coordinator)
+    - Responsible for coordinating transactions that span multiple resource managers
+    - Ensures that all components of a distributed transaction either commit or roll back together
+- MSMQ (Microsoft Message Queuing)
+    - Messaging protocol that allows applications running on separate systems to communicate with each other in reliable, synchronous, and scalable manner
+- MDOP (Microsoft Desktop Optimization Pack)
+    - Help deploy and manage customer environments
+    - Benefit of Windows Software Assurance for Volume Licensing
+    - UE-V (User Experience Virtualization)
+        - Delivers a personal experience across many devices
+    - MBAM (Bitlocker Administration and Monitoring)
+        - Enables you to scale deployment, centralize monitoring, simplify recovery
+    - AGPM (Advanced Group Policy Management)
+        - Keeps enterprise configs up to date
+    - DaRT (Diagnostics and Recovery Toolkit)
+        - Helps IT teams make PCs safer to use
+- BCD (Boot Configuration Data)
+    - Database that contains [[Bootloader|boot-time]] configuration settings
+    - Managed by the bcdedit tool and is crucial for system boot
+- HAL (Hardware Abstraction Layer)
+    - Abstracts hardware-specific details, allowing the OS to run different hardware configurations without modification
+- CBS (Component-Based Servicing)
+    - Responsible for managing the installation, maintenance, and servicing of Windows updates
+    - Manages WinSxS which contains a repo of system files and components needed for the operating system
+- EDP (Enterprise Data Protection)
+    - Older version of WIP
+- SCM (Service Control Manager)
+    - Manages the starting, stopping, interaction of Windows [[Service|services]]
+- NDIS (Network Driver Interface Specification)
+    - Provides a standard interface for network [[Driver|drivers]] to interact with the OS
+- EAP (Extensible Authentication Protocol)
+    - Used to pass the authentication information between the client and server
+- ETW (Event Tracing for Windows)
+    - Allows for high-performance tracing of system and application events
+- IIS (Internet Information Services)
+    - Web server hosting software that is flexible, scalable, and secure
+- VSS (Volume Shadow Copy)
+    - Allows for the creation of point-in-time snapshots of files or entire volumes
+    - Can back up files even if they are open and supports incremental backups
+- LSA (Local Security Authority)
+    - Responsible for enforcing security policies on a Windows system, managing user authentication
+- MIB (Management Information Base)
+    - Hierarchical database used for managing the elements of a computer network
+    - Primarily used for SNMP (Simple Network Management Protocol)
+- App-V (Microsoft Application Virtualization)
+    - Allows applications to be deployed, managed, and run virtually without being installed on the host machine
+	- Transforms applications into centrally managed [[Service|services]] that are never installed
+- CI (Code Integrity)
+    - Feature designed to prevent unauthorized code from being loaded into the kernel
+    - Ensures that all system files, [[Driver|drivers]], and critical applications are digitally signed
+- CTR (Compatibility Telemetry Release)
+    - Service collects and sends telemetry data to Microsoft :(
+    - Specifically related to hardware and software compatibility
+- DSC (Desired State Configuration)
+    - Management platform in PowerShell that allows admins to define, deploy, and enforce configurations for systems
+- LCM (Local Configuration Manager)
+    - Responsible for applying and maintaining the desired state from the DSC
+- MDT (Microsoft Deployment Toolkit)
+    - Allows for the creation of boot.wim files to be used on WDS
+        - Can run scripts and automations to install programs
+## Component Services - Microsoft COM+ (Component Object Model)
+- Distributed applications designed for enterprise
+- COM Class
+	- CLSID (Class Identifier) from GUID
+	- Provides blueprint for objects and their functionality 
+	- Defines the actual behavior and implementation of the methods declared in interface
+	- Class contains one or more interfaces
+- COM Interface
+	- IID (Interface Identifier) from GUID
+	- Contract that defines a set of methods and properties that a COM class must implement
+	- Specifies the methods that can be called but does not provide the details
+	- Defines a standard way for clients to interact with a COM object
+- GUID (Globally Unique Identifier)
+    - Microsoft version of UUID (Universally Unique Identifier) RFC 4122
+    - 128-bit value used to identify objects
+    - Identify COM components, interfaces, and classes

@@ -1,0 +1,46 @@
+- Industry standard protocol for message logging
+- Messages can be displayed in the CLI, saved in the device's [[RAM]], or sent to an external server
+- Difference from [[SNMP (Simple Network Management Protocol)|SNMP]]
+	- Server can't pull information or modify variables
+	- Only sends information to the server
+- Format
+	- seq:
+		- Indicates the order of messages
+	- time stamp:
+		- Time the message was generated
+	- %facility-
+		- Indicates which process generated the message
+	- severity-
+		- Indicates the severity of the event
+	- MNEMONIC:
+		- Code for the message
+	- description
+		- Written detailed information about the event
+- Severity Levels
+	- Brands have different levels for different events
+	- All levels below selected level will be shown
+	- Every Awesome Cisco Engineer Will Need Ice-cream Daily
+	- Red
+		- 0 : Emergency
+			- System is unusable
+		- 1 : Alert
+			- Action must be taken immediately
+	- Yellow
+		- 2 : Critical
+		- 3 : Error
+		- 4 : Warning
+	- Blue
+		- 5 : Notice
+			- Normal but significant
+		- 6 : Informational
+	- Gray
+		- 7 : Debugging
+- Locations
+	- Console line
+		- Physical connection
+	- VTY line
+		- [[Telnet (Teletype Network)]]/[[ssh]]
+	- Buffer
+		- Saved to [[RAM]]
+	- External server
+		- [[TCP-UDP Ports#^270087|Port 514]] - [[UDP (User Datagram Protocol)|UDP]]

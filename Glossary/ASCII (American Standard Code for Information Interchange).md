@@ -1,0 +1,11 @@
+- Character encoding standard that assigns numerical values to characters such as letters, digits, symbols, control commands
+- Supports 128 characters using 7 bits
+- Character Set
+	- (0-32)     Control Characters 
+	- (33-47)    Punctuation
+	- (48-57)    Digits 
+	- (58-64)    Punctuation
+	- (65-90)    A-Z 
+	- (91-96)    Punctuation
+	- (97-122)   a-z
+	- (123-127)  Punctuation

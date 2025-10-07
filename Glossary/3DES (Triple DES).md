@@ -1,0 +1,6 @@
+- Type      : Symmetric
+- Block Size: 64-bit
+- Key Length: 168-bit
+- Rounds    : 48
+- Applies the DES algorithm three times to each data block
+- Still slow and being phased out

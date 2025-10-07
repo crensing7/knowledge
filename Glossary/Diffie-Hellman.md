@@ -1,0 +1,3 @@
+- One of the first key exchange protocols
+- Allows two parties to establish shared secret key over an insecure channel without transmitting the key directly
+- Vulnerable to [[MITM (Man In The Middle)|MITM]] attacks

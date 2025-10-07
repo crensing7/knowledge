@@ -1,0 +1,33 @@
+- Port Channel, LAG (Link Aggregation Group)
+- Groups multiple physical interfaces into a single logical interface
+- Prevents [[STP (Spanning Tree Protocol)|STP]] from blocking ports that have been added intentionally to reduce congestion
+- Up to 8 interfaces can be formed into a channel
+	- LACP has 16 with 8 for backup
+- Channel number does not have to be the same across switches
+- ==channel-group\[#] = Port-channel\[#]
+- Physical configurations must be matching across EtherChannel
+	- Same duplex, speed, mode, VLANs
+	- Non-matching interfaces with be excluded
+- Load-Balancing
+	- Uses algorithm to determine which Flow will use which interface
+	- Flow 
+		- Communication between two modes in the network
+		- Frames in the same Flow will be forwarded using the same physical interface
+	- Inputs
+		- Source [[MAC Address (Media Access Control Address)|MAC]]
+		- Destination [[MAC Address (Media Access Control Address)|MAC]]
+		- BOTH
+		- Source [[IP Address (Internet Protocol Address)|IP Address]]
+		- Destination [[IP Address (Internet Protocol Address)|IP Address]]
+		- BOTH
+- Methods
+	- PAgP (Port Aggregation Protocol)
+		- Cisco proprietary
+		- Dynamically negotiates the creation/maintenance
+	- LACP (Link Aggregation Control Protocol)
+		- 802.3ad Industry Standard
+		- Dynamically negotiates the creation/maintenance
+	- Static
+		- Interfaces are manually configured
+		- Should be avoided, because auto is more optimal
+- 

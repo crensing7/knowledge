@@ -1,0 +1,8 @@
+- Any infection to the supply chain can exploit the entire system
+- Service providers have access to internal services
+- Many different types of providers are often combined together
+- Hardware may even be infected
+	- Need small supplier base of vendors
+	- Strict controls over policies and procedures
+- Automatic updates may be bad
+- 

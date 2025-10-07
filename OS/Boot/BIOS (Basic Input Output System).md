@@ -1,0 +1,5 @@
+- Performs [[POST (Power-On Self-Test)|POST]]
+- Can boot both [[MBR (Master Boot Record)|MBR]] and [[GPT (GUID Partition Table)|GPT]] drives
+- 32-bit systems
+- Simple, text-based user interface
+- Keyboard only

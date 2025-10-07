@@ -1,0 +1,16 @@
+- 1 (Hang Up)
+	- Restart processes
+- 2 (Interrupt) (Ctrl + C)
+	- Interrupt a running process
+- 3 (Quit)
+	- Generates a core dump for debugging
+- 9 (Kill)
+	- Forcefully terminates a process and cannot be caught, blocked, or ignored
+- 15 (Terminate)
+	- Used to request a process to terminate gracefully and can be caught or blocked
+- 14 (Alarm Clock)
+	- Send alarm signal after specified time
+- 18 (Continue)
+	- Resume stopped process
+- 19 (Stop) (Ctrl + Z)
+	- Pauses running process, cannot be caught, blocked, or ignored

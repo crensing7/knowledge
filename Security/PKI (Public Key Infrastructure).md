@@ -1,0 +1,8 @@
+- Comprehensive system that manages digital keys and certificates
+- Enables secure electronic communications over insecure networks
+	- Public\Private keys
+	- [[Digital Certificate]] 
+	- [[CA (Certificate Authority)|CA]]
+	- [[RA (Registration Authority)|RA]] 
+	- Certificate Database/Repositories
+	- Key Management Systems

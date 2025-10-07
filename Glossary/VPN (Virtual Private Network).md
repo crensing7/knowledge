@@ -1,0 +1,20 @@
+- Technology that encrypts your internet connection and routes it through a secure remote server
+- Provides privacy, security, access to restricted content
+- Operation
+	- [[Client]] connects to secure [[Tunnel|tunnel]]
+	- Traffic is encrypted
+	- Websites and online services see the VPN server's [[IP Address (Internet Protocol Address)|IP address]] instead of the [[Client|client's]]
+- Location
+	- Site to Site
+		- [[IPSec (IP Security)|IPSec]]
+		- Only routers perform encryption between the two locations
+	- Remote-Access
+		- [[TLS (Transport Layer Security)|TLS]]
+		- Clients use software that makes a tunnel directly to the company's router
+- Protocols
+	- Wireguard
+		- Faster
+		- Complicated
+	- OpenVPN
+		- Slower
+		- Easier

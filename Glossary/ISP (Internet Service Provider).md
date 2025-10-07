@@ -1,0 +1,24 @@
+- Company that provides internet access to homes, businesses, organizations
+- Types
+	- [[Dial-Up]] 
+		- Phone 
+		- AOL, NetZero
+	- [[DSL (Digital Subscriber Line)]]
+		- Phone 
+		- AT&T, Century Link
+	- [[Cable]]
+		- Television 
+		- Comcast Xfinity, Spectrum
+	- [[Fiber]]
+		- Fiber 
+		- Google Fiber, Verizon Fios
+	- [[WISP (Wireless ISP)]]
+		- Radio
+		- Starlink, Ubiquiti
+	- [[Cellular]]
+		- Mobile Providers
+		- Verizon, AT&T, T-Mobile
+	- [[Satellite]]
+		- Satellite
+		- HughesNet, Starlink
+	

@@ -1,0 +1,1 @@
+- Intel: Pins on the socket

@@ -1,0 +1,22 @@
+- [[OSI Model (Open Systems Interconnection Model)#^07bd7e|Layer 2]] [[QoS (Quality of Service)|QoS]] marking method used in [[Ethernet Standards|Ethernet]] and [[VLAN (Virtual LAN)|VLAN]] networking
+- Usages
+	- Trunk links
+	- Access links with voice [[VLAN (Virtual LAN)|VLAN]]
+- 3 bit
+- Prioritizes traffic using [[VLAN (Virtual LAN)|VLAN]] header
+- 0 : Best Effort          
+	- Normal traffic
+- 1 : Background           
+	- Low-priority
+- 2 : Spare                
+	- Bulk data, file transfers
+- 3 : Excellent Effort      ^779293
+	- Business-critical apps
+- 4 : Controlled Load      
+	- Streaming video
+- 5 : Voice                 ^b9f4ff
+	- [[VoIP (Voice over IP)|VoIP]]
+- 6 : Internetwork Control 
+	- Routing protocol messages
+- 7 : Network Control      
+	- Highest priority

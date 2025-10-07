@@ -1,0 +1,358 @@
+## Scoop
+- sep remotesigned -scope currentuser -force
+- irm get.scoop.sh | iex
+- scoop bucket add [bucket]
+## Chocolatey
+- sep bypass -scope process -force
+- [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072
+- iex ((New-Object System.Net.WebClient).DownloadString('https://community.chocolatey.org/install.ps1'))
+## Terminal
+- Windows Terminal
+    - choco install microsoft-windows-terminal
+    - scoop install extras/windows-terminal 
+    - winget install -e --id Microsoft.WindowsTerminal
+- fzf
+    - choco install fzf
+    - scoop install main/fzf
+    - winget install -e --id junegunn.fzf
+    - Command-line fuzzy finder
+- Msysgit 
+    - https://git-scm.com/download/win
+    - Git for Windows
+- Conemu 
+    - choco install conemu
+    - scoop install extras/conemu
+    - winget install -e --id Maximus5.ConEmu
+    - Console emulator
+- Cmder 
+    - choco install cmder
+    - scoop install main/cmder-full
+    - NO WINGET
+    - Console emulator built on Conemu, Clink, and Msysgit
+- Cmder-mini 
+    - choco install cmdermini
+    - scoop install main/cmder
+    - Cmder without Msysgit
+- Alacritty 
+    - choco install alacritty
+    - scoop install extras/alacrityy
+    - winget install -e --id Alacritty.Alacritty
+    - Modern Terminal Emulator
+- Oh-My-Posh 
+    - choco install oh-my-posh
+    - scoop install versions/oh-my-posh2
+    - NO WINGET
+    - Highly customizable prompt theme engine
+- Starship 
+    - choco install starship
+    - scoop install main/starship
+    - winget install -e --id Starship.Starship
+    - Minimal, fast, customizable shell prompt
+- Tabby.sh (Terminus)
+    - choco install tabby
+    - scoop install extras/tabby
+    - winget install -e --id Eugeny.Tabby
+    - Modern terminal
+## Coding/Git
+- Anaconda 
+    - choco install anaconda3
+    - scoop install extras/anaconda3
+    - winget install -e --id Anaconda.Anaconda3
+    - Package and environment manager for Python
+- Fork 
+    - choco install git-fork
+    - scoop install extras/fork
+    - winget install -e --id Fork.Fork
+    - Git Client for Windows
+- Python 
+    - choco install python
+    - scoop install main/python
+    - winget install -e --id Python.Python.3.11
+    - Yep its python
+## File Transfer
+- croc 
+    - choco install croc
+    - scoop install main/croc
+    - winget install -e --id schollz.croc
+    - Transfer files between computers
+- FastCopy
+    - choco install fastcopy
+    - scoop install extras/fastcopy
+    - winget install -e --id FastCopy.FastCopy
+    - High speed file transfer between drives
+- FileZilla
+    - choco install filezilla
+    - scoop install extras/filezilla
+    - NO WINGET
+    - Free FTP GUI
+## Util
+- sudo
+    - choco install sudo
+    - scoop install main/sudo
+    - winget install -e --id gerardog.gsudo
+    - Elevates to admin
+- vim
+    - choco install vim
+    - scoop install main/vim
+    - winget install -e --id vim.vim
+    - yep its vim
+- WinFetch
+    - choco install winfetch
+    - scoop install main/winfetch
+    - winget install -e --id nepnep.neofetch-win
+    - Neofetch for Windows
+- zoxide
+    - choco install zoxide
+    - scoop install main/zoxide
+    - winget install -e --id ajeetdsouza.zoxide
+    - Improved cd command with tracking
+- UniGetUI
+    - https://github.com/marticliment/UniGetUI
+    - Manager of package managers
+## System
+- CPU-Z 
+    - choco install cpu-z
+    - scoop install extras/cpu-z
+    - winget install -e --id CPUID.CPU-Z
+    - CPU info
+- GPU-Z
+    - choco install gpu-z
+    - scoop install extras/gpu-z
+    - winget install -e --id TechPowerUp.GPU-Z
+    - GPU info
+- Crystal Disk Info
+    - choco install crystaldiskinfo
+    - scoop install extras/crystaldiskinfo
+    - winget install -e --id CrystalDewWorld.CrystalDiskInfo
+    - HDD/SDD health check
+- Crystal Disk Mark
+    - choco install crystaldiskmark
+    - scoop install extras/crystaldiskmark
+    - winget install -e --id CrystalDewWorld.CrystalDiskMark
+    - HDD/SDD test 
+- HWMonitor
+    - choco install hwmonitor
+    - scoop install extras/hwmonitor
+    - winget install -e --id CPUID.HWMonitor
+    - Hardware monitoring tool
+- Malwarebytes
+    - choco install malwarebytes
+    - NO SCOOP
+    - winget install -e --id Malwarebytes.Malwarebytes
+    - Anti-malware
+- CCleaner
+    - choco install ccleaner
+    - scoop install extras/ccleaner
+    - winget install -e --id Piriform.CCleaner
+    - PC Cleaner
+- Revo Uninstaller
+    - choco install revo-uninstaller
+    - scoop install extras/revouninstaller
+    - winget install -e --id RevoUninstaller.RevoUninstaller
+    - Powerfull uninstaller tool
+- Display Driver Uninstaller 
+    - choco install ddu
+    - scoop install extras/ddu
+    - winget install -e --id Wagnardsoft.DisplayDriverUninstaller
+    - Graphics driver nuke
+## Drive Management
+- Space Sniffer
+    - choco install spacesniffer
+    - scoop install extras/spacesniffer
+    - winget install -e --id UderzoSoftware.SpaceSniffer
+    - Find lost space on disk GUI
+- WizTree
+    - choco install wiztree
+    - scoop install extras/wiztree
+    - winget install -e --id AntibodySoftware.WizTree
+    - Find files and folders using the most space
+- TreeSize
+    - choco install treesize
+    - scoop install extras/treesize-free
+    - winget install -e --id JAMSoftware.TreeSize.Free
+    - Graphical manager for storage system
+## Boot
+- Ventoy
+    - choco install ventoy
+    - scoop install extras/ventoy
+    - winget install -e --id ventoy.Ventoy
+    - Multi-boot tool
+- Etcher
+    - choco install etcher
+    - scoop install extras/etcher
+    - winget install -e --id Balena.Etcher
+    - Flash OS to drive
+- Rufus
+    - choco install rufus
+    - scoop install extras/rufus
+    - winget install -e --id Rufus.Rufus
+    - Advanced OS flashing tool
+## Virtualization
+- VirtualBox
+    - choco install virtualbox
+    - scoop install extras/portable-virtualbox
+    - winget install -e --id Oracle.VirtualBox
+    - General-purpose full virtualizer
+- VMware Workstation Player
+    - choco install vmware-workstation-player
+    - scoop install nonportable/vmware-workstation-player-np
+    - winget install -e --id VMware.WorkstationPlayer
+    - Simple user interface, unmatched support
+- Proxmox
+    - proxmox website
+    - Virtualization and containerization
+## Torrent
+- Tor Browser
+    - choco install tor-browser
+    - scoop install extras/tor-browser
+    - winget install -e --id TorProject.TorBrowser
+    - Tor Browser oh boy
+- uTorrent
+    - choco install utorrent
+    - NO SCOOP
+    - NO WINGET
+    - Tiny client
+- PicoTorrent
+    - choco install picotorrent
+    - scoop install extras/picotorrent
+    - winget install -e --id PicoTorrent.PicoTorrent
+    - High performance, low memory usage
+- Radarr
+    - choco install radarr
+    - scoop install extras/radarr
+    - winget install -e --id TeamRadarr.Radarr
+    - Movie PVR
+- Sonarr
+    - choco install sonarr
+    - scoop install extras/sonarr
+    - winget install -e --id TeamSonarr.Sonarr
+    - TV PVR
+- Lidarr
+    - choco install lidarr
+    - NO SCOOP
+    - winget install -e --id TeamLidarr.Lidarr
+    - Music PVR
+- Deluge
+    - choco install deluge
+    - scoop install extras/deluge
+    - winget install -e --id DelugeTeam.Deluge
+    - Full-feature BitTorrent client
+- Torrid
+    - choco install torrid
+    - NO SCOOP
+    - NO WINGET
+    - Multi-server, multi-client, multi-tracker
+- Tixati
+    - choco install tixati
+    - scoop install extras/tixati
+    - NO WINGET
+    - Lightweight client
+- qBittorrent
+    - choco install qbittorent
+    - scoop install extras/qbittorrent
+    - winget install -e --id qBittorrent.qBittorrent
+    - Torrent client GUI 
+- Transmission
+    - choco install transmission
+    - scoop install main/transmission-cli
+    - winget install -e --id Transmission.Transmission
+    - Fast, easy, free torrent client
+## Networking
+- Advanced-IP-Scanner 
+    - choco install advanced-ip-scanner
+    - scoop install extras/advanced-ip-scanner
+    - NO WINGET
+    - Reliable and free network scanner to analyze LAN
+- Angry-IP-Scanner 
+    - choco install angryip
+    - NO SCOOP
+    - winget install -e --id angryziber.AngryIPScanner
+    - Fast and simple IP-scanner
+- Nmap 
+    - choco install nmap
+    - scoop install main/nmap
+    - winget install -e --id Insecure.Nmap
+    - Network discovery and security auditing
+- PuTTY 
+    - choco install putty
+    - scoop install extras/putty
+    - winget install -e --id PuTTY.PuTTY
+    - Free telnet and SSH client
+- Wireshark 
+    - choco install wireshark
+    - scoop install extras/wireshark
+    - winget install -e --id WiresharkFoundation.Wireshark
+    - Network Protocol Analyzer
+- Ookla Speedtest
+    - choco install speedtest
+    - scoop install main/speedtest-cli
+    - winget install -e --id Ookla.Speedtest.CLI
+    - Test the speed of internet connection
+- Cisco Packet Tracer
+    - cisco website
+    - Network simulator tool for exam preparation
+- GNS3
+    - choco install gns3
+    - NO SCOOP
+    - NO WINGET
+    - Graphical network topology viewer
+## VPN
+- WireGuard
+    - choco install wireguard
+    - scoop install nonportable/wireguard-np
+    - winget install -e --id WireGuard.WireGuard
+    - Fast, modern, secure VPN tunnel
+- Tailscale
+    - choco install tailscale
+    - scoop install extras/tailscale
+    - winget install -e --id tailscale.tailscale
+    - Easy to use private networks 
+- OVPN
+- AzireVPN
+- WindScribe
+- PIA
+- hide.me
+- whatbox.ca
+- real-debrid
+- seedbox
+- ZeroTier One
+    - choco install zerotier-one
+    - scoop install nonportable/zerotier-np
+    - winget install -e --id ZeroTier.ZeroTierOne
+    - Global VPN
+## Media
+- Jellyfin
+    - choco install jellyfin
+    - scoop install extras/jellyfin
+    - winget install -e --id Jellyfin.Server
+    - Supports multiple users, real-time media transcoding, remote access
+- Kodi
+    - choco install kodi
+    - scoop install extras/kodi
+    - winget install -e --id XBMCFoundation.Kodi
+    - Highly customizable, supports a wide variety of media formats
+- Plex
+    - choco install plex
+    - scoop install extras/plex-desktop
+    - winget install -e --id Plex.Plex
+    - Organizes and categorizes your media automatically
+- Emby
+    - https://emby.media
+    - Supports live TV and DVR functionality
+- UMS (Universal Media Server)
+    - choco install ums
+    - NO SCOOP
+    - NO WINGET
+    - DLNA-compliant UPnP media server
+## Extra Shit
+- Flow-Launcher
+    - choco install flow-launcher
+    - scoop install extras/flow-launcher
+    - winget install -e --id Flow-Launcher.Flow-Launcher
+    - File search and app launcher
+- GlazeWM
+    - github.com/glzr-io/GlazeWM/releases
+    - Tiling windows manager based on i3
+- Zebar
+    - github.com/glzr-io/zebar/releases
+    - Custom taskbars, widgets, popups

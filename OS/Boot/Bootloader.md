@@ -1,0 +1,4 @@
+- Small program that initializes the system and loads the kernel
+- Executes as the first software after [[BIOS (Basic Input Output System)|BIOS]]/[[UEFI (Unified Extensible Firmware Interface)|UEFI]] initialization
+- [[GRUB (Grand Unified Boot Loader)|GRUB]]
+- Windows Boot Manager

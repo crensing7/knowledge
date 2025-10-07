@@ -1,0 +1,17 @@
+- [[TLS (Transport Layer Security)|TLS]] that works over [[UDP (User Datagram Protocol)|UDP]] instead of [[TCP (Transport Control Protocol)|TCP]]
+- Provides [[CIA (Confidentiality, Integrity, Availability)|CIA]]
+- Preserves datagram, doesn't retransmit lost packets
+- Usage
+	- [[CAPWAP (Control and Provisioning of WAP)|CAPWAP]]
+	- [[VPN (Virtual Private Network)|VPN]]
+	- [[WebRTC (Web Real-Time Communication)|WebRTC]]
+	- IoT
+- Operation
+	- Handshake
+		- Client and server agree on encryption suite
+		- Exchange keys securely
+		- Authenticate identities
+	- Encryption
+	- Replay Protection
+		- Sequence numbers
+		- Anti-replay logic

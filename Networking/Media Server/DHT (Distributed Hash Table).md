@@ -1,0 +1,1 @@
+- Allows torrent clients to find other peers without needing a central tracker

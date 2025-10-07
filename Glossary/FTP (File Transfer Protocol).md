@@ -1,0 +1,29 @@
+- Standard [[Network|network]] protocol used to transfer files between a [[Client|client]] and [[Glossary/Server|server]] over a [[Network|network]]
+- [[TCP-UDP Ports#^bb98ad|Port 20/21]] - [[TCP (Transport Control Protocol)|TCP]]
+- Supports authentication with username and password
+- ==No encryption, recommended to use secure alternative
+- Can transfer multiple files and directories
+- Uses separate connections for control and data
+- Modes
+	- Active
+		- [[Client]] initiates a control connection to [[Glossary/Server|server]] on [[TCP-UDP Ports|Port 21]]
+		- [[Glossary/Server]] opens data connection to [[Client|client]] on [[TCP-UDP Ports|Port 20]]
+		- May be blocked by firewall because server is initiating connection
+	- Passive
+		- [[Client]] initiates a control connection to [[Glossary/Server|server]] on [[TCP-UDP Ports|Port 21]]
+		- [[Glossary/Server]] responds with random high number port 50-60K
+		- [[Client]] connects to that port for data transfer
+		- Passes firewall because client controls connections
+- Security
+	- SFTP (SSH FTP) ^3190d2
+		- [[FTP (File Transfer Protocol)|FTP]] over [[Glossary/SSH (Secure Shell)|SSH]]
+		- Uses [[TCP-UDP Ports|Port 22]]
+		- End-to-end encryption
+		- Supports passwords, [[Glossary/SSH (Secure Shell)|SSH]] keys, [[MFA (Multi-Factor Authentication)|MFA]]
+		- Better for [[Firewall|firewalls]] because it uses a single connection
+		- Uses UNIX-style [[LINUX Workflow|commands]]
+	- FTPS (FTP Secure)
+		- Standard [[FTP (File Transfer Protocol)|FTP]] with [[SSL (Secure Sockets Layer)|SSL]]/[[TLS (Transport Layer Security)|TLS]] encryption
+		- Uses [[TCP-UDP Ports|Port 21]] for control and random port for data
+		- Supports username/password, certificates
+		- Bad for [[Firewall|firewalls]] because of multiple port usage

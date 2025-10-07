@@ -1,0 +1,1 @@
+- Portion of code that contains statically allocated variables that are declared but have not been assigned yet

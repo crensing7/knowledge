@@ -1,0 +1,4 @@
+- Modern display server designed to replace [[X11 (X Windows System 11)|X11]]
+- Combines display server and compositor
+	- Clients communicate directly to the compositor
+	- Removes a layer of complexity which improves performance

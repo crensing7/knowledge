@@ -1,0 +1,7 @@
+- Standard for connecting storage devices
+- Uses [[PCIe (PCI Express)|PCIe]] to connect to SSD
+- M.2 form factor
+- Speeds
+	- 3 : 4 GB/s
+	- 4 : 8 GB/s
+	- 5 : 16 GB/s

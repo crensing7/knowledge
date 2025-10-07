@@ -1,0 +1,2 @@
+- Server-side language designed for web development
+- Popular for simplicity, flexibility, and wide support

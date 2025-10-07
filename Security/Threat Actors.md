@@ -1,0 +1,12 @@
+- Entity responsible for an event that has an impact on the safety of another entity
+- Attributes
+	- Internal/External
+	- Resources, Funding
+	- Sophistication, Capability
+- Types
+	- Nation states
+	- Script kiddies
+	- Hacktivist
+	- Insider threat
+	- Organized crime
+	- Shadow IT

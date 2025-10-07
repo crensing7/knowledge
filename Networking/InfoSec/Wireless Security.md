@@ -1,0 +1,28 @@
+- Any device within range of signal can receive traffic
+- Wireless communications are always encrypted, even within the same [[LAN (Local Area Network)|LAN]]
+- Properties
+	- Authentication
+		- All clients must be authenticated before they can associate with an [[WAP (Wireless Access Point)|AP]]
+		- Only trusted users and devices should be given access to the network
+		- Clients should authenticate the AP itself
+			- Prevents connections to malicious AP
+	- Encryption
+		- Traffic sent between clients should be encrypted
+		- Many possible protocols
+		- All devices on the [[LAN (Local Area Network)|WLAN]] will use the same protocol
+		- Group key is used to send data to all clients 
+	- Integrity
+		- Ensures that message is not altered during transmission
+		- [[MIC (Message Integrity Check)|MIC]] is added to messages to help provide this quality
+- Authentication
+	- Open Authentication
+	- [[WEP (Wired Equivalent Privacy)|WEP]]
+	- [[EAP (Extensible Authentication Protocol)|EAP]]
+- Encryption
+	- [[TKIP (Temporal Key Integrity Protocol)|TKIP]]
+	- [[CCMP (Counter Mode with Cipher Block Chaining Message Authentication Code Protocol)|CCMP]]
+	- [[GCMP (Galois-Counter Mode Protocol)|GCMP]]
+- WiFi Protected Access
+	- [[WPA (Wi-Fi Protected Access)|WPA]]
+	- [[WPA2 (Wi-Fi Protected Access 2)|WPA2]]
+	- [[WPA3 (Wi-Fi Protected Access 3)|WPA3]]

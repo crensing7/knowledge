@@ -1,0 +1,6 @@
+- Was developed as a markup language, like HTML ^boson
+- Now used as a general data serialization language
+- Generally less human-readable than [[JSON (Javascript Object Notation)|JSON]]
+- Ignored whitespace
+- Often used by [[REST (Representational State Transfer)|REST]] [[API (Application Programming Interface)|API]]
+- \<key>value\</key>

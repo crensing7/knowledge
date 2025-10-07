@@ -1,0 +1,10 @@
+- LS-Colors
+	- \[dconf-editor]
+	- Change shell colors
+- PS1
+	- \[.bashrc]
+	- Change shell text
+- DConf
+	- GNOME config
+- CUSTOM COLORS
+	- [Gogh-Co](https://github.com/Gogh-Co/Gogh)

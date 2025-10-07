@@ -1,0 +1,65 @@
+- Process used by [[Router|routers]] to determine the path that [[IP Address (Internet Protocol Address)|IP]] [[Packet|packets]] should take over a network to reach their destination
+- A route matches a packet's destination if the [[IP Address (Internet Protocol Address)|IP address]] is part of the network specified in the route
+- Network route
+	- Route to a network/subnet itself
+	- Mask length < /32
+- Host route
+	- Route to a specific host
+	- Single address with /32 mask
+- [[Router|Routers]] will use the most specific route if matched more than once
+- Routing table 
+	- Used by [[Router|routers]] to find the best route to forward that packet
+	- Routes automatically added when interface configured
+		- Connected route
+		- Local route
+- Logic
+	- To send packet to X, next-hop is Y
+	- If X is on router, send to X
+	- If X is router, receive packet
+- Methods
+	- Dynamic
+		- Routers use protocols to share routing information with each other and build their routing tables
+		- [[OSPF (Open Shortest Path First)|OSPF]] 
+	- Static
+		- Next-hop
+			- Network \[#\/#] via Address
+				- \[Administrative Distance/Metric]
+				- ==Default is 1 for Cisco
+		- Exit interface
+			- Network directly connected
+				- Uses Proxy ARP
+	- Other 
+		- Local /32
+			- Route to the actual IP address configured on the interface
+			- Specifies the routers own receiving address
+		- Connected /\[netmask]
+			- Route to the network the interface is connected to
+			- Provides access to all hosts on that subnet
+- Route Configuration
+	- Default route (Gateway of last resort)
+		- 0.0.0.0/0
+		- ::/0
+		- Route used when there are no more specific routes in the table
+		- Often used to direct traffic to the outside internet
+	- Multiple paths
+		- Load-balance
+		- Main and backup
+	- Two-way reachability
+		- Routers only need route for destination, not all in between
+- Codes
+	- L : Local
+	- C : Connected
+	- * : Default route
+- Types
+	- Directly attached
+		- Only the exit interface is specified
+		- Ethernet
+			- IPv4
+			- IPv6
+		- Serial
+			- IPv6
+	- Recursive
+		- Only the next hop is specified
+	- Fully specified
+		- Both exit interface and next hop are specified
+		- Necessary for IPv6 link-local address destinations

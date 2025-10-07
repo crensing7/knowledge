@@ -1,0 +1,3 @@
+- Hardware component that allows a computer to connect to a network
+- Provides the physical interface for [[Ethernet Standards|Ethernet]] or [[Wi-Fi Standards|Wi-Fi]]
+- Has a unique [[MAC Address (Media Access Control Address)|MAC address]]

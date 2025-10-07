@@ -1,0 +1,2 @@
+- Network protocol used for advertising and discovering multicast sessions over the internet
+- Uses [[TCP-UDP Ports|Port 9875]]-[[UDP (User Datagram Protocol)|UDP]]

@@ -1,0 +1,68 @@
+## Categories
+- Technical
+	- System
+	- Firewalls, anti-virus
+- Management
+	- Design
+	- Policies, procedures
+- Operational
+	- People
+	- Security Guards, Awareness
+- Physical
+	- Guard shack
+	- Fences, locks, badge readers
+## Types
+- Preventive
+	- Technical
+		- Firewall
+	- Managerial
+		- On-boarding policy
+	- Operational
+		- Guard shack
+	- Physical
+		- Door lock
+- Deterrent
+	- Technical
+		- Splash screen
+	- Managerial
+		- Demotion
+	- Operational
+		- Reception desk
+	- Physical
+		- Warning signs
+- Detective
+	- Technical
+		- System logs
+	- Managerial
+		- Review login reports
+	- Operational
+		- Property patrols
+	- Physical
+		- Motion detectors
+- Corrective
+	- Technical
+		- Backup recovery
+	- Managerial
+		- Policies for reporting issues
+	- Operational
+		- Contact authorities
+	- Physical
+		- Fire extinguisher
+- Compensating
+	- Technical
+		- Block instead of patch
+	- Managerial
+		- Separation of duties
+	- Operational
+		- Require multiple security staff
+	- Physical
+		- Power generator
+- Directive
+	- Technical
+		- File storage policies
+	- Managerial
+		- Compliance policies
+	- Operational
+		- Security policy training
+	- Physical
+		- Authorized personnel only

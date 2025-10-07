@@ -1,0 +1,6 @@
+- Password-based key exchange that is resistant to offline dictionary attacks
+- Based on Dragonfly Key Exchange
+	- Both devices derive a shared key independently
+	- Instead of sending the password directly, each device exchanges 'commitment values' based on a secure function
+	- Clients verify each others values without revealing the actual password
+	- Secure session key is generated

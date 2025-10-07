@@ -1,0 +1,3 @@
+- Physical isolation (air gap)
+- [[VLAN (Virtual LAN)|VLAN]]
+- [[SDN (Software Defined Networking)|SDN]]

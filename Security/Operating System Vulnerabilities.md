@@ -1,0 +1,5 @@
+- Everyone has one
+- Remarkably complex, millions of lines of code
+- More code is more opportunities for security issue
+- Normal Updates
+	- Patch on 2nd Tuesday (Windows)

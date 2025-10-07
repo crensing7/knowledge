@@ -1,0 +1,2 @@
+- Single processing unit within a [[CPU]]
+- Executes [[Instruction|instructions]] from [[Process|processes]]

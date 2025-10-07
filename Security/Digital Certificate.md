@@ -1,0 +1,5 @@
+- Contains details such as the subject's name and other identifying information
+- Holds the public key of the certificate owner
+- Identifies the CA that issued the certificate
+- Specifies the time frame during which the certificate is valid
+- CA digitally signs the certificate using its own private key

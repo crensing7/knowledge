@@ -1,0 +1,9 @@
+- Storage device that uses flash memory to store data
+- Faster
+- More durable
+- Consumes less power
+- More expensive
+- Smaller capacities
+- Types
+	- [[SATA (Serial Attached Technology Attachment)|SATA]]
+	- [[NVMe (Non-Volatile Memory Express)|NVMe]]

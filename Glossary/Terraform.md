@@ -1,0 +1,19 @@
+- [[Infrastructure Provisioning]] tool
+- Written in GO
+- Providers
+	- AWS, Azure, GCP, Kubernetes
+- Push Model
+- Agentless
+- Files
+	- HCL (HashiCorp Configuration Language)
+	- Configuration
+		- Specify desired end state in declarative manner
+	- State
+		- Tracks deployed infrastructure
+- Workflow
+	- Write
+		- Define the desired state of your infrastructure resources in configuration files
+	- Plan
+		- Verify the change that will be executed before applying them
+	- Apply
+		- Execute the plan to provision and manage the infrastructure resources

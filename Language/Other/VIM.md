@@ -1,0 +1,310 @@
+## General
+- COMMAND COUNT MOTION
+- help \[command]
+    - Shows help for command
+- Esc
+    - Cancel operator
+- Ctrl-d
+    - Command completion
+- Ctrl-a
+    - Increment number
+- Ctrl-x
+    - Decrement number
+- .
+    - Re-do action that was done in normal mode
+- ~
+    - Switch capitalization
+## Modes
+### Insert Mode
+- i
+    - Insert at current character
+- a
+    - Append at current character
+- I
+    - Insert at beginning of line
+- A
+    - Append at end of line
+- o
+    - Insert line below
+- O
+    - Insert line above
+- Ctrl-R
+    - Paste
+- Ctrl-W
+	- Delete previous word (Ctrl-Backspace functionality)
+### Visual Mode
+- v
+    - Character based visual mode
+- V
+    - Line based visual mode
+- Ctrl-v
+    - Block based visual mode
+	- I
+		- Insert into multiple lines
+	- I
+		- Append onto multiple lines
+- o
+	- Switch end of selection
+## Movement
+- j
+    - Down one line
+- J
+    - Conjoin lines
+- k
+    - Up one line
+- K
+    - View man page for command under cursor (?????)
+- h
+    - Left one character
+- H
+    - Beginning of screen
+- l
+    - Right one character
+- L
+    - End of screen
+- w
+    - Next word
+- W
+    - Next word BLOCK
+- b
+    - Previous word
+- B
+    - Previous word BLOCK
+- e
+    - End next word
+- E
+    - End next word BLOCK
+- 0
+    - Beginning of line
+- $
+    - End of line
+- ^
+	- Beginning of text on line
+- gg
+    - Beginning of file
+- G
+    - End of file
+## Special
+- Ctrl-O
+    - Previous location
+- Ctrl-I
+    - Next location
+- Ctrl-D
+    - Page Down
+- Ctrl-U
+    - Page Up
+- Ctrl-E
+    - Scroll Down
+- Ctrl-Y
+    - Scroll Up
+## Editing
+- u (Undo)
+    - Yep
+- Ctrl-R (Redo)
+    - Yep
+## Operators
+### Copy/Paste/Cut
+- "\[i]"
+    - Use specific register for operations
+- y (Copy)
+    - Copy to cutbuffer
+- p (Paste)
+    - Paste BELOW from cutbuffer
+- P (Paste)
+    - Paste ABOVE from cutbuffer
+- d (Cut)
+    - Delete characters
+- x (Delete)
+    - Delete with NO BUFFER
+### G
+- Appending g will cause visual movement instead of text based
+    - gq
+        - Convert visual text block to logical text block
+    - gu
+        - Lowercase
+    - gU
+        - Uppercase
+    - g~
+        - Switch capitalization on objects
+    - ga
+        - Print character information
+    - gf
+        - Open dependencies from import statement
+        - ^
+            - Returns to previous file
+    - g0
+        - Goes to beginning of visual line
+    - g$
+        - Goes to end of visual line
+    - gk
+        - Goes up visual line
+    - gj
+        - Goes down visual line
+    - gv
+        - Reselect previously selected text
+    - gJ
+        - Conjoin lines with no spaces
+    - g&
+        - Re-run substitution command on entire document
+    - gCtrl-A
+        - Outputs sequential numbers in selected column
+### Replace/Change
+- r (Replace)
+    - Replace current character under cursor
+- R (Replace Mode)
+    - Insert but mode it replaces the text
+- c (Change)
+    - Delete and insert new characters
+- :s (Find & Replace)
+    - Find old and replace with new 
+    - g
+        - Replace all instances in line
+    - gi
+        - Replace all instance case insensitive
+    - gc
+        - Prompt for replacement
+    - :%s
+        - Replace all instance in file
+    - :#,#s
+        - Replace within line range
+        - .,.
+            - Replace from current line number before(-) or after (+)
+## Search
+### Line
+- f \[character]
+    - Search for next character in line
+- F \[character]
+    - Search for previous character in line
+- ;
+    - Moves forward after search
+- ,
+    - Moves backwards after search
+### File
+- **General**
+    - -c
+        - Case insensitive
+- / \[pattern]
+    - Search forwards for pattern in file
+    - n 
+        - Find next
+    - N
+        - Find previous
+    - /
+        - Repeat previous search
+- ? \[pattern]
+    - Search backwards for pattern in file
+    - n
+        - Find next
+    - N
+        - Find previous
+    - ?
+        - Repeat previous search
+- *
+    - Search next word under cursor
+- #
+    - Search previous word under cursor
+- % (Bracket Match)
+    - Moves cursor to matching bracket
+- \S
+    - Non-whitespace character
+- \r
+    - Carriage return character
+## Commands
+- :q
+    - Quit lol
+- :w
+    - Write to file
+- :r
+    - Read from file
+- :e
+    - Open file
+- :Ex
+    - Open file explorer
+- :Sexplore
+    - Open explorer in horizontal pane
+- :Vexplore
+    - Open explorer in vertical pane
+- :Texplore
+    - Open explorer in new tab
+- :cd
+    - Print current directory
+- :put=range(i,j,step)
+    - Creates range of numbers below cursor
+- :put='\[string]'.\[i]
+    - Create dynamic range over static string
+- :for \[i] in range(start,stop,step)
+    - Similar to python for loop
+    - for i in range(1,10) | put='192.168.1.'.i | endfor
+### Other
+- :registers
+    - List all current registers in open files
+- :oldfiles
+    - List recent files that have been edited
+- :marks
+    - List marks
+- :delmarks \[i,j]
+    - Delete marks
+    - !
+        - Delete all marks
+### Splits
+- :split
+    - Open new file in split window
+- :vsplit
+    - Open new file in vertical window
+### Buffers
+- :ls
+    - List all open buffers
+- :b \[number]
+    - Switch to specific buffer
+- :bd \[number]
+    - Delete buffer
+### Tabs
+- :tabnew
+    - Opens new tab
+- :tabclose
+    - Closes current tab
+- :tabs
+    - List all tabs
+- :tabnext \[i]
+    - Next tab
+    - Go to the \[i] tab
+- gt
+    - Next tab
+- :tabprevious \[i]
+    - Prev tab
+    - Go back \[i] tabs
+- gT
+    - Prev tab
+- :tabfirst
+    - Jump to first tab
+- :tablast
+    - Jump to last tab
+- :tabmove \[i]
+    - Move tab to \[i] position
+## Marks
+- m\[i]
+    - Create mark \[i] at cursor
+    - Lowercase marks are unique for file
+    - Uppercase marks are global marks across files
+- '\[i]
+    - Jump to line of mark
+- `\[i]
+    - Jump to exact location of mark
+- \[command]'\[i]
+    - Execute command from current line to mark line
+- \[command]`\[i]
+    - Execute command from current character to mark character
+### Random
+- set fileformat=unix
+    - Set unix line endings
+- set fileformat=dox
+    - Set windows line endings
+
+
+
+
+
+
+
+
+

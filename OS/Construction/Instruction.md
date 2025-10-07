@@ -1,0 +1,4 @@
+- Low-level command that a [[CPU]] can execute to perform a specific operation
+- Encoded as machine code and are apart of instruction set
+	- [[x86 (ISA)]]
+	- [[ARM (Acorn RISC Machine)]]

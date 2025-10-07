@@ -1,0 +1,4 @@
+- One of the oldest forms of internet, using telephone lines to establish a connection via a modem
+- Speeds limited to 56 Kbps
+- Cannot use the phone and internet at the same time, unlike [[DSL (Digital Subscriber Line)|DSL]]
+- High Latency

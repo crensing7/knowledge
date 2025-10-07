@@ -1,0 +1,6 @@
+- Number of cycles per second that a [[CPU]] can handle
+- Determines how fast the CPU can process [[Instruction|instructions]]
+- Measured in GHz
+- Each cycle allows the CPU to perform basic operations like fetching, decoding, and execution
+- More [[Core|cores]] allow for better multitasking and parallel processing
+- Larger [[Cache|cache]] sizes allow for faster data retrieval

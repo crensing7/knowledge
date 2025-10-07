@@ -1,0 +1,7 @@
+- Temporary improvement over [[WEP (Wired Equivalent Privacy)|WEP]]
+- Encryption: [[TKIP (Temporal Key Integrity Protocol)|TKIP]]
+- Authentication: [[802.1X (Network Access Control)|802.1X]], [[PSK (Pre-Shared Key)|PSK]] 
+- Weaknesses
+	- [[TKIP (Temporal Key Integrity Protocol)|TKIP]] is weak and can be cracked
+	- Vulnerable to packet relay attacks
+	- [[MIC (Message Integrity Check)|MIC]] exploit

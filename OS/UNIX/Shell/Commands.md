@@ -1,0 +1,576 @@
+## Packages
+- apt (uses database, gets dependencies)
+	- show
+		- Show information about package
+    - install \[package]
+        - Installs package
+    - remove \[package]
+        - Removes package
+	- purge \[package]
+		- Uninstalls AND REMOVES CONFIGS
+	- update
+		- Checks for updates
+	- upgrade
+		- Performs updates
+	- autoremove
+		- Removes outdated packages
+	- list
+		- LIST ALL PACKAGES
+		- -i
+			- Only installed packages
+	- search \[string]
+		- Search all packages for \[string]
+- dpkg (local only, no deps)
+	- Package Installer
+	- -i
+		- Install package
+	- -r
+		- Remove package
+	- -P
+		- Uninstall AND REMOVE CONFIGS
+    - -l
+        - List installed packages 
+## Basic
+- !\[command]
+	- Re-runs last version of command
+	- !
+		- Re-runs last command
+- sudo
+	- Uses root permissions to run
+	- -l
+		- Shows permissions for current user
+	- install
+		- Copies files and adds permissions
+		- -o \[user]
+		- -g \[group]
+		- -m \[rwx]
+- su - \[username]
+	- Switch to user
+- chroot \[root]
+	- Runs command with specified root directory
+- help
+	- List builtin commands
+	- \[command]
+		- Help for builtin command
+- man
+	- Prints manual page for command
+	- --regex \[string]
+		- Find string in man pages
+- apropos \[string]
+	- Search man pages for string
+- echo \[string] 
+	- Print string to stdout 
+- clear
+	- Clears terminal
+- exit
+    - Exit terminal
+- history
+	- Prints last 500 commands
+- date
+	- Shows date
+- cal
+	- Shows calendar
+- bc
+	- Command line calculator
+- export \[variable]
+	- Marks variable to be inherited by child processes
+- hash
+	- Lists common commands and location in PATH
+	- -r
+		- Resets hash table
+	- -d
+		- Delete specific command from hash table
+## Files
+- ls
+	- Lists content of current dir
+	- -a
+		- Lists all files
+	- -l
+		- Extra info
+	- -s
+		- Display size
+	- -S
+		- Sort by size
+	- -F
+		- Append indicators
+	- -h
+		- Human-readable
+	- -d
+		- List directories only
+- touch
+	- Create empty file
+- rm
+	- Remove file
+- mv
+	- Move or rename file
+	- -r
+		- Don't overwrite files in destination
+- cp
+	- Copy file
+- ln \[flags] \[source] \[destination]
+	- Create link
+	- -s
+		- Symbolic link
+	- -v
+		- Verbose
+- dirname
+	- Prints ONLY file path
+- basename
+	- Prints ONLY file name
+- vim
+	- Opens terminal file editor
+	- -R
+		- Read-only mode
+- less
+	- Opens text viewer for large file
+- cat
+	- Views content of file
+- tee \[file]
+	- Write to stdout and file
+	- -a
+		- Append to file
+- stat
+	- Shows metadata for file
+- file
+	- Shows file type
+- head -n \[i]
+	- Returns i lines from head of file
+- tail -n \[i]
+	- Returns i lines from tail of file
+- diff
+	- Displays difference between two files
+    - -y
+        - Display side by side
+- uniq
+	- Finds unique lines in files
+	- -d
+		- Finds duplicates
+	- -u
+		- Finds uniq
+- cmp
+	- Returns 1 if files are different
+- wc
+    - List lines, word, characters in file
+- strings
+	- Returns human readable characters from file
+- grep \[string] \[file]
+	- Returns instance of string in file
+    - -w
+        - Only matches word, not substring
+    - -q
+        - Suppress output
+    - -n
+        - Line numbers
+    - -c
+        - Number of matching lines
+    - -r
+        - Recursive
+    - -v
+        - Displays lines that do not match
+    - --exclude-dir
+        - Exclude dir from search
+- jq
+	- .field
+		- Returns top level field
+	- .field.nested
+		- Returns nested field 
+	- .field\[0]
+		- Returns index of field array
+	- .field\[0].name
+		- Key from array object
+	- -r
+		- Raw output
+- sed \[regex] \[file]
+	- Edits file contents in single line
+	- -i
+		- Edit in place
+- awk \[pattern] \[file]
+	- Splits input into fields by delimiter and performs action
+	- -F 'delimiter'
+		- Specify delimiter
+	- '{print $\[#], $\[#]}'
+		- Prints # and # fields of input
+## Location
+- command -v \[command]
+    - Prints the location of command
+- which \[file]
+	- Prints path used by file on execution
+- whereis \[file]
+	- Finds binary and man pages 
+- whatis \[command]
+	- Describes usage of command
+- find \[path] \[flags] \[string]
+	- Searches path for string name
+    - -type 
+	    - f
+		    - File
+	    - d
+			- Directory
+    - -name
+        - Filter by name
+	- -size
+    - -iname
+        - Case-insensitive name search
+	- -exec \[command]
+		- \\;
+			- Single arguments
+		- +
+			- Multiple arguments
+    - -path \[path] -prune -o
+        - Do not descend into directory 
+- fzf
+	- Interactive find tool
+## Directories
+- cd
+	- Change dirs
+	- ..
+		+ Moves back one dir
+	- /
+		+ Moves to root dir
+	- ~
+		+ Moves to home dir
+	- -
+		- Toggles last two locations
+- mkdir
+	- Make dir
+	- /path/{dir1,dir2}
+		- Make multiple directories without retyping path
+	- -p
+		- Create parent directories if necessary
+	- -v
+		- Verbose
+- rmdir
+	- Remove dir
+- pwd
+	- Print working dir
+- tree
+	- Tree view of dirs
+- pushd \[directory]
+	- Adds directory to the top of the stack
+	- +N
+		- Rotates the stack left 
+	- -N
+		- Rotates the stack right
+- popd
+	- Removes the top directory from the stack
+- dirs
+	- List all directories in the stack
+	- -c
+		- Clear stack
+	- -p
+		- One entry per line
+	- -v
+		- Print indexes
+	- -\[i]
+		- Switch to index in stack
+## Info
+- id
+    - Displays user identity information
+        - UID, GID, Groups
+- who
+    - Shows who is currently logged into the system
+- uname
+    - -a
+        - Prints all available system information
+	- -r
+		- Prints kernel version
+- hostnamectl set-hostname \[name]
+	- Sets hostname system-wide properly
+- lsb_release
+    - -a
+        - Provides information about the Linux distribution
+            - Codename, description, version
+- neofetch
+    - Visual display of system information
+- uptime
+    - System uptime, number of users, system load averages
+- env
+    - Displays environment variables
+## Hardware
+- inxi -v 5
+	- Hardware information
+- lsof
+	- List open files
+	- -i :\[port]
+		- List what process is using port 
+- lscpu
+	- [[CPU]]
+- lspci
+	- [[GPU]]
+- lsblk
+	- [[STORAGE]]
+- free -h
+	- [[RAM]]
+- sudo dmidecode -t baseboard
+	- [[MOTHERBOARD]]
+- nproc
+	- Displays number of processor cores
+- arch
+    - Displays architecture information
+## Process
+- [[systemctl]]
+- ps
+	- List running processes
+	- -ef
+		- Print all 
+- kill -\[sig] \[pid]
+	- Send signal to process-id
+- top
+	- Basic task manager
+- htop
+	- Upgraded task manager
+- btop
+	- ULTRA task manager
+- bg %\[job]
+    - Send job to bg 
+- fg %\[job]
+    - Send job to fg
+- jobs
+	- Manage background jobs
+- nice
+	- Adjust process priority
+- pgrep \[process]
+	- Prints process id of process
+- pkill \[process]
+	- Send signal to process
+## Users
+- adduser \[username]
+    - Creates new user
+- usermod \[flags] \[group] \[user]
+    - Grant the user privileges
+    - -aG
+        - Add user to group
+	- -l \[old name] \[new name]
+		- Change username ONLY
+	- -d \[home dir] -m \[user]
+		- Change home directory
+- passwd \[flags] \[user]
+    - Sets password for current user with no flags
+    - -d
+        - Delete password for account
+## Groups
+- groupadd \[group]
+    - Create new group
+- groupmod 
+	- -n \[new group] \[old group]
+		- Change group names
+	- -g \[new gid] \[old group]
+- groupdel \[group]
+    - Delete group
+- groups \[user]
+    - View what groups a user belongs to
+## Permissions
+- umask \[xxx]
+	- Sets default file permissions
+- chown \[user:group] \[file/dir]
+    - Change the ownership of files and directories
+- chmod \[ugo]\[rwxst] \[file]
+	- ugo
+		- User
+		- Group
+		- Others
+	- rxwst
+		- Read
+		- Write
+		- Execute
+		- Setuid/Setgid
+		- Sticky bit
+## Networking
+- [[nmcli]]
+- [[iproute2|ip]]
+- ping \[hostname]
+	- -c \[#]
+		- Ping # of times
+- dig \[hostname]
+	- DNS lookup
+- wget \[URL] ^1de1f7
+	- -i
+		- Specify input file to be read line by line
+- curl 
+	- \[url]
+		- HTTP GET
+	- -O \[url/file]
+		- Download file
+	- -X POST -d \[data=data] \[url]
+		- HTTP POST data to url
+	- -i
+		- Include response headers in the output
+	- -v
+		- Include request headers
+	- -s
+		- Suppress output
+- hostname
+    - Host name
+	- -I 
+		- Show all [[IP Address (Internet Protocol Address)|IP]] addresses
+- nc \[flags] \[host] \[port]
+	- Read/Write data across networks
+	- -l
+		- Listen
+	- -v
+		- Verbose
+	- -k
+		- Stay open
+	- -p
+		- Port
+	- -z
+		- Check if port is open
+- ss
+	- List socket information
+	- -a
+		- Display all sockets
+	- -l
+		- Display only listening sockets
+	- -p
+		- Display process using socket
+	- -t
+		- Display [[TCP (Transport Control Protocol)|TCP]] sockets
+	- -u
+		- Display [[UDP (User Datagram Protocol)|UDP]] sockets
+## Storage
+- ncdu
+	- Interactive disk usage
+- df -h
+	- List usage information
+- fdisk -l
+	- List [[STORAGE]] information 
+- gdisk
+	- Partition drives GPT
+- findmnt \[dir]
+	- Finds mount point of directory
+- mkfs.\[file system] /dev/\[drive]
+    - Format the partition with file system 
+	- -m\[%]
+		- Reserved block percentage
+- e2label /dev/\[drive] "Label"
+    - Adds labels to drives
+- mkswap /dev/\[drive]
+	- Format partition as swap space
+- mount
+	- /dev/\[drive] /mnt/\[mount]
+	    - Mount drive
+	- -a
+		- Test mount drives
+- umount
+	- /mnt/\[mount]
+		- Unmount by mountpoint
+	- /dev/sdX
+		- Unmount by drive
+- du
+	- Prints disk usage
+	- -a
+		- Include files in list
+	- -h
+		- Human readable
+	- -s \[directory]
+		- List only total
+	- -c
+		- Print grand total
+	- --max-depth=\[i]
+		- Limit printing of subdirectories to specified level
+## Archives
+- rsync \[flags] \[source] \[destination]
+	- -v
+		- Verbose
+	- -a
+		- Archive mode, preserves permissions, timestamps, links, attributes
+		- Implicit (-rlptgoD)
+	- -r
+		- Recursive
+	- -n
+		- Dry run, tests command and does not move files
+	- -h
+		- Human readable output
+	- -e
+		- Specifies usage of remote shell
+- tar \[flags] \[name] \[files] \[directory] ^b8783f
+	- Create, manipulate, extract archives which are collections of files packed into one file
+	- -f
+		- Specify filename of the archive
+	- -c
+		- Create archive
+	- -x
+		- Extract archive
+	- -t
+		- List contents of archive
+	- -v
+		- Verbose
+- gzip \[flags] \[file]
+	- Used to compress files to gzip
+	- -d
+		- Uncompress
+	- -k
+		- Preserves original file and creates uncompressed copy
+- bzip2 \[flags] \[file]
+	- Similar to gzip but with better compression, but slower times
+	- -d
+		- Uncompress
+	- -k
+		- Preserves original file and creates uncompressed copy
+- xz \[options] \[file]
+	- -z
+		- Compress
+	- -d
+		- Decompress
+	- -k
+		- Keep file after compression
+	- -f
+		- Force overwrite
+	- -9
+		- Use highest compression level
+## Binaries
+- [[make]]
+- [[gcc (GNU Compiler Compilation)|gcc]]
+- [[gdb (GNU Debugger)|gdb]]
+- ld -o \[outfile] \[infile]
+	- Link binary for execution
+- ldd \[program]
+	- Shows shared libraries for program
+- ldconfig
+	- Updates linker cache, fixes library not found
+- nm \[library]
+	- Inspect symbols
+		- Functions
+		- Variables
+		- Debug info
+- [[strace]]
+- ltrace \[program]
+    - Used to trace library calls
+    - e \[call]
+        - Filter for specific call
+    - p
+        - Monitor calls for given process ID
+## Other
+- cut
+	- Remove sections from files
+- sort
+	- Sorts files
+- shred
+	- Obliterates contents of file
+- dump \[target] > \[output]
+	- Dumps contents of target file into output
+- load \[target] > \[input]
+	- Loads contents of input file into target
+- tr \[set1] \[set2] 
+    - Translate character sets in file
+	- 'a-zA-Z' 'A-Za-z'
+		- Swap case
+	- -d
+		- Removes characters
+- gpasswd \[flags] \[user] \[group]
+    - -a
+        - Add user to group
+    - -d
+        - Remove user from group
+    - -r
+        - Remove password from group
+    - A
+        - Set Admins
+    - M
+        - See the members of group
+- stty
+	- Change properties of terminal functions, alter commands
+- tput
+	- Used to interact with and control terminal capabilites
+- mcookie
+	- Generates random number used for security purposes

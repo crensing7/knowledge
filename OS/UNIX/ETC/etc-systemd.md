@@ -1,0 +1,8 @@
+- [[systemctl]]
+	- Used to control systemd
+- [[journalctl]]
+	- View logs for systemd
+- Main dirs
+	- system/
+	- user/
+	- [[etc-networkd (systemd)|network]]/

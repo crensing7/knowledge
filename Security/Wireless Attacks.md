@@ -1,0 +1,6 @@
+- Deauth 
+	- Patched in [[Wi-Fi Standards#^590af3|802.11ac]]
+- RF Jamming
+	- Interfere with the actual radio signal being sent
+- Wireless Jamming
+	- Sending random data to interfere with connection

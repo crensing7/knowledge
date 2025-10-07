@@ -1,0 +1,3 @@
+- Block of encoded text submitted to a [[CA (Certificate Authority)|CA]] when applying for a [[Digital Certificate]]
+- Contains information needed to create a certificate and binds your identity to your public key
+- Signed using the applicant's private key proving ownership and the corresponding public key

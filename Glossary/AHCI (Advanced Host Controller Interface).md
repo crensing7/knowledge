@@ -1,0 +1,3 @@
+- Interface for [[SATA (Serial Attached Technology Attachment)|SATA]] drives
+- Optimizes order of read/write operations
+- Supports hot-swapping

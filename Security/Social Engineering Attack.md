@@ -1,0 +1,8 @@
+- Misinformation/Disinformation
+	- Create fake users
+	- Create content
+	- Post on social media
+	- Amplify message
+	- Real users share the message
+	- Mass media picks up the story
+- Brand Impersonation

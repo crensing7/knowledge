@@ -1,0 +1,3 @@
+- Improved version of Diffie-Hellman using elliptic curves instead of prime numbers
+- Stronger security with smaller keys
+- Vulnerable to [[Side-Channel Attacks|side-channel]] attacks

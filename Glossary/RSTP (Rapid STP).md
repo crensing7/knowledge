@@ -1,0 +1,44 @@
+- All switches originate BPDUs instead of just the root bridge
+	- Max age of 6 seconds instead of 20
+- Port Cost
+	- 10  Mbps : 2,000,000
+	- 100 Mbps :   200,000
+	- 1   Gbps :    20,000
+	- 10  Gbps :     2,000
+	- 100 Gbps :       200
+	- 1   Tbps :        20
+- Port States
+	- Discarding
+		- Receive BPDU
+		- No Frame Forward
+		- No [[MAC Address (Media Access Control Address)|MAC]] learning
+	- Learning
+		- Send/Receive BPDU
+		- No Frame Forward
+		- [[MAC Address (Media Access Control Address)|MAC]] learning
+	- Forwarding
+		- Send/Receive BPDU
+		- Frame Forward
+		- [[MAC Address (Media Access Control Address)|MAC]] learning
+- Port Roles
+	- Root Port
+		- Port closest to the root bridge
+		- Root bridge does not have root port
+	- Designated Port
+		- Port on a segment that sends the best BPDU
+	- Alternate Port
+		- Superior BPDU from different switch
+		- Discarding Port
+	- Backup Port
+		- Superior BPDU from same switch
+		- Discarding Port
+- Link Types
+	- Edge
+		- Port that is connected to an end host
+		- Portfast
+	- Point-to-point
+		- Port that is connected to a switch
+		- Full duplex
+	- Shared 
+		- Port that is connected to a hub
+		- Half duplex

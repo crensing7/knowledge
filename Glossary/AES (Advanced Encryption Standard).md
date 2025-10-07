@@ -1,0 +1,5 @@
+- Type      : Symmetric
+- Block Size: 128-bit
+- Key Length: 256-bit
+- Rounds    : 14
+- Highly secure, used in modern applications

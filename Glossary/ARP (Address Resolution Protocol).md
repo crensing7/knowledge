@@ -1,0 +1,14 @@
+- Network protocol used to map an [[IP Address (Internet Protocol Address)|IP address]] to a [[MAC Address (Media Access Control Address)|MAC address]] within a [[LAN (Local Area Network)|LAN]]
+- Operation
+	- Device A wants to communicate with Device B
+	- Device A sends a [[Broadcast Address|broadcast]] ARP Request for specific [[IP Address (Internet Protocol Address)|IP address]]
+	- Device B responds with unicast ARP Reply, providing [[MAC Address (Media Access Control Address)|MAC address]]
+	- Device A stores mapping in ARP [[Cache|cache]]
+- Structure
+	- SRC IP
+	- DST IP
+	- SRC MAC
+	- DST MAC
+		- FF:FF:FF:FF:FF:FF
+- Table
+	- Held by routers, matches up [[IP Address (Internet Protocol Address)|IP Addresses]] with [[MAC Address (Media Access Control Address)|MAC]] addresses

@@ -1,0 +1,7 @@
+- 128 bits
+- 5.3 * 10 ^ 36 possible values
+- xxxxxxxx-xxxxMxxx-Nxxx-xxxxxxxxxxxx
+- M = Version
+	- 0110 for Version 4
+- N = Variant
+	- 10** for RFC 4122 compliance

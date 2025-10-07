@@ -1,0 +1,12 @@
+- Attackers pretend to be someone they aren't
+- Methods
+	- Use details from reconnaissance
+	- Attack the victim as someone higher in rank
+	- Use technical jargon
+	- Be friendly
+- Goal
+	- Extract information
+	- Identity fraud
+	- Credit card fraud
+	- Bank fraud
+	- Loan fraud

@@ -1,0 +1,11 @@
+- Availability
+- Resilience
+	- Mean time to repair
+- Cost
+- Responsiveness
+- Scalability
+- Ease of deployment
+- Risk transference
+- Ease of recovery
+- Patch availability
+- Power

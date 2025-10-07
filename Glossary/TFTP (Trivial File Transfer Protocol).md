@@ -1,0 +1,28 @@
+- Standardized in 1981, released after FTP but is not a replacement
+- Only allows a client to copy a file to or from a server
+- No authentication, servers respond to all requests 
+- No encryption, all data sent in plain text
+- Best used in controlled environment to transfer small files quickly
+- [[TCP-UDP Ports#^50e04d|Port 69]] - [[UDP (User Datagram Protocol)|UDP]]
+- Reliability
+	- Every message gets ACK
+	- Timers are used for retransmission after missed ACK
+- Phases
+	- Connection
+		- Request
+		- Response
+	- Data Transfer
+		- Data
+		- ACK
+	- Termination
+		- Final ACK
+- TID (Transfer Identifier)
+	- Client sends first message
+		- Source: Client TID
+		- Destination: UDP 69
+	- Server sends response
+		- Source: Server TID 
+		- Destination: Client TID 
+	- Client sends next message
+		- Source: Client TID
+		- Destination: Server TID

@@ -1,0 +1,160 @@
+- [[Dynamic Routing]] [[IGP (Interior Gateway Protocol)|IGP]] protocol
+- Link State
+	- Every router advertises information about its interfaces to its neighbors
+	- Each router independently uses this map to calculate the best routes to each destination
+	- This method is more [[CPU]] intensive but is much faster at adapting to changes in the network
+	- LSA (Link State Advertisement)
+		- Routers will flood LSA until area has the same LSDB
+		- Store information about the network
+		- Flooded every 30 minutes by default
+	- LSDB (Link State Database)
+		- Store LSA in organized structure
+	- Router ID ^boson
+		- Election
+			- Highest IP address among loopback
+			- Highest IP address among interfaces
+- ==Dijkstra Algorithm
+- Versions 
+	- v1 : Legacy
+	- v2 : IPv4
+	- v3 : IPv6
+- Operation
+	- Become neighbors with other routers connected to the same segment
+	- Exchange LSA with neighbor routers
+	- Calculate the best routes to each destination and insert into routing table
+- Areas
+	- Used to divide up a network for efficiency
+	- Set of routers that share the same LSDB
+	- Must be contiguous, cannot be split up like a [[VLAN (Virtual LAN)|VLAN]]
+	- Interfaces in the same [[Subnet]] must be in the same area
+	- Area 0 : Backbone
+		- All other areas must connect to this area
+		- All areas must have ABR connected to backbone
+- Router Types
+	- Backbone Router
+		- Connected to Area 0
+		- Can also be an ABR
+	- Internal Router
+		- All interfaces in the same area 
+	- ABR (Area Border Router)
+		- Interfaces in multiple areas
+		- Maintain a separate LSDB for each area they are connected to
+		- Recommended to connect to maximum of two areas
+	- ASBR (Autonomous System Boundary Router)
+		- Connects to external network
+		- 'default-information originate' command
+- Route Types
+	- Intra-Area Route
+		- Route to a destination inside the same area
+	- Interarea Route
+		- Route to a destination outside the area
+- Metric
+	- Reference / Interface Bandwidth = Cost
+	- Default is 100mbps which is not fast enough anymore
+		- Should be changed to a higher value such as 100,000
+		- Loopback interfaces have a value of 1, so make next lowest value equal to 10 to properly differentiate
+- Messages
+	- OSPF Hello
+		- Sent upon interface activation
+		- Interval determined by timer, default 10 seconds
+		- [[Multicast Address]] : 224.0.0.5
+		- [[IP Ports#^18c1d4|IP Protocol 89]]
+		- Structure
+			- RID
+			- Neighbor RID
+			- Type
+				- 1 : Hello
+				- 2 : DBD
+				- 3 : LSR
+				- 4 : LSU
+				- 5 : LSAck
+- Neighbor State
+	- Down
+		- 1 > 2
+		- Neighbor RID unknown
+	- Init
+		- 1 > 2
+		- Hello received
+	- 2-way
+		- 2 > 1
+		- Neighbor RID entered in response
+		- 1 > 2
+		- Hello resent 
+	- Exstart
+		- 1 <> 2
+		- DBD (Database Description) Packets
+			- Higher RID becomes Master
+			- Lower RID becomes Master
+	- Exchange
+		- 1 <> 2
+		- Send list of known LSA, not information within them
+		- Compare lists to see which information needs to be sent next
+	- Loading
+		- 1 <> 2
+		- Routers send LSR (Link State Request) messages to request the missing LSA from database
+		- Routers send LSU (Link State Update) messages which contain the actual LSA that are needed
+		- Routers respond with LSAck to show they received the LSAs
+	- Full
+		- Both routers have identical LSDB
+		- Continue to listen for Hello packets (10 sec) to maintain the relationship
+		- Dead timer (40 sec) is reset upon receiving Hello packet
+			- Will remove neighbor if timer expires
+- Network Type
+	- Broadcast
+		- Enabled by default on [[Ethernet Standards|Ethernet]] and FDDI (Fiber Distributed Data Interfaces)
+		- DR/BDR 
+			- Must be enabled on each subnet
+			- Allows Full state adjacency
+			- BDR will immediately bypass election and become DR
+			- Election will retain until OSPF reset
+			- [[Multicast Address]] : 224.0.0.6
+			- Exchange LSA
+		- DROther
+			- Any other routers in the subnet
+			- DROther neighbors will only be 2Way state
+			- Do not exchange LSA
+		- Election
+			- Highest OSPF interface priority
+				- 0 will disable election
+			- Highest OSPF Router ID
+	- Point-to-Point
+		- Enabled by default on serial [[PPP (Point-to-Point Protocol)|PPP]] and HDLC (High-Level Data Link Control)
+		- No DR/BDR because there are only two routers 
+			- Full adjacency 
+		- One side is DCE (Data Communications Equipment)
+			- Needs to specify clock rate for speed of connection
+		- Other side is DTE (Data Terminal Equipment)
+	- Non-broadcast
+		- Enabled by default on Frame Relay and X.25
+		- Hello timer : 30
+		- Dead timer  : 120
+- Neighbor Requirements
+	- No neighbor state
+		- Area number must match
+		- Interfaces must be in the same subnet
+		- OSPF process must be UP
+		- Router ID must be unique
+		- Interfaces must share same Hello and Dead timer values
+		- Authentication settings must match
+			- Passwords on the routers
+	- Neighbor state will have errors 
+		- [[IP Address (Internet Protocol Address)|IP]] [[MTU (Maximum Transmission Unit)|MTU]] must be the same
+		- Network type must match
+- LSA Types
+	- 1 : Router
+		- Every OSPF router generates this
+		- Identifies the router with its ID
+		- Lists networks attached to the enabled interface
+	- 2 : Network
+		- Generated by the DR of each 'multi-access' network
+		- Lists the routers which are attached to the multi-access network
+	- 3 : AS External
+		- Generated by ASBR
+		- Describe routes to destinations outside of the AS domain
+
+
+
+
+
+
+

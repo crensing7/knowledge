@@ -1,0 +1,4 @@
+- Feature the automatically assigns an [[IP Address (Internet Protocol Address)|IP address]] when a [[DHCP (Dynamic Host Configuration Protocol)|DHCP]] [[Glossary/Server|server]] is unavailable
+- Allows devices to communicate on the same [[Network|network]] but does not connect to the internet
+- Address Range
+	- 169.254.0.0 - 169.254.255.255

@@ -1,0 +1,2 @@
+- Used to share routes between different autonomous systems
+- [[BGP (Border Gateway Protocol)|BGP]]

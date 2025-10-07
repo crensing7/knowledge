@@ -1,0 +1,4 @@
+- Cisco solution that allows [[Router|routers]] to dynamically create a [[LAN Architecture#^9d5400|full mesh]] of [[IPSec (IP Security)|IPSec]] [[Tunnel|tunnels]] without having to manually configure every one
+- Method
+	- Configure IPSec tunnels to a hub site
+	- Hub router gives each router information about how to form a tunnel with the other routers

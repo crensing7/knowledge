@@ -1,0 +1,21 @@
+- Beginner
+    - Ubuntu
+    - Pop
+    - elementary
+    - Mint
+    - Zorin
+    - Solus
+- Intermediate
+	- Garuda
+    - Endeavor
+    - Manjaro
+    - MX
+    - Fedora
+    - OpenSUSE
+- Expert
+    - Arch
+    - Gentoo
+    - Slackware
+    - LFS
+    - Qubes
+    - Nix

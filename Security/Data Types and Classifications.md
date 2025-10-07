@@ -1,0 +1,29 @@
+- Types
+	- Regulated
+		- Third-party sets rules for protection
+	- Trade Secret
+		- Unique to company
+	- Intellectual Property
+		- Copyright and trademark restrictions
+	- Legal 
+		- Records are public but personal information is private
+	- Financial
+		- Company statements
+- Classifications
+	- Sensitive
+		- Proprietary
+			- Data that is the property of an organization
+			- May also include trade secrets
+		- PII (Personally Identifiable Information)
+			- Data that can be used to identify an individual
+			- Name, DOB, SSN, Biometrics
+		- PHI (Protected Health Information)
+			- Stats, care records, payments
+	- Confidential
+		- Very sensitive, must be approved to view
+	- Public/Unclassified
+		- No restrictions
+	- Private/Classified
+		- May require an NDA
+	- Critical
+		- Always available

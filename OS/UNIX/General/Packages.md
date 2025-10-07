@@ -1,0 +1,22 @@
+- Managers
+	- SNAP
+		- Universal packages for Linux
+	- APT (Advanced Package Tool)
+		- Ubuntu, Debian
+		- apt install .deb
+	- DNF (Dandified YUM)
+		- Fedora, CentOS
+		- dnf install .rpm
+	- Pacman
+		- Arch Linux
+		- 'pacman' command
+		- .pkg.tar.xz packages
+- Personal
+	- git
+	- vim
+	- gimp
+	- libreoffice
+	- vlc
+	- fzf
+	- btop
+	- tealdeer

@@ -1,0 +1,3 @@
+- Proxy protocol that routes network traffic between a client and a server
+- Hides client's [[IP Address (Internet Protocol Address)|IP address]] and bypasses firewalls, geo-restrictions
+- Supports [[UDP (User Datagram Protocol)|UDP]] and [[TCP (Transport Control Protocol)|TCP]]

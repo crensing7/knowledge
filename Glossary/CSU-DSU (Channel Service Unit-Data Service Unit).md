@@ -1,0 +1,6 @@
+- Connects a digital WAN line to a [[Router]]
+- CSU
+	- Manages the line connection to the provider
+	- Performs signal timing and line conditioning
+- DSU
+	- Converts digital data from the LAN into the format required by the WAN

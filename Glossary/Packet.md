@@ -1,0 +1,96 @@
+- PDU for [[OSI Model (Open Systems Interconnection Model)|OSI]] and [[TCP-IP Model]]
+- Contains [[IP Address (Internet Protocol Address)|IP addresses]] 
+- Used to route data across different networks
+- IPv4 Header Structure
+	- Version
+		- 4 bits
+		- 0100 = IPv4
+	- IHL (Internet Header Length)
+		- 4 bits
+		- 4 * bit value = Total length of header only 
+		- Minimum = 20 bytes (no options field)
+		- Maximum = 60 bytes (full options field)
+	- [[DSCP (Differentiated Services Code Point)|DSCP]] 
+		- 6 bits
+		- Used for [[QoS (Quality of Service)|QoS]]
+	- ECN (Explicit Congestion Notification)
+		- 2 bits
+		- Provides end-to-end notification of network congestion
+		- Optional and requires support from both endpoints
+	- Total Length
+		- 16 bits
+		- Indicates total length of packet
+	- Identification
+		- 16 bits
+		- Determines what packet fragments belong to
+		- Packets are fragmented if larger than the [[MTU (Maximum Transmission Unit)|MTU]]
+		- Receiving host uses this identification to reassemble fragments into original packet
+	- Flags
+		- 3 bits
+		- Used to control and identify fragments
+		- Bit 0 
+			- Always 0
+		- Bit 1 
+			- 1 : Do not fragment
+		- Bit 2 
+			- 0 : Last fragment
+			- 1 : More fragments 
+	- Fragment Offset Field
+		- 13 bits
+		- Used to indicate the position of the fragment within the original packet
+		- Allows receiver to reassemble even if packets arrive out of order
+	- TTL (Time To Live)
+		- 8 bits
+		- [[Router|Routers]] will drop packets with TTL 0
+		- Used to prevent infinite loops
+		- Currently used to indicate hop count, or the maximum number of routers it can touch before being eliminated
+		- Originally designed to indicate the packet's maximum lifetime in seconds
+		- Default is 64
+	- Protocol
+		- 8 bits
+		- Indicates the protocol of the [[OSI Model (Open Systems Interconnection Model)#^eda059|Layer 4]] [[PDU (Protocol Data Units)|PDU]]
+		- 1  : [[ICMP (Internet Control Message Protocol)|ICMP]]
+		- 6  : [[TCP (Transport Control Protocol)|TCP]]
+		- 17 : [[UDP (User Datagram Protocol)|UDP]]
+		- 89 : [[OSPF (Open Shortest Path First)|OSPF]]
+	- Header Checksum field
+		- 16 bits
+		- Checksum for errors in the header
+	- Source [[IP Address (Internet Protocol Address)|IP address]]
+		- 32 bits
+	- Destination [[IP Address (Internet Protocol Address)|IP address]]
+		- 32 bits
+	- Options
+		- 0 - 320 bits
+		- Rarely used
+- IPv6 Header Structure
+	- Version
+		- 4 bits
+		- 0110 = IPv6
+	- Traffic Class
+		- 8 bits
+		- [[QoS (Quality of Service)|QoS]]
+	- Flow Label
+		- 20 bits
+		- Identify traffic flows, similar to [[TCP (Transport Control Protocol)|TCP]]
+	- Payload Length
+		- 16 bits
+		- Indicates length of payload in bytes
+	- Next Header
+		- 8 bits
+		- Indicates header of encapsulated segment, [[TCP (Transport Control Protocol)|TCP]]/[[UDP (User Datagram Protocol)|UDP]] 
+		- Same function as IPv4 Protocol field
+	- Hop Limit
+		- 8 bits
+		- TTL decreased by 1 for each router
+	- Source Address
+		- 128 bits 
+	- Destination Address
+		- 128 bits
+
+
+
+
+
+
+

@@ -1,0 +1,2 @@
+- Encrypted proxy
+- Only supports [[TCP (Transport Control Protocol)|TCP]]

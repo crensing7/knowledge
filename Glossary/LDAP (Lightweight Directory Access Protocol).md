@@ -1,0 +1,8 @@
+- Open standard for accessing and maintaining directory information
+- Most commonly used with Microsoft Active Directory
+- Non-encrypted by default
+- [[TCP-UDP Ports#^7a8ca9|Port 389]] - [[TCP (Transport Control Protocol)|TCP]]
+- Usage
+	- Central user authentication
+	- Email systems
+	- Network access control

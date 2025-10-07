@@ -1,0 +1,22 @@
+- Kernel Mode
+	- NT [[Kernel]]
+	    - [[Process]] management
+	    - [[RAM|Memory]] management
+	    - Hardware abstraction
+	    - System calls
+	- Executive Services
+	    - Object Manager
+	        - Manages system objects
+	    - Security Reference Monitor
+	        - Enforces security policies and access control
+	    - I/O Manager
+	        - Handles input and output operations, including device communication
+- User Mode
+	- Win32 Subsystem
+	    - Implements the Windows [[API (Application Programming Interface)|API]]
+	    - Provides the primary interface for application to interact with the OS
+	- UI Components
+	    - DWM (Desktop Window Manager)
+	        - Manages graphical desktop composition
+	    - Explorer.exe
+	        - Provides the graphical user interface

@@ -1,0 +1,12 @@
+- Command-line interpreter that processes commands and interacts with the operating system
+- [[LINUX Workflow]], [[DOS]], PowerShell, [[RUN]]
+- Example commands
+	- [[AWK]]
+	- [[GIT]]
+	- [[SED]]
+	- [[TMUX]]
+	- [[VIM]]
+	- [[NMAP (TBD)]]
+	- [[nmcli]]
+	- [[OPENSSL]]
+	- [[ssh]]

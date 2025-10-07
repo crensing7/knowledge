@@ -1,0 +1,13 @@
+- Device capable of [[Switch]] and [[Router]] functions
+- Functions
+	- Assign [[IP Address (Internet Protocol Address)|IP addresses]] and default route to interfaces
+	- Configure routing table
+	- Can be used for inter-VLAN routing
+- SVI (Switch Virtual Interface) ^50fbbd
+	- Create virtual interfaces for each [[VLAN (Virtual LAN)|VLAN]] and assign them an [[IP Address (Internet Protocol Address)|IP]] address
+	- Configure end host to use the SVI instead of the default gateway 
+	- Requirements
+		- [[VLAN (Virtual LAN)|VLAN]] must exist on the switch
+		- Switch must have at least one access port in the [[VLAN (Virtual LAN)|VLAN]] in the up/up state AND/OR one trunk port that allows the [[VLAN (Virtual LAN)|VLAN]] in an up/up state
+		- [[VLAN (Virtual LAN)|VLAN]] must not be shutdown
+		- SVI must not be shutdown

@@ -1,0 +1,3 @@
+- Open standard, uses master and backup
+- [[Multicast Address]] : 224.0.0.18
+- Virtual MAC : 0.0.0.0.5e00.01xx (group number)

@@ -1,0 +1,264 @@
+- Users
+	- \Users
+	    - Contains user-specific data and profiles
+	- \Users\AppData
+	    - Stores application specific data and settings for individual user accounts
+	- \Users\AppData\Local
+	    - Folder stores data that is specific to a particular user and application but is not typically synced across multiple devices
+	    - May include cached data, temp files, settings
+	- \Users\AppData\LocalLow
+	    - Intended for low-integrity applications, such as web browsers running in protected mode
+	    - Typically used to store data that requires limited access privileges and is considered less secure
+	- \Users\AppData\Roaming
+	    - Folder contains data that is synchronized across multiple devices and user profiles
+- Program
+	- \Program Files
+	    - Most third-party applications are installed by default
+	- \Program Files x86
+	    - Stores 32 bit applications
+	- \Program Data
+	    - Directory stores application data and settings shared among all users on the system
+- Windows
+	- \Windows
+	    - Contains the core files of the operating system
+	    - Includes
+	        - System files
+	        - Device [[Driver|drivers]]
+	        - [[Library|Libraries]]
+	- \Windows\addins
+	    - Legacy, FXSEXT.ecf file that supports faxing
+	- \Windows\appcompat
+	    - Legacy, Files and configurations for compatibility settings and patches
+	- \Windows\apppatch
+	    - Legacy, Files and configurations for compatibility settings and patches
+	- \Windows\AppReadiness
+	    - Manage Microsoft Store application initialization
+	- \Windows\assembly
+	    - Manages GAC (Global Assembly Cache), the central repo for .NET assemblies
+	- \Windows\bcastdvr
+	    - Allows you to record and broadcast your PC gameplay through the Xbox app 
+	- \Windows\Branding
+	    - Stores branding assets related to Windows OS, used by OEM's
+	- \Windows\CbsTemp
+	    - Temp files for CBS (Component-Based Servicing)
+	- \Windows\containers
+	    - Windows Containers allow the deployment and management of containerized applications
+	- \Windows\CSC
+	    - Client Side Caching, used to access network locations even when offline 
+	- \Windows\Cursors
+	    - Yep it got cursors in it
+	- \Windows\debug
+	    - Contains various system logs
+	- \Windows\diagnostics
+	    - Stores information on various system health and performance metrics
+	- \Windows\DiagTrack
+	    - BUILT IN TELEMETRY, FUCK YOU
+	- \Windows\DigitalLocker
+	    - Legacy, used to store information from Windows Marketplace, (Microsoft Store)
+	- \Windows\Downloaded-Program-Files
+	    - Legacy, used by Internet Explorer to store ActiveX controls
+	- \Windows\ELAMBKUP
+	    - Early Launch Antimalware Backup location
+	- \Windows\en-US
+	    - Contains language specific-resource .mui (Multilingual User Interface) files
+	- \Windows\Fonts
+	    - Font files used by the system and applications
+	- \Windows\GameBarPresenceWriter
+	    - Component that is notified when a game's presence state changes
+	- \Windows\Globalization
+	    - Files related to localization and internationalization
+	- \Windows\Help
+	    - Contains OEM and license information 
+	- \Windows\IdentityCRL
+	    - Legacy, created by Windows Live Sign-In Assistant
+	- \Windows\IME
+	    - Component that allows users to generate characters not available on the keyboard
+	- \Windows\ImmersiveControlPanel
+	    - Rebranded 'Settings', has xml config file with all settings on it :0
+	- \Windows\InboxApps
+	    - Has Bing Search and Copilot, FUCK YOU
+	- \Windows\INF
+	    - [[Driver|Driver]] installation files and setup information for components
+	- \Windows\InputMethod
+	    - Stores files used to manage input and language settings
+	- \Windows\L2Schemas
+	    - XML files for various communication settings and configuration
+	- \Windows\LanguageOverlayCache
+	    - Files used during localization and language settings management
+	- \Windows\LiveKernelReports
+	    - Holds memory dump files when a system crash or [[Kernel|kernel]] error occurs
+	- \Windows\Logs
+	    - Various log files
+	- \Windows\Media
+	    - Contains Windows sound media files
+	- \Windows\Microsoft.NET
+	    - Stores files, [[Library|libraries]], components for .NET framework
+	- \Windows\Migration
+	    - Legacy, temp folder for Windows upgrades and data migration
+	- \Windows\Minidump
+	    - File that contains the smallest amount of useful information after a crash
+	- \Windows\ModemLogs
+	    - Contains errors related to modem connectivity
+	- \Windows\OCR
+	    - Optical Character Recognition extracts text from image
+	- \Windows\OfflineWebPages
+	    - Legacy, contains web pages saved from Internet Explorer for offline access
+	- \Windows\Panther
+	    - Logs and setup files related to Windows upgrades
+	- \Windows\Performance
+	    - Legacy, Contains WinSAT (System Assessment Tool) logs
+	- \Windows\PLA
+	    - Performance, Logs, and Alerts collects data based on parameters then writes to log
+	- \Windows\PolicyDefinitions
+	    - Contains .admx and .adml files for group policy administration 
+	- \Windows\Prefetch
+	    - Files used to speed up the [[Bootloader|boot]] process and application startup times
+	- \Windows\PrintDialog
+	    - Manages printtickets and printqueue
+	- \Windows\Provisioning
+	    - Contains .ppkg files to configure settings 
+	- \Windows\Registration
+	    - Contains information on Windows activation and registration
+	- \Windows\RemotePackages
+	    - Stores packages related to RDS (Remote Desktop Service)
+	- \Windows\rescache
+	    - Stores file related to caching of system resources to improve performance
+	- \Windows\Resources
+	    - Contains standard and ease of access themes
+	- \Windows\SchCache
+	    - Stores schema cache files
+	- \Windows\schemas
+	    - Contains XSD schema files  
+	- \Windows\security
+	    - Stores logs and files related to system security policies
+	- \Windows\ServiceProfiles
+	    - Contains local and network service profiles
+	- \Windows\ServiceState
+	    - Stores information on current state of system services
+	- \Windows\servicing
+	    - Contains TrustedInstaller and config files
+	- \Windows\Setup
+	    - State.ini file for status of Windows installation
+	- \Windows\ShellComponents
+	    - Files related to start menu, taskbar, file explorer
+	- \Windows\ShellExperiences
+	    - Contains [[DLL (Dynamic Linked Library)|DLLs]] for Windows Shell
+	- \Windows\SKB
+	    - Contains language model files for grammar and dictionary
+	- \Windows\SoftwareDistribution
+	    - Temp files and information about Windows Update
+	- \Windows\Speech
+	    - Legacy, resources for speech recognition, dictation, text-to-speech
+	- \Windows\Speech_OneCore
+	    - Modern approach to speech used in OneCore for cross-platform services
+	- \Windows\System
+	    - Contains data for speech functionality
+	- \Windows\SystemApps
+	    - Contains binaries and configs for built in system applications
+	- \Windows\SystemResources
+	    - Various system resource files related to theme or visual elements
+	- \Windows\SystemTemp
+	    - Temp files for Microsoft Edge, other system applications
+	- \Windows\SysWOW64
+	    - 32-bit system files and libraries for compatibility
+	- \Windows\TAPI
+	    - Telephony Application Programming Interface, VoIP, telephones
+	- \Windows\Tasks
+	    - Stores tasks created by Task Scheduler
+	- \Windows\Temp
+	    - Stores temporary data for user installed applications
+	- \Windows\twain_32
+	    - Contains wiatwain.ds compatibility [[Driver|driver]] between twain and WIA 
+	- \Windows\Vss
+	    - Snapshots, temp files, or logs related to VSS service
+	- \Windows\WaaS
+	    - Contains logs and configs related to WaaS update process
+	- \Windows\Web
+	    - Wallpapers :|
+	- \Windows\WinSxS
+	    - Critical system directory that stores multiple versions of system files, [[DLL (Dynamic Linked Library)|DLLs]] and components
+	- System32
+		- \System32
+		    - Holds important system files and [[Library|libraries]] required for the operation of Windows
+		- \System32\0409
+		    - LCID (Locale Identifier) for the United States, contains language resources
+		- \System32\AdvancedInstallers
+		    - cmiv2.dll enables management through WMI-based queries and management tasks
+		- \System32\AppLocker
+		    - Allows admins to control what applications can be run on the system
+		- \System32\appraiser
+		    - TELEMETRY FUCK YOU 
+		- \System32\AppV
+		    - Contains system files for App-V
+		- \System32\A-Volute
+		    - Contains audio drivers for Nahimic
+		- \System32\Boot
+		    - winload.exe, Windows OS loader which loads the kernel and drivers during the boot
+		    - Receives control after bootmgr reads the BCD store and initializes settings 
+		- \System32\Bthprops
+		    - Files related to Bluetooth properties and functionalities
+		- \System32\Catroot
+		    - Stores .cat security catalogs that contain digital signatures
+		- \System32\catroot2
+		    - Contains temp files and catalog files that are required during the installation of Windows updates and service packs
+		- \System32\CodeIntegrity
+		    - Contains files that support CI features
+		- \System32\Com
+		    - Files related to the COM infrastructure
+		- \System32\compatrel
+		    - Stores logs and diagnostics for CTR (Compatibility Telemetry Release)
+		- \System32\config
+		    - Stores the system's registry hive files
+		- \System32\Configuration
+		    - Holds information relating to LSC and DSC configs
+		- \System32\ContainerSettingsProviders
+		    - Configs for Windows container management infrastructure
+		- \System32\DDFs
+		    - Stores .xml config files for Digital Document Filing
+- Files
+	- \Windows\bfsvc.exe
+	    - [[Bootloader|Boot]] File Servicing Utility, updates and configures the BCD (Boot Configuration Data) store, which contains information about how the operating system starts
+	- \Windows\bootstat.dat
+	    - Logs about the status of previous [[Bootloader|boot]], startup diagnostics, last known good config
+	- \Windows\DirectX.log
+	    - Log files for DirectX, duh
+	- \Windows\DPINST.log
+	    - Log file generated by Driver Package Installer
+	- \Windows\DtcInstall.log
+	    - Log file related to installation of the MSDTC service in Windows
+	- \Windows\HelpPane.exe
+	    - Launches Windows Help and Support
+	- \Windows\hh.exe
+	    - Responsible for displaying .chm (Compiled HTML Help) files
+	- \Windows\lsasetup.log
+	    - Log file generated during the setup of LSA (Local Security Authority)
+	- \Windows\MEMORY.DMP
+	    - Contains snapshot of RAM at the time of BSOD, can be used for troubleshooting
+	- \Windows\mib.bin
+	    - Stores information related to MIB (Management Information Base)
+	- \Windows\PFRO.log
+	    - Pending File Rename Operations, log file used to track operations that cannot be completed until the next system reboot
+	- \Windows\Professional.xml
+	    - Associated with unattended installation scripts or deployment configurations
+	- \Windows\setupact.log
+	    - Log file generated by Windows during installation or upgrade process
+	- \Windows\setuperr.log
+	    - Log file generated by Windows for errors during upgrade process
+	- \Windows\splwow64.exe
+	    - Allows 32 bit applications to interact with 64 bit print [[Driver|drivers]] 
+	- \Windows\system.ini
+	    - Ancient, used to configure settings for Windows 3.1 XD
+	- \Windows\twain_32.dll
+	    - [[DLL (Dynamic Linked Library)|DLLs]] for TWAIN service that allows for interaction with scanning devices
+	- \Windows\win.ini
+	    - Ancient, used to manage user settings and application settings for Windows 3.1 XD
+	- \Windows\WindowsShell.Manifest
+	    - Contains metadata about the Windows Shell GUI
+	- \Windows\WindowsUpdate.log
+	    - Deprecated, used to contain log files that are now ETW traces 
+	- \Windows\winhelp32.exe
+	    - Ancient, used to display .hlp files in Windows 3.1 XD
+	- \Windows\WMSysPr9.prx
+	    - Provides encoding and decoding profiles for WMP (Windows Media Player)
+	- \Windows\write.exe
+	    - Ancient, simple word processing application that was included in Windows 1!!!!!! 

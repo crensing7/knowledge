@@ -1,0 +1,3 @@
+- Companion protocol to [[RTP (Real-Time Transport Protocol)|RTP]], used for monitoring and managing real-time transmissions
+- Collects statistics on packet loss, jitter, latency, network congestion
+- Sends periodic reports

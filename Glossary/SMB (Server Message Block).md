@@ -1,0 +1,3 @@
+- Network file-sharing protocol that allows computer to share files, printers, other resources over a network
+- Used in [[WINDOWS|Windows]] environments but is supported on [[LINUX|Linux]] through Samba
+- Supports authentication

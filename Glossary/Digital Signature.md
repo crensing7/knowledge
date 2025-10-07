@@ -1,0 +1,3 @@
+- Cryptographic mechanism that serves as an electronic equivalent of a handwritten signature
+- Provides a way to verify [[CIA (Confidentiality, Integrity, Availability)|authenticity and integrity]] of a digital message
+- Sender hashes the data and then encrypts using their private key

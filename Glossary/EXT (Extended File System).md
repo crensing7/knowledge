@@ -1,0 +1,9 @@
+- EXT2
+	- 1993 (Linux)
+	- Basic, no journaling
+- EXT3
+	- 2001 (Linux)
+	- Journaling
+- EXT4
+	- 2008 (Linux)
+	- Larger file and volume support

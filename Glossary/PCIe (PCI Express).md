@@ -1,0 +1,10 @@
+- Serial Bus
+- Multiple slot size
+	- x1, x4, x8, x16
+- Speeds
+	- PCI 1 : 250 MB/s
+	- PCI 2 : 500 MB/s
+	- PCI 3 : 1   GB/s
+	- PCI 4 : 2   GB/s
+	- PCI 5 : 4   GB/s
+	- PCI 6 : 8   GB/s

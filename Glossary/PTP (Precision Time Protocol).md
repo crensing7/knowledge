@@ -1,0 +1,3 @@
+- Time synchronization protocol used in computer networks to sync their clocks with sub-microsecond accuracy
+- Used in financial trading, telecommunications, industrial automation, scientific applications
+- Much higher level of precision than [[Glossary/NTP (Network Time Protocol)|NTP]]

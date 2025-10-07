@@ -1,0 +1,64 @@
+- Network traffic management technique that prioritizes important applications and ensures efficient bandwidth usage
+- Helps reduce latency, jitter, and packet loss
+- Characteristics
+	- Bandwidth
+		- Overall capacity of the link
+		- QoS allows you to reserve a certain amount of the link bandwidth for certain traffic
+	- Delay
+		- One-way
+			- Amount of time it takes traffic to go from source to destination
+		- Two-way
+			- Amount of time it takes traffic to go round-trip 
+	- Jitter
+		- Variation in one-way delay between packets send by the same application
+		- [[VoIP (Voice over IP)|VoIP]] uses a jitter buffer to provide fixed delay
+	- Loss
+		- % of packets that do not reach their destination
+		- Can be caused when a device's packet queues get full and the device starts discarding packets
+- Standards
+	- One-way delay : 150 ms
+	- Jitter        : 30 ms
+	- Loss          : 1% or less
+- Classification
+	- [[ACL (Access Control List)|ACL]]
+		- Traffic permitted is given certain treatment
+	- NBAR (Network Based Application Recognition)
+		- Deep packet inspection to identify traffic based on Layer 7 information
+	- [[CoS (Class of Service)|CoS]]
+		- Uses [[OSI Model (Open Systems Interconnection Model)#^07bd7e|Layer 2]] [[VLAN (Virtual LAN)|VLAN]] tagging
+	- [[DSCP (Differentiated Services Code Point)|DSCP]]
+		- Uses [[OSI Model (Open Systems Interconnection Model)#^ab329c|Layer 3]] [[IP Address (Internet Protocol Address)|IP]] Header
+- Scheduling
+	- PQ (Priority Queuing)
+		- Always high first
+	- CBWFQ (Class-Based Weighted Fair Queuing)
+		- Allocates bandwidth per class
+	- LLQ (Low Latency Queuing)
+		- Guarantees priority for real-time traffic
+- Queuing
+	- FIFO (First in, First out) ^9e08b7
+		- No priority
+		- 'Tail drop', may cause [[TCP (Transport Control Protocol)#^3adfa2|TCP issues]] 
+	- RED (Random Early Detection)
+		- Will drop packets from random TCP flows instead of losing all traffic
+		- Better to lose some traffic then all traffic 
+	- WRED (Weighted RED)
+		- Allows control over which packets are dropped depending on the traffic class
+- Congestion Avoidance
+	- Usage of multiple queues
+	- Traffic is filtered based on various factors and placed in queue
+	- Scheduler is used to decide which queue is forwarded next
+		- Certain queues have higher priority than others
+	- Shaping
+		- Buffers traffic in a queue if the rate goes too high
+	- Policing
+		- Drops traffic in a queue if the rate goes too high
+		- Also has the option to re-mark the traffic
+		- 'Burst' traffic may be allowed over configured rate
+- Models
+	- Best Effort
+		- No QoS
+	- IntServ (Integrated Services)
+		- Reserves bandwidth per flow (RSVP protocol)
+	- DiffServ (Differentiated Services)
+		- Uses [[DSCP (Differentiated Services Code Point)|DSCP]]

@@ -1,0 +1,1 @@
+- List maintained by a [[CA (Certificate Authority)|CA]] that contains serial numbers of certificates that have been revoked before their expiration date

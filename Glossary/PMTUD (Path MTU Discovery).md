@@ -1,0 +1,1 @@
+- Smallest MTU along a path, used by [[IP Address (Internet Protocol Address)#^978817|IPv6]] to prevent fragmentation

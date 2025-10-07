@@ -1,0 +1,70 @@
+- \n
+	- Newline
+- \r
+	- Carriage Return
+- \e
+	- Escape
+- \^A
+	- Start of Text
+- \^B
+	- Start of Heading
+- \^C
+	- Interrupt
+- \^D
+	- End of Transmission
+- \^E
+	- End of Text
+- \^F
+	- End of Transmission Block
+- \^G
+	- Bell
+- \^H
+	- Backspace
+- \^I
+	- Horizontal Tab
+- \^J
+	- Line Feed
+- \^K
+	- Vertical Tab
+- \^L
+	- Form Feed
+- \^M
+	- Carriage Return
+- \^N
+	- Shift Out
+- \^O
+	- Shift In
+- \^P
+	- Data Link Escape
+- \^Q
+	- Device Control 1
+- \^R
+	- Device Control 2
+- \^S
+	- Device Control 3
+- \^T
+	- Device Control 4
+- \^U
+	- Negative Acknowledge
+- \^V
+	- Synchronous Idle
+- \^W
+	- End of Transmission Block
+- \^X
+	- Cancel
+- \^Y
+	- End of Medium
+- \^Z
+	- Substitute
+- ^@
+	- Null
+- ^\[
+	- Escape
+- ^\
+	- File Separator 
+- ^]
+	- Group Separator
+- ^^
+	- Record Separator
+- ^_
+	- Unit Separator

@@ -1,0 +1,4 @@
+- Digital telecommunications which allows nodes to share resources
+- Redundancy is extremely important nowadays
+- If one components fails, you must ensure that other components will take over with little or no downtime
+- Limit the points of failure when possible 

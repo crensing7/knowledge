@@ -1,0 +1,13 @@
+- stdio.h
+	- Handles file I/O
+- limit.h
+	- Defines min, max size of variable types
+- string.h
+	- String manipulation
+	- strlen()
+- math.h
+	- Math functions
+	- sqrt(), pow()
+- ctype.h
+	- Character operations
+	- tolower(), isdigit(), isalpha()

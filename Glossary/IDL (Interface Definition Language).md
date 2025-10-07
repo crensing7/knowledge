@@ -1,0 +1,1 @@
+- Defines the interfaces that software components expose, enabling communication between software components written in different languages

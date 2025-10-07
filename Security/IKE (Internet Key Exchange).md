@@ -1,0 +1,5 @@
+- Used in IPsec to establish secure connections over a network
+- Operation
+	- Device agrees on cryptographic algorithm
+	- Devices verify each other
+	- Secure sessions keys generated

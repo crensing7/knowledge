@@ -1,0 +1,25 @@
+- Key:value pairs that define settings for the [[Shell]]
+- Inherited by child [[Process|processes]]
+- Can control system-wide settings
+- $SHLVL
+	- Number of nested login [[Shell|shells]]
+- $HOSTNAME
+	- System name
+- $USER
+	- Current username
+- $UID
+	- Current UID
+- $TERM
+	- [[Terminal]] type
+- $PS1
+	- Current prompt format
+- $EDITOR
+	- Default editor
+- $HOME
+	- Path to home dir
+- $SHELL
+	- Path to default [[Shell]]
+- $PATH
+	- Path to executables
+- $PWD
+	- Path to current directory

@@ -1,0 +1,20 @@
+- Introduced as the successor to [[SSL (Secure Sockets Layer)|SSL]]
+- TLS 1.0 defined in RFC 2246 in 1999
+- TLS 1.2 added support for more robust hash algorithms and cipher suites
+- TLS 1.3 simplified the protocol significantly, reducing the number of round-trips during handshakes
+- Handshake
+	- Client Hello
+		- Supported TLS version
+		- Random Nonce
+		- Supported Cipher Suites
+		- Supported Compression
+	- Server Hello
+		- Chooses from options given by client
+	- Certificate Exchange
+		- Server sends its [[Digital Certificate]] to authenticate identity
+	- Key Exchange
+		- [[RSA (Rivest-Shamir-Adleman)|RSA]]
+		- [[Diffie-Hellman]]
+	- Session Key Derivation
+		- Using the pre-master secret and the random nonces exchanged during the hello messages, both parties independently compute the master secret
+		- From this master secret, symmetric sessions keys for [[Encryption]] and [[HMAC (Message Authentication Code)|MAC]] are derived

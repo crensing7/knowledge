@@ -1,0 +1,747 @@
+- Putty Config
+	- Baud Rate: 9600
+	- Data Bits: 8
+	- Stop Bits: 1
+	- Parity   : None
+	- Flow     : None
+- File Systems
+	- disk
+		- Storage devices such as flash memory
+	- opaque
+		- Used for internal functions
+	- nvram
+		- Internal [[NVRAM (Non-Volatile RAM)|NVRAM]]
+	- network
+		- External file systems
+- Terminal
+	- Tab
+		- Autocompletes word
+	- ?
+		- Shows possible completions of word
+	- \_?
+		- Shows next possible inputs for command
+	- |
+		- Filtering options for running-config output
+			- include
+			- exclude
+			- begin
+			- section
+- Config
+	- running-config
+		- Active config that is altered by CLI commands
+	- startup-config
+		- Config that will be loaded upon device restart
+- Devices
+	- Status
+		- Physical connection for interface
+	- Protocol
+		- Layer 2 connection for interface
+	- OK?
+		- IP address validation
+- Interface
+	- no buffer
+		- Loss due to lack of input buffer space 
+	- runts
+		- Frames that are smaller than the minimum frame size
+	- giants
+		- Frames that are larger than the maximum frame size
+	- throttles
+		- Number of times interface is disabled from CPU overload
+	- [crc](https://www.youtube.com/watch?v=izG7qT0EpBw)
+		- CRC check failures 
+	- frame
+		- Loss due to incorrect format
+	- overrun
+		- Input rate of traffic exceeded interface receive rate
+	- ignored
+		- Loss due to lack of internal buffers in hardware
+	- input
+		- Total errors when receiving  
+	- output
+		- Total errors when sending 
+## General
+- do \[command]
+	- Allows for execution of Privileged Exec Mode commands without exiting
+- no \[command]
+	- Negates the command in config
+- Ctrl + Shift + 6
+	- STOPS DOMAIN LOOKUP
+## User Exec (>)
+- enable
+	- Enter Privileged Mode
+- ping
+	- Standard ping command
+- show
+	- Show limited system information
+## Privileged Exec (#)
+- configure terminal
+	- Enter Global Configuration Mode
+- write 
+	- memory
+		- Writes current configuration to memory 
+	- erase
+		- Clears current configuration
+- copy 
+	- running-config startup-config
+		- Same as write memory
+	- tftp flash
+		- Copies file from [[TFTP (Trivial File Transfer Protocol)|TFTP]] server to [[RAM]] 
+	- ftp flash
+		- Copies file from [[FTP (File Transfer Protocol)|FTP]] server to [[RAM]]
+- delete \[file]
+	- Deletes file
+- clear
+	- mac address-table (dynamic) 
+		- address \[address]
+		- interface \[interface]
+	- ip 
+		- arp
+		- ospf process
+	- nat translation
+- clock 
+	- set \[hh:mm:ss dd mmm yyyy]
+	- update-calendar
+		- Set calendar to clock time
+	- read-calendar
+		- Set clock to calendar time
+- calendar 
+	- set \[hh:mm:ss dd mmm yyyy]
+- ==show {j1}
+	- version
+	- running-config
+	- startup-config
+	- mac address-table
+	- vlan (brief)
+	- ip
+		- (ospf) interface (interface) (brief) 
+		- route
+			- static
+			- connected
+			- (protocol)
+		- protocols 
+		- \[protocol] neighbors
+		- ospf database
+		- ssh
+		- nat 
+			- translations
+			- statistics
+		- dhcp snooping binding
+		- arp inspection interfaces
+		- vrf
+	- ipv6
+		- neighbor 
+		- route
+	- interfaces (switch only)
+		- status
+		- description
+		- trunk
+		- switchport
+	- vtp status
+	- spanning tree
+		- vlan \[#]
+		- detail
+		- summary
+	- errdisable recovery
+	- etherchannel 
+		- summary
+		- port-channel
+		- load-balance
+	- controllers
+	- standby
+	- access-lists
+	- cdp
+		- traffic
+		- interface
+		- neighbors
+			- detail
+		- entry \[hostname]
+	- lldp
+		- traffic
+		- interface
+		- neighbors
+			- detail
+		- entry \[hostname]
+	- clock
+		- detail
+	- logging
+	- ntp 
+		- associations
+		- status
+	- hosts
+	- file systems
+	- flash
+	- power inline police
+	- port-security
+		- interface \[interface]
+## Global Configuration (config)
+- enable 
+	- algorithm-type scrypt 
+		- Sets type 9 hashing
+	- password \[password]
+		- Sets password for Privileged Exec Mode 
+		- Plaintext, can be encrypted
+	- secret \[password]
+		- Sets password for Privileged Exec Mode
+		- Encrypted using MD5 lmao
+		- Overrides the password
+- service password-encryption
+	- Encrypts plaintext passwords
+	- Uses Cisco encryption
+- hostname \[hostname]
+	- Changes the name of the device
+- interface (range) \[interface(#-#), (multi-range)]
+	- Enters Interface Configuration Mode
+	- \[interface].\[#]
+		- Enters Sub-Interface Configuration
+	- loopback
+		- Enters Interface Configuration for loopback address
+	- tunnel \[#]
+- vlan \[#]
+	- Enters [[VLAN (Virtual LAN)|VLAN]] Configuration Mode
+	- Also creates [[VLAN (Virtual LAN)|VLAN]] if it doesn't exist
+- ip
+	- route \[address] \[netmask] (distance) 
+		- \[next-hop]
+			- IP address for next hop
+		- \[exit-interface] (next-hop)
+			- Which interface to forward information from
+		- 0.0.0.0 0.0.0.0 \[address]
+			- Sets default route
+	- routing
+		- ENABLES LAYER 3 SWITCH
+	- access-list 
+		- standard \[name]
+			- Enter Standard [[ACL (Access Control List)|ACL]] Config
+		- extended \[name]
+			- Enter Extended [[ACL (Access Control List)|ACL]] Config
+		- resequence \[id] \[start] \[inc]
+			- Resequence [[ACL (Access Control List)|ACL]] id from start with increment
+	- dns server
+		- Enables router to be used as a [[DNS (Domain Name System)|DNS]] server
+	- host \[name] \[address]
+		- Adds 'A' entry to [[DNS (Domain Name System)|DNS]] cache
+	- name-server \[address]
+		- Add external [[DNS (Domain Name System)|DNS]]
+	- domain
+		- lookup
+			- Enables [[DNS (Domain Name System)|DNS]] lookups, enabled by default
+		- name \[name]
+			- Configures default domain name
+	- dhcp
+		- excluded-address
+			- Specify range that will not be used in [[DHCP (Dynamic Host Configuration Protocol)|DHCP]]
+		- pool \[name]
+			- Creates [[DHCP (Dynamic Host Configuration Protocol)|DHCP]] pool 
+			- Enters [[DHCP (Dynamic Host Configuration Protocol)|DHCP]] Configuration Mode
+		- snooping
+			- Enable [[DHCP Snooping]]
+			- vlan \[#]
+				- Enable [[DHCP Snooping]] on [[VLAN (Virtual LAN)|VLAN]]
+			- information option
+				- Sets specific [[DHCP (Dynamic Host Configuration Protocol)|DHCP]] options
+				- (no)
+					- Disable specific option
+	- arp inspection 
+		- validate (options)
+			- dst-mac
+			- ip
+			- src-mac
+		- vlan \[#]
+			- Enable [[DAI (Dynamic ARP Inspection)|ARP Inspection]] on [[VLAN (Virtual LAN)|VLAN]]
+	- default-gateway \[address]
+		- Sets address for Layer 2 switch to use
+	- ssh version 2
+		- Force [[SSH (Secure Shell)|SSH]] to use version 2
+	- ftp
+		- username \[username]
+		- password \[password]
+	- nat
+		- pool \[name] \[start-address] \[end-address] netmask \[mask] 
+			- Create [[NAT (Network Address Translation)|NAT]] pool
+		- inside
+			- Define the interface connected to the internal network
+			- source 
+				- static \[internal-address] \[external-address]
+					- Set static mapping for internal to external
+				- list \[#] pool \[pool]
+					- Use [[ACL (Access Control List)|ACL]] # with pool for mapping
+				- list \[#] \[interface] overload
+					- Use interface address with PAT overload
+		- outside
+			- Define the interface connected to the external network
+	- vrf \[name]
+- ipv6 
+	- route \[address/prefix] (distance)
+		- \[next-hop]
+			- IP address for next hop
+		- \[exit-interface] (next-hop)
+			- Which interface to forward information from
+		- ::/0 \[address]
+			- Sets default route
+	- unicast-routing
+		- Enables IPv6
+- default \[interface]
+	- Reset interface to default settings
+- vtp 
+	- domain \[domain]
+		- Sets the domain name for [[VTP (VLAN Trunking Protocol)|VTP]]
+	- mode \[mode]
+		- Sets server, client, or transparent mode
+	- version \[version]
+		- Sets version to 1, 2, 3
+	- password \[password]
+		- Sets vtp password
+- spanning-tree 
+	- portfast 
+		- default
+			- Enables on all access ports
+		- bpduguard default
+			- Enables on all portfast interfaces
+		- bpdufilter default
+			- Enables on all portfast interfaces 
+			- Interface can receive BPDU and disable portfast
+	- loopguard default
+		- Sets loop guard on all ports
+	- mode
+		- mst
+			- Legacy multiple spanning tree
+		- pvst
+			- Classic per-VLAN spanning tree
+		- rapid-pvst
+			- Cisco Per-VLAN rapid spanning tree mode
+	- vlan 1 root 
+		- primary
+			- Sets Bridge priority to lowest possible value in network
+		- secondary
+			- Sets Bridge priority to second lowest possible value in network
+- errdisable recovery 
+	- interval \[seconds]
+		- How long a device will wait in ErrDisable mode until re-enabling itself
+	- cause \[cause]
+		- Re-enable ports disabled by particular cause 
+- port-channel load-balance \[method]
+	- Sets [[EtherChannel]] load balancing method 
+- router 
+	- rip 
+		- Enters [[RIP (Routing Information Protocol)|RIP]] Router Configuration Mode
+	- eigrp \[AS#]
+		- Enters [[EIGRP (Enhanced Interior Gateway Routing Protocol)|EIGRP]] Router Configuration Mode
+		- AS number must match between routers
+	- ospf \[PID]
+		- Enters [[OSPF (Open Shortest Path First)|OSPF]] Router Configuration Mode
+		- Routers can run multiple [[OSPF (Open Shortest Path First)|OSPF]]
+- cdp 
+	- run
+		- Enables cdp globally
+		- (no)
+			- Disables cdp globally
+	- timer \[seconds]
+		- Sets message timer 
+	- holdtime \[seconds]
+		- Sets dead timer
+	- advertise-v2
+		- Enables cdp v2, which is already enabled by default
+- lldp 
+	- run
+		- Enables lldp globally
+	- timer \[seconds]
+		- Sets message timer
+	- holdtime \[seconds]
+		- Sets dead timer
+	- reinit \[seconds]
+		- Sets reinit timer
+- clock
+	- timezone \[TMZ] \[hrs] (minutes)
+	- summer-time \[TMZ]
+		- date
+			- Set single DST change
+		- recurring \[start-week] \[start-day] \[start-month] \[start-hh:mm] \[end-week] \[end-day] \[end-month] \[end-hh:mm]  
+- ntp 
+	- server \[address] (prefer)
+		- Set outside server for NTP
+		- key \[#]
+			- Authentication access for NTP server
+	- update-calendar
+		- Update hardware clock
+	- source \[interface]
+		- Set interface source for receiving NTP information
+	- master \[stratum]
+		- Set internal server as NTP
+		- Default stratum is 8
+	- peer \[address]
+		- Enable symmetric active mode with another server
+	- authentication-key \[#] md5 \[password]
+		- Create password key for NTP
+	- trusted-key \[#]
+		- Choose trusted key for NTP server
+- snmp-server
+	- contact \[email]
+		- Optional info
+	- location \[string]
+		- Optional info
+	- community \[string] 
+		- ro
+			- Create password without Set permissions
+		- rw
+			- Create password with Set permissions
+	- host \[address] version \[#] \[community-string]
+	- enable \[flags]
+		- Enable specific messages to be sent 
+- logging
+	- host \[address]
+		- External server address
+	- console (#,severity)
+		- Console line logging
+	- monitor (#,severity)
+		- VTY logging
+	- buffered \[buffer size] (#,severity)
+		- Memory logging
+	- trap (#,severity)
+		- External logging
+	- synchronous
+		- Stops [[Syslog]] from interrupting commands input
+- terminal monitor
+	- Display [[Syslog]] when connecting via [[Telnet (Teletype Network)]] or [[ssh]]
+- service
+	- timestamps log \[datetime/uptime]
+		- Enables timestamp in [[Syslog]]
+	- sequence-numbers
+		- Enables sequence numbers in [[Syslog]]
+- line 
+	- console 0
+		- Enter Console Configuration Mode
+	- vty \[start-line] \[end-line]
+		- Enter Console Configuration Mode
+- username \[username] (privelege) (level) secret \[password]
+	- Sets username and password for logging into the device
+	- Optionally set permission level for access
+- access-list \[#] permit host \[address] \[w-mask]
+	- Configure numbered [[ACL (Access Control List)|ACL]] connections 
+- crypto key generate rsa 
+	- modulus \[key-size]
+- boot system \[path]
+	- Tells OS what boot file to use
+- class-map \[name]
+	- Enter Class-Map Configuration Mode
+	- match-any
+	- match-all
+- policy-map \[name]
+	- Enter Policy-Map Configuration Mode
+- aaa 
+	- new-model
+		- Enables security model
+	- authentication login \[default/list] 
+		- local
+			- Sets the login method to use local username and password
+		- line
+			- Uses line password
+		- enable
+			- Uses enable password
+		- none
+			- Doesn't authenticate
+		- ldap
+			- Uses [[LDAP (Lightweight Directory Access Protocol)|LDAP]] server
+		- radius
+			- Uses [[RADIUS (Remote Authentication Dial-In User Service)|RADIUS]] server
+		- tacacs+
+			- Uses [[TACACS+ (Terminal Access Controller Access-Control System Plus)|TACACS+]] server
+	- authorization exec \[default/list]
+		- Checks if user can access EXEC mode
+		- local
+		- ldap
+		- radius
+		- tacacs+
+## Interface Configuration (config-if)
+- no shutdown
+	- Enables interface
+- ip 
+	- address \[address] \[subnet] 
+		- Set [[IP Address (Internet Protocol Address)|IP]] and [[Subnet]]
+		- dhcp
+			- Use [[DHCP (Dynamic Host Configuration Protocol)|DHCP]]
+	- ospf 
+		- \[PID] area \[#]
+			- Directly enables [[OSPF (Open Shortest Path First)|OSPF]] on the interface
+		- cost \[#]
+			- Manually configure cost for an interface
+		- priority \[#]
+			- Manually configure DR/BDR priority
+		- network \[type]
+			- Change network type to broadcast or point-to-point
+		- hello-interval \[#]
+			- Sets Hello timer
+		- dead-interval \[#]
+			- Sets Dead timer
+		- authentication
+			- Enables passwords
+		- authentication-key \[password]
+			- Sets password to config OSPF
+	- mtu \[bytes]
+		- Sets [[MTU (Maximum Transmission Unit)|MTU]] for interface
+	- access-group \[ACL] (in/out)
+	- helper-address \[address]
+		- Sets [[DHCP (Dynamic Host Configuration Protocol)|DHCP]] relay pointing to address
+	- dhcp snooping 
+		- trust
+			- Sets interface as trusted port
+		- limit rate \[#]
+			- Sets limit for messages per second that can be sent to the interface
+	- arp inspection
+		- trust
+			- Sets interface as trusted port
+		- limit rate \[minutes] burst interval \[#]
+			- Set limit for messages per burst interval seconds
+	- vrf forwarding \[vrf]
+- ipv6 
+	- \[address/subnet]
+		- Set [[IP Address (Internet Protocol Address)|IP]] and [[Subnet]]
+		- autoconfig
+			- Automatically generates its own [[IP Address (Internet Protocol Address)|IP]] address
+		- eui-64
+			- Optionally auto generated the host portion
+			- anycast
+				- Set address to receive anycast
+	- enable
+		- Auto generate link-local address
+- mac address \[address]
+	- Set custom [[MAC Address (Media Access Control Address)|MAC]] address
+- duplex \[half/full]
+- speed \[speed]
+- bandwidth \[bandwidth]
+- clock rate \[rate]
+	- Sets DCE serial connection clock rate
+- description \[description]
+	- Adds description to interface
+- switchport
+	- (no)
+		- Configures the interface as a [[OSI Model (Open Systems Interconnection Model)#^ab329c|Layer 3]] port
+	- nonegotiate
+		- Disables [[DTP (Dynamic Trunking Protocol)|DTP]], always do this
+	- mode 
+		- access
+			- Set interface as access port
+		- trunk
+			- Set interface to trunk port
+		- dynamic
+			- Set interface to dynamic mode, used for [[DTP (Dynamic Trunking Protocol)|DTP]]
+			- auto
+				- will passively accept requests for trunking
+			- desirable
+				- switchport will actively try to form a trunk
+	- access vlan \[#]
+		- Sets [[VLAN (Virtual LAN)|VLAN]] number for port
+	- voice vlan \[#]
+		- Sets VoIP VLAN
+	- trunk 
+		- encapsulation 
+			- dot1q
+				- Ensures 802.1Q is used instead of ISL
+				- Allows for enabling of trunk port
+			- negotiate
+				- Allows [[DTP (Dynamic Trunking Protocol)|DTP]] to negotiate usage of [[802.1Q (VLAN Tagging)|802.1Q]] or ISL
+				- ISL will be preferred
+		- allowed vlan \[vlan, vlan]
+			- Sets list for allowed vlans
+			- add \[vlan]
+				- Adds vlan
+			- remove \[vlan]
+				- Removes vlan
+			- all
+				- Sets list to all
+			- except \[vlan]
+				- Inverse list selection
+		- native vlan \[#]
+			- Sets the default VLAN
+	- port-security
+		- Sets [[Cisco Port Security]] limit of 1 MAC address for the interface
+		- mac-address \[address]
+			- Manually sets allowed address on interface
+			- sticky
+				- Enables sticky address learning
+		- maximum \[#]
+			- Sets maximum number of allowed addresses
+		- violation \[mode]
+			- Set shutdown, restrict, or protect mode
+		- aging 
+			- time \[minutes]
+				- Specify timeout length for learned addresses
+			- type (absolute/inactivity)
+				- Specify timeout type for learned addresses
+			- static
+				- Allow manually configured addresses to timeout
+- spanning-tree
+	- portfast
+		- Enables portfast
+		- disable
+			- Disables portfast
+		- trunk
+			- Manually enables for trunk ports that are not switches
+	- bpduguard \[enable/disable]
+	- bpdufilter \[enable/disable]
+		- Port will not send OR receive BPDU
+		- Very dangerous, use global config instead
+	- guard 
+		- root
+			- Enables root guard on port
+		- loop
+			- Enables loop guard on port
+		- none
+			- Disable guard on specific port
+	- vlan \[#]
+		- cost
+			- Change path cost
+		- port-priority
+			- Change interface port priority
+	- link-type
+		- point-to-point
+		- shared
+- channel-group \[#] mode 
+	- Needs range interface selection
+	- active
+		Enable LACP  
+	- passive
+		Enable LACP only if detected
+	- desirable
+		Enable PAgP 
+	- auto
+		Enable PAgP only if detected
+	- on
+		Enable EtherChannel only
+- channel-protocol \[mode]
+	- Not used, overwritten by above commands
+- encapsulation \[standard]
+	- Changes physical interface to use [[PPP (Point-to-Point Protocol)|PPP]] or HDLC 
+- standby 
+	- version 2
+		- Changes to [[HSRP (Hot Standby Router Protocol)|HSRP]] 2
+	- \[#]
+		- ip \[address]
+			- Sets address for group
+		- priority \[#]
+			- Sets priority for active router election
+		- preempt
+			- Causes active router to regain control after failure
+- cdp enable
+	- Enables cdp on interface, can be negated to disable
+- lldp
+	- transmit
+		- Enables sending messages
+	- receive
+		- Enables receiving messages
+- power inline police
+	- action 
+		- err-disable
+			- Will shutdown interface if connected device draws too much power
+		- log
+			- Does not shutdown the interface and will simply send a [[Syslog]] message and restart
+- service-policy output \[policy-name]
+- tunnel
+	- source \[interface]
+		- Source for [[GRE (Generic Routing Encapsulation)|GRE]] tunnel
+	- destination \[address]
+		- Destination for [[GRE (Generic Routing Encapsulation)|GRE]] tunnel
+## Sub-Interface Configuration (config-subif)
+- encapsulation dot1q \[vlan] (native)
+	- Sets vlan for sub interface
+## VLAN Configuration (config-vlan)
+- name \[name]
+	- Sets name for [[VLAN (Virtual LAN)|VLAN]]
+- ip address \[address] \[subnet]
+	- Sets [[Multilayer Switch#^50fbbd|SVI]] for [[VLAN (Virtual LAN)|VLAN]]
+## Router Configuration (config-router)
+- [[RIP (Routing Information Protocol)|RIP]]
+	- version 2
+		- Make sure that [[RIP (Routing Information Protocol)|RIP]] is using version 2 to support subnets
+- [[EIGRP (Enhanced Interior Gateway Routing Protocol)|EIGRP]]
+	- variance \[#]
+		- Set EIGRP Load-Balancing multiplier
+- [[OSPF (Open Shortest Path First)|OSPF]]
+	- auto-cost reference-bandwidth \[mbps]
+		- Change reference speed for OSPF calculation
+- no auto-summary
+	- Disable classful address conversion 
+- passive-interface
+	- \[interface]
+		- Tells [[Router]] not to send advertisements out of this interface
+	- default
+		- Sets all interfaces to passive
+- network \[address] \[mask]
+	- Tells [[Router]] to activate on interfaces that are within the network 
+	- Advertise the network prefix of the interface itself, not the one specified in command
+	- RIP doesn't use mask
+	- ==EIGRP, OSPF uses inverted mask
+	- area \[#]
+		- Specified area number for OSPF
+- default-information originate
+	- Sends default route information in advertisements
+- distance \[#]
+	- Manually sets administrative distance for protocol
+- (eigrp) router-id \[0.0.0.0]
+	- Manually set ID in address format
+- maximum-paths \[#]
+	- Changes ECMP load-balancing
+- shutdown
+	- Yep
+## Standard ACL Configuration (std-nacl)
+- \[#] (permit/deny) \[address] \[w-mask]
+	- Add rule with specific entry number 
+## Extended ACL Configuration (ext-nacl)
+- \[#] (permit/deny) \[protocol] \[src-ip] (logic) (port) \[w-mask] \[dst-ip] \[w-mask] (logic) (port)
+	- Add rule with specific entry number 
+	- Logic
+		- eq
+		- gt
+		- lt
+		- neq
+		- range
+## DHCP Configuration (dhcp-config)
+- network \[address] \[mask]
+	- Adds range to pool
+- dns-server \[address]
+	- Adds [[DNS (Domain Name System)|DNS]] server to pool
+- domain-name \[name]
+	- Sets domain name for network
+- default-router \[address]
+	- Specifies the default gateway
+- lease \[days] \[hours] \[minutes]
+	- Sets lease time
+	- infinite
+- option \[number] \[args]
+	- Directly set DHCP options
+## Console Configuration (config-line)
+- password \[password]
+	- Sets password for accessing the device itself
+- login
+	- Require password for login
+	- local
+		- Requires username and password to login
+	- authentication default
+		- Requires aaa authentication for login
+- exec-timeout \[min] \[seconds]
+	- Force logout after period of inactivity
+- transport input 
+	- telnet
+	- ssh
+	- telnet ssh
+	- all
+	- none
+- access-class \[#] \[in/out]
+	- Allow [[ACL (Access Control List)|ACL]] for device
+## Class-Map Configuration (config-cmap)
+- match protocol \[protocol]
+## Policy-Map Configuration (config-pmap)
+- class \[class-map]
+- set ip dscp \[priority]
+- priority percent \[#]
+- bandwidth percent \[#]
+## WLC Configuration ^b43c3a
+- config network webmode enable
+	- Allow WLC to be accessed from a Web GUI
+
+
+
+
+
+
+
+

@@ -1,0 +1,6 @@
+- Device that converts digital signals from a computer into analog signals for transmission over communication lines
+- Modulation
+	- Converts digital to analog
+- De-modulation
+	- Converts analog to digital
+- Works with [[Cable]], [[DSL (Digital Subscriber Line)|DSL]], [[Fiber]]

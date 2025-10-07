@@ -1,0 +1,250 @@
+- Basic
+	- hostname \[name]
+	- service password-encryption
+	- enable secret \[password]
+	- username \[username] secret \[password]
+	- line console 0
+	- login local
+	- exec-timeout 30
+	- logging synchronous
+	- write memory
+- Etherchannel
+	- Layer 2
+		- interface range \[interface#,#]
+		- channel-group \[#] mode \[mode]
+		- channel-protocol \[mode]
+		- interface Port-channel\[#]
+	- Layer 3
+		- interface Port-channel\[#]
+		- no switchport
+		- ip address \[address] \[mask]
+		- interface range \[interface#,#]
+		- no switchport
+		- channel-group \[#] mode \[mode]
+		- channel-protocol \[mode]
+- VLAN
+	- interface \[interface]
+	- Access (Untagged)
+		- switchport mode access
+		- switchport nonegotiate
+		- switchport access vlan \[#]
+	- Trunk (Tagged)
+		- switchport mode trunk
+		- switchport nonegotiate
+		- switchport trunk encapsulation dot1q
+		- switchport trunk allowed vlan \[#]
+		- switchport trunk native vlan \[#]
+			- ==Setting native to unused is good protocol
+	- VTP
+		- vtp domain \[domain]
+		- vtp version \[#]
+		- vtp password \[password]
+		- Server
+			- vtp mode server 
+		- Client 
+			- vtp mode client
+	- Voice VLAN
+		- Configure inside interface
+			- interface \[interface]
+			- switchport mode access
+			- switchport access vlan \[#]
+			- switchport voice vlan \[#] (dot1p)
+		- Configure outside interface
+			- interface \[interface]
+			- switchport mode trunk
+			- switchport trunk encapsulation dot1q
+			- switchport trunk allowed vlan \[#,#]
+	- SVI
+		- interface \[vlan]
+		- ip address \[address] \[mask]
+		- ip default-gateway \[address]
+- HSRP
+	- interface \[interface/vlan]
+	- ip address
+	- standby version 2
+	- standby \[#] ip \[address] 
+	- standby \[#] priority \[#] 
+	- standby \[#] preempt 
+- RSTP
+	- Global Config
+		- spanning-tree mode rapid-pvst
+		- spanning-tree vlan \[#] root primary
+		- spanning-tree vlan \[#] root secondary
+	- Interface Config
+		- interface \[interface]
+		- spanning-tree portfast (trunk)
+		- spanning-tree bpduguard enable
+- OSPF
+	- Global Config
+		- router ospf \[#]
+		- router-id \[address]
+		- network \[address] \[w-mask] area \[#]
+		- passive-interface \[interface]
+		- default-information originate
+	- Interface Config
+		- interface \[interface]
+		- ip ospf area \[#]
+		- ip ospf network \[type]
+- Static Routing
+	- ip route \[lookup-address] \[mask] \[forwarding-address]
+- DHCP Server
+	- ip dhcp excluded-address \[range]
+	- Pool Config
+		- ip dhcp pool \[name]
+		- network \[address] \[mask]
+		- default-router \[address]
+		- dns-server \[address] \[address]
+		- domain-name \[domain] 
+		- lease \[#]
+		- option \[#(43)] ip \[address]
+			- (Sets WLC address)
+	- Interface Config
+		- interface \[interface]
+		- ip helper-address \[address]
+			- Set DHCP Relay
+- DNS
+	- Server
+		- ip name-server \[address]
+		- ip domain name \[name]
+	- Manual
+		- ip host \[name] \[address]
+- NTP
+	- Server
+		- ntp server \[address]
+		- ntp authentication-key \[#] md5 \[password]
+		- ntp trusted-key \[#]
+	- Clients
+		- ntp authentication-key \[#] md5 \[password]
+		- ntp trusted-key \[#]
+		- ntp server \[address] key \[#]
+- SNMP
+	- snmp-server community \[string] (ro/rw)
+	- logging host \[address]
+	- logging trap \[#,severity]
+	- logging buffered \[size] \[#,severity]
+- FTP
+	- ip ftp username \[username]
+	- ip ftp password \[password]
+- SSH
+	- General Setup 
+		- hostname \[name]
+		- ip name-server \[address] 
+		- ip domain-name \[domain] 
+		- enable secret \[password]
+		- username \[username] secret \[password]
+	- SSH Setup
+		- crypto key generate rsa modulus 4096
+		- ip ssh version 2
+	- ACL Setup
+		- ip access-list standard \[#]
+		- permit \[address] \[w-mask]
+	- VTY Setup
+		- line vty 0 15
+		- login local
+		- transport input ssh
+		- access-class \[#] in
+- NAT
+	- Set outside interface
+		- interface \[interface]
+		- ip nat outside
+	- Set inside interface
+		- interface \[interface]
+		- ip nat inside
+		- Static
+			- ip nat inside source static \[inside-address] \[outside-address] 
+		- Dynamic 
+			- ip access-list standard \[#]
+				- permit \[address] \[w-mask]
+			- ip nat pool \[name] \[start-address] \[end-address] netmask \[mask]
+			- ip nat inside source list \[list] pool \[pool]
+		- Overload
+			- ip access-list standard \[#]
+				- permit \[address] \[w-mask]
+			- ip nat inside source list \[list] interface \[interface] overload
+- ACL
+	- Access-List Standard
+		- ip access-list \[#] standard
+		- permit \[address] \[w-mask]
+	- Access-List Extended
+		- ip access-list \[name] extended
+		- \[#] (permit/deny) \[protocol] \[src-ip] \[w-mask] \[dst-ip] \[w-mask] 
+	- Interface
+		- interface \[interface]
+		- ip access-group \[name]
+	- Other
+		- access-class
+			- IPv4 Console
+		- ip access-group
+			- IPv4 Interface
+		- ipv6 access-class
+			- IPv6 Console
+		- ipv6 traffic-filter
+			- IPv6 Interface
+- Port Security
+	- interface \[interface]
+	- switchport port-security maximum \[#]
+	- switchport port-security violation \[mode]
+	- switchport port-security mac-address sticky
+	- switchport port-security
+- DHCP Snooping
+	- General Setup
+		- ip dhcp snooping
+		- ip dhcp snooping vlan #
+		- no ip dhcp snooping information option
+	- Trusted
+		- interface \[interface]
+		- ip dhcp snooping trust
+	- Untrusted
+		- interface \[interface]
+		- ip dhcp snooping limit rate \[rate]
+- (DAI) ARP Inspection
+	- General Setup
+		- ip arp inspection vlan # 
+		- ip arp validate src-mac ip dst-mac
+	- Trusted
+		- interface \[interface]
+		- ip arp inspection trust
+- IPv6
+	- General Setup
+		- ip unicast-routing
+	- Interface 
+		- interface \[interface]
+		- ip add \[address/mask] eui-64
+- ROAS
+	- Method
+		- Routing between multiple VLANS
+		- Could technically just use a separate cable for each VLAN
+		- ==Actual way to do it is to subdivide a single interface and configure a VLAN tag on each one
+	- interface \[interface]
+	- no shutdown
+	- interface \[interface.vlan]
+	- encapsulation dot1q \[vlan]
+	- ip address \[gateway-address] \[mask]
+- QoS
+	- class-map \[name]
+	- match protocol \[protocol]
+	- policy-map \[name]
+	- class \[class-map]
+	- set ip dscp \[priority]
+	- Choose one:
+		- priority percent \[#]
+		- bandwidth percent \[#] 
+	- interface \[interface]
+	- service-policy output \[policy-name]
+- GRE tunnel
+	- interface tunnel \[#]
+	- tunnel source \[interface]
+	- tunnel destination \[address]
+	- ip address \[address]
+- VRF
+	- ip vrf \[name]
+	- interface \[interface]
+	- ip vrf forwarding \[vrf]
+	- ip address \[address] \[mask]
+- AAA
+	- aaa new-model
+	- aaa authentication login default local
+	- username \[username] secret \[password]
+
+
+

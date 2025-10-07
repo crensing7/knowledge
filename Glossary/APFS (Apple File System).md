@@ -1,0 +1,4 @@
+- 2017 (macOS)
+- Optimized for SSDs
+- Snapshots for instant backups
+- Space sharing between volumes

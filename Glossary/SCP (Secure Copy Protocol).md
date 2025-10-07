@@ -1,0 +1,4 @@
+- Secure method for transferring files between local [[Client|clients]] and a remote [[Glossary/Server|server]] over an [[Glossary/SSH (Secure Shell)|SSH]] connection
+- Preserves file permissions and timestamps
+- Can transfer entire directories recursively
+- Fast and efficient command-line

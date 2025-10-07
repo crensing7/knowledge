@@ -1,0 +1,17 @@
+- RAM that transfer data on both rising and falling edges of the clock signal
+- Versions
+	- 1
+		- 200 - 400 MHz
+		- 1 GB
+	- 2
+		- 400 - 800 MHz
+		- 2 GB
+	- 3
+		- 800 - 2133 MHz
+		- 8 GB
+	- 4
+		- 1600 - 3200 MHz
+		- 64 GB
+	- 5
+		- 3200 - 10000 MHz
+		- 64 GB

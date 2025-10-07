@@ -1,0 +1,10 @@
+- [[OSI Model (Open Systems Interconnection Model)#^07bd7e|Layer 2]] protocol used for direct communication between two [[Network|network]] nodes
+- Used in [[Dial-Up]], [[VPN (Virtual Private Network)|VPN]], [[DSL (Digital Subscriber Line)|DSL]], serial connections
+- Supports multiple protocols
+- Provides authentication
+	- [[PAP (Password Authentication Protocol)|PAP]]
+	- [[CHAP (Challenge Handshake Authentication Protocol)|CHAP]]
+	- [[MS-CHAPv2 (Microsoft CHAP)|MS-CHAPv2]]
+- Supports encryption with [[EAP (Extensible Authentication Protocol)|EAP]]
+- Uses [[LCP (Link Control Protocol)|LCP]] for compression
+- Encapsulates packets

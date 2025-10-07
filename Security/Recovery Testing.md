@@ -1,0 +1,12 @@
+- Test before actual event
+- Scheduled update sessions
+- Well-defined rules of engagement
+- Specific scenario
+- Evaluate response
+- Tabletop Exercise
+	- Don't need to actually simulate the disaster
+	- Just walk through all steps of the process
+	- Determine what can fail, what will need to be done
+- Simulation
+	- May need to simulate certain events to gain information
+	- Phishing for user training

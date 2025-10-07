@@ -1,0 +1,25 @@
+- 0
+    - Standard input
+- 1
+    - Standard output
+- 2
+    - Standard error
+- Return Values
+	- 0
+	    - Success
+	- non-zero
+	    - Failure
+- Redirection
+	- >
+		- Overwrite, Stdout
+	- 1>&2
+		- Redirect one output to another
+		- Generally used for manually printing error messages
+	- >>
+		- Append
+	- <
+		- Input
+	- 2>
+		- Stderr
+	- &>
+		- Both

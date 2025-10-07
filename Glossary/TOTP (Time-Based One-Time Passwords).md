@@ -1,0 +1,1 @@
+- Apps that generate a changing code over time that is used for [[MFA (Multi-Factor Authentication)|MFA]]

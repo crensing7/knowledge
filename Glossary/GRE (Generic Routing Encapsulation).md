@@ -1,0 +1,5 @@
+- Creates tunnels like [[IPSec (IP Security)|IPSec]], however is does not encrypts the original packet, so it is not secure
+- Supports multicast and broadcast messages
+- Can handle a large variety of [[OSI Model (Open Systems Interconnection Model)#^ab329c|Layer 3]] protocol
+- GRE over [[IPSec (IP Security)|IPSec]]
+	- Original packet is encapsulated by GRE first, then IPSec VPN

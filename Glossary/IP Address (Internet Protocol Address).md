@@ -1,0 +1,106 @@
+- Unique numerical identifier assigned to a device on a network
+- Allows device to communicate with other devices on the network
+## IPv4 ^5985f9
+- 32-bit Decimal, 4.3 Billion Addresses
+- Classes
+	- A
+		- 0-127 /8
+		- Range only goes to 126 because of loopback address
+	- B
+		- 128-191 /16
+	- C
+		- 192-223 /24
+	- D
+		- 224-239
+		- [[Multicast Address]] 
+	- E
+		- 1111xxxx
+		- 240-255
+		- Reserved Experimental
+	- Private
+		- 10.0.0.0    - 10.255.255.255  /8
+		- 172.16.0.0  - 172.31.255.255  /12
+		- 192.168.0.0 - 192.168.255.255 /16
+- Visibility
+	- Private
+		- Used within a [[LAN (Local Area Network)|LAN]]
+	- Public
+		- Assigned by an [[ISP (Internet Service Provider)|ISP]]
+- Allocation
+	- Dynamic
+		- Assigned by [[DHCP (Dynamic Host Configuration Protocol)|DHCP Server]]
+	- Static
+		- Manually assigned
+- [[Subnet|Subnetting]]
+- Special
+	- [[Loopback Address]]
+		- 127.x.x.x
+	- [[APIPA (Automatic Private IP Addressing)|APIPA]]
+	- [[Broadcast Address]]
+
+## IPv6 ^978817
+- 128-bit Hexadecimal, 340 UNDECILLION Addresses
+- [[Multicast Address]] FF00::/8
+- Does not have broadcast address
+- Shortening
+	- Leading 0s must be removed
+	- Consecutive quartets must become :: ONLY ONCE
+	- Additional quartets become :0:
+	- Hex characters must be lowercase
+- Prefix
+	- /48 : given by [[ISP (Internet Service Provider)|ISP]]
+	- /64 : standard network 
+	- /16 : left for subnet
+- EUI-64
+	- Converts [[MAC Address (Media Access Control Address)|MAC]] addresses to host address
+	- Split MAC in the middle
+	- Insert FFFE
+	- Invert the 7th bit
+- Types
+	- Global unicast address
+		- Public addresses
+		- Must register to use them
+		- 2000::/3
+		- Has been changed to be all addresses that are not reserved for another purpose
+	- Unique local address
+		- Private addresses
+		- Do not need registration
+		- FC00::/7
+		- FDxx:xxxx:xxxx:yyyy:0000:0000:0000:0000
+			- FD denotes a unique local address
+			- x should be randomly generated
+			- y is the subnet
+			- 0 is the host portion of the address
+	- Link local address
+		- Automatically generated on enabled interfaces
+		- Addresses are used for communication within a single link 
+		- Routers will not route packets with a link-local destination 
+		- FE80::/10
+		- Standard states that the 54 bits after FE80::/10 should be all 0, therefore the number never goes higher than FE8::
+	- [[Multicast Address]] 
+		- FF01 : Interface Local
+			- Packet doesn't leave the device
+			- Can be used to send traffic to local services
+		- FF02 : Link Local
+			- Packet remains in local subnet
+		- FF05 : Site Local
+			- Packet can be forwarded by routers
+			- Should be limited to single physical location
+				- Config by network engineer
+		- FF08 : Organization Local
+			- Wider in scope than site local
+			- May go to all subnets in the entire company, not just physical location
+		- FF0E : Global
+			- No boundaries
+			- Possible to be routed over the internet
+	- Anycast address
+		- Multiple routers are configured with the same IPv6 address
+			- Use a routing protocol to advertise the address
+			- When hosts sends packets to that destination address routers will forward it to the nearest router configured with that IP address
+	- Unspecified address
+		- ::
+		- Used for default route or unknown addresses
+	- [[Loopback Address]]
+		- ::1
+	- Solicited-Node address ^dd1aa5
+		- ff02::1:ff + last 6 hex of unicast

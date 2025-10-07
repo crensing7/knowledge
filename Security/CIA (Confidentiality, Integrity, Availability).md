@@ -1,0 +1,19 @@
+- Confidentiality
+	- Only authorized individuals or systems may access sensitive data
+	- Methods
+		- [[Encryption]]
+		- Access Controls
+		- Data Masking and Anonymization
+- Integrity^09f820
+	- Maintaining the accuracy, consistency, and trustworthiness of data over its lifecycle
+	- Methods
+		- [[Encryption#^86945c|Hashing]] and [[Checksums]]
+		- [[Digital Signature|Digital Signatures]]and [[HMAC (Message Authentication Code)|MACs]]
+		- Version Control
+- Availability
+	- Ensuring that data and systems are accessible to authorized users when needed
+	- Methods
+		- Redundancy
+		- Disaster Recovery and Business Continuity Planning
+		- Robust Infrastructure
+

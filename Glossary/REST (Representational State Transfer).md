@@ -1,0 +1,37 @@
+- Style for designing networked applications, relies on stateless, [[Client|client]]-[[Glossary/Server|server]] model
+- Commonly used for building [[API (Application Programming Interface)|APIs]]
+- Typically responds with [[XML (Extended Markup Language)|XML]] or [[JSON (Javascript Object Notation)|JSON]] ^boson
+- Similarity with [[HTTP (Hypertext Transfer Protocol)|HTTP]] verbs
+	- CRUD
+		- Create (POST)
+			- Create new variables and set their initial values
+		- Read (GET)
+			- Retrieve the value of a variable
+		- Update (PUT, PATCH)
+			- Change the value of a variable
+		- Delete (DELETE)
+			- Delete variable
+	- HTTP Request
+		- [[HTTP (Hypertext Transfer Protocol)|HTTP]] Verb
+		- URI (Uniform Resource Identifier)
+	- HTTP Response
+		- [[HTTP Codes]]
+- Architecture
+	- Uniform Interface
+	- Client-server
+	- Stateless
+	- Cacheable or non-cacheable
+	- Layered System
+	- Code-on-demand
+- Authentication
+	- Basic
+		- username:password (Base64)
+	- Bearer
+		- Bearer token
+		- Expires 15 minutes
+	- Key
+		- Unique key
+		- Never expires
+	- OAuth2.0
+		- Refresh tokens
+		- Delegated access

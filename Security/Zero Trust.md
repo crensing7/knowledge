@@ -1,0 +1,28 @@
+- Network internals 
+	- [[MFA (Multi-Factor Authentication)|MFA]]
+	- [[Encryption]]
+	- [[Firewall]]
+- Planes of operation
+	- [[Enterprise Networking]]
+- Controlling trust
+	- Adaptive identity
+		- Consider source and requested resources
+		- Multiple risk indicators
+		- Stronger authentication
+	- Threat scope reduction
+		- Decrease the number of possible entry points
+	- Policy-driven access control
+		- Combine the adaptive identity with predefined set of rules
+- Security Zones
+	- Trusted, Untrusted
+	- Internal, External
+	- VPN
+	- Subnet
+- Policy
+	- Enforcement point (PEP)
+		- Passes all traffic to decision point
+	- Decision point (PDP)
+		- Engine
+			- Evaluates each decision based on policy
+		- Administrator
+			- Passes decision back to enforcement point

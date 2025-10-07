@@ -1,0 +1,51 @@
+## General Shortcuts
+- Ctrl + Alt + T
+	- Open a new terminal window.
+- Ctrl + Shift + N
+	- Open a new tab in the current terminal window.
+- Ctrl + Shift + W
+	- Close the current tab.
+- Ctrl + Shift + Q
+	- Close the terminal window.
+- Ctrl + L
+	- Clear the terminal screen (equivalent to the "clear" command).
+## Tab Management
+- Ctrl + PgUp
+	- Switch to the previous tab.
+- Ctrl + PgDown
+	- Switch to the next tab.
+- Ctrl + Shift + T
+	- Reopen the last closed tab.
+## Text Manipulation
+- Ctrl + Shift + C
+	- Copy selected text.
+- Ctrl + Shift + V
+	- Paste copied text.
+- Ctrl + Shift + X
+	- Cut selected text.
+## Moving the Cursor
+- Ctrl + A
+	- Move to the beginning of the line.
+- Ctrl + E
+	- Move to the end of the line.
+- Ctrl + U
+	- Cut from the cursor to the beginning of the line.
+- Ctrl + K
+	- Cut from the cursor to the end of the line.
+- Ctrl + Y
+	- Paste
+- Ctrl + B
+	- Move the cursor back one character.
+- Ctrl + F
+	- Move the cursor forward one character.
+- Alt + B
+	- Move the cursor back one word.
+- Alt + F
+	- Move the cursor forward one word.
+## Search in Terminal
+- Ctrl + Shift + F
+	- Start searching within the terminal output.
+- Ctrl + G
+	- Find the next occurrence of the search term.
+- Ctrl + Shift + G
+	- Find the previous occurrence of the search term.

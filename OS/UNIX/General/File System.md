@@ -1,0 +1,66 @@
+## FHS (Filesystem Hierarchy Standard)
+- /boot
+	- Files needed to start up the system, including the Linux [[Kernel|kernel]], [[RAM]] disk image and [[Bootloader|bootloader]] configuration files
+- /dev
+	- Device files which refer to various hardware devices on the system
+- /etc
+	- System-global configuration files which affect the system's behavior for all users
+- /home
+	- User's home directory
+- /lib
+	- [[Library#^d60523|DLL]] and [[Kernel|kernel]] modules
+- /media
+	- Mount point for removable media
+- /mnt
+	- Long-term mount point for drives
+- /opt
+	- Used to store additional software that is not handled by a package manager
+- /proc
+	- Virtual file system that provides a mechanism for [[Kernel|kernel]] to send information to [[Process|process]]
+- /root
+	- Superuser's home directory
+- /run
+	- Temporary file system available early in the boot process where ephemeral run-time data is stored
+- /srv
+	- Data directories of [[Service|services]]
+- /sys
+	- Virtual file system that can be accessed to set or obtain information about the [[Kernel|kernel]]'s view of the system
+- /tmp
+	- Place for temporary files used by applications
+- /usr
+	- Contains the majority of user utilities and applications
+	- /bin
+		- User commands
+	- /include
+		- Standard include files
+	- /local
+		- Local versions of system wide information
+		- /bin
+		- /etc
+		- /include
+		- /lib
+		- /man
+		- /sbin
+		- /share
+		- /src
+	- /lib
+		- Libraries
+	- /sbin
+		- Non-essential system binaries	
+	- /share
+		- Architecture-independent data
+	- /src
+		- Source code
+- /var
+	- Variable data that persists from one boot to the next
+## File Types
+- Regular
+	- Contains data
+- Directory
+	- Contains file names and pointers to inodes
+- Symbolic Link
+	- Pointer to other files
+- Device
+	- Represent hardware devices
+## Other
+- [[inode (Index Node)|inode]]

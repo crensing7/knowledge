@@ -1,0 +1,1 @@
+- Specialized software program that allows the operating system to communicate with hardware components or peripherals

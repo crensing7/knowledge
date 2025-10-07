@@ -1,0 +1,29 @@
+- Open standard file format and data interchange format that uses human-readable text to store and transmit data objects
+- Ignored whitespace
+- Often used by [[REST (Representational State Transfer)|REST]] [[API (Application Programming Interface)|API]]
+- Data Types
+	- String
+		- Text value
+		- Surrounded by ""
+	- Number
+		- Numeric value
+	- Boolean
+		- true/false 
+	- Null
+		- null 
+- Structures
+	- Object
+		- List of key-value pairs
+		- {
+		- "variable" : 100,
+		- "variable" : 200,
+		- "variable" : 300,
+		- }
+	- Array
+		- Series of values
+		- \[
+		- "values", 
+		- "values",
+		- "values" 
+		- ]
+## API	

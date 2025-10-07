@@ -1,0 +1,7 @@
+- Parallel Bus
+	 - Multiple data bits transmitted simultaneously across multiple wire
+- Standard slot size
+- Speeds
+	- PCI 1   : 133 MB/s
+	- PCI 2   : 266 MB/s
+	- PCI 2.1 : 533 MB/s

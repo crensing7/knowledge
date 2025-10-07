@@ -1,0 +1,50 @@
+- Process
+	- Creates a configure script
+	- Configure script 
+		- Checks system and prepares environment 
+		- Generates a [[Makefile]]
+	- [[make]] uses [[Makefile]] to [[Compiler|compile]] software
+- Scripts
+	- config.guess
+		- Returns \[cpu-vendor-kernel-os]
+	- configure
+		- --prefix
+			- Installation directory
+		- --with-sysroot
+			- Use different root for libraries
+		- --target
+			- Adjust build system for building a cross linker
+		- --enable
+			- -gprofng=no
+				- Disables building gprofng
+			- -new-dtags
+				- Makes debugging easier
+			- -default
+				- -hash-style=gnu
+					- Use GNU hash table instead of ELF
+				- -pie, -ssp
+					- Security features
+			- -languages
+				- Choose which compilers to build
+		- --disable
+			- -nls
+				- Disables internationalization
+			- -werror
+				- Prevents build from stopping in the event that there are warnings from the host compiler
+			- -shared
+				- Forces gcc to use static links
+			- -threads
+			- -libatomic
+			- -libgomp
+			- -libquadmath
+			- -libssp
+			- -libvtv
+			- -libstdcxx
+		- --with
+			- -glibc-version
+				- Specify version of glibc
+			- -newlib
+				- Ensures that the inhibit-libc constant is defined when building libgcc
+		- --without
+			- -headers
+				- Prevent gcc looking for headers

@@ -1,0 +1,4 @@
+- Program that directly executes code line by line without requiring prior [[Compiler|compilation]] into machine code
+- Examples
+	- [[Python Syntax]]
+	- [[LINUX Workflow]]

@@ -1,0 +1,6 @@
+- Component of [[PPP (Point-to-Point Protocol)|PPP]] used to establish, configure, and manage connections
+- Operates at [[OSI Model (Open Systems Interconnection Model)#^07bd7e|Layer 2]] and ensures a stable and reliable link before any higher-level protocols are transmitted
+- Authenticates peers
+- Monitors and maintains the link for quality and errors
+- Detects loopbacks, misconfigurations, and link failures
+- Supports multi link for bandwidth aggregation

@@ -1,0 +1,68 @@
+- (1999) 256
+    - One of the earliest consumer GPUs
+    - Featuring hardware transform and lighting capabilities
+    - ARCH  : N/A
+    - CORES : N/A
+    - VRAM  : 32MB DDR
+- (2001) 3
+    - Programmable pixel and vertex shaders
+    - Advanced real-time rendering techniques
+    - ARCH  : N/A
+    - CORES : N/A
+    - VRAM  : 64MB DDR
+- (2002) FX
+    - [[DirectX (GPU API)|DirectX]] 9 support
+    - Advanced shading and rendering capabilities
+    - Noisy cooling solutions and performance issues
+    - ARCH  : N/A
+    - CORES : N/A 
+    - VRAM  : 128MB DDR
+- (2004) 6
+    - Shader Model 3.0
+    - Improved performance in gaming
+    - ARCH  : N/A
+    - CORES : 16 Pipes 
+    - VRAM  : 256MB GDDR3
+- (2006) 8
+    - [[DirectX (GPU API)|DirectX]] 10 support
+    - Unified shader architecture
+    - ARCH  : N/A
+    - CORES : 128 CUDA 
+    - VRAM  : 768MB GDDR3
+- (2008) GTX 200
+    - [[CUDA (Compute Unified Device Architecture)|CUDA]] technology support, high-performance for gaming and computing
+    - ARCH  : N/A
+    - CORES : 240 CUDA 
+    - VRAM  : 1GB GDDR3
+- (2010) GTX 400
+    - ARCH  : Fermi 
+    - CORES : 480 CUDA
+    - VRAM  : 1GB GDDR5
+- (2012) GTX 600
+    - ARCH  : Kepler 
+    - CORES : 1536 CUDA
+    - VRAM  : 2GB GDDR5
+- (2013) GTX 700
+    - ARCH  : Kepler
+    - CORES : 2304 CUDA 
+    - VRAM  : 3GB GDDR5
+- (2014) GTX 900
+    - ARCH  : Maxwell 
+    - CORES : 2816 CUDA
+    - VRAM  : 6GB GDDR5
+- (2016) GTX 10
+    - ARCH  : Pascal
+    - CORES : 2560 CUDA
+    - VRAM  : 8GB GDDR5
+- (2018) GTX 20
+    - ARCH  : Turing 
+    - CORES : 4352 CUDA
+    - VRAM  : 11GB GDDR6
+- (2020) GTX 30
+    - ARCH  : Ampere 
+    - CORES : 10496 CUDA 
+    - VRAM  : 24GB GDDR6X
+- (2022) GTX 40
+    - ARCH  : Ada-Lovelace 
+    - CORES : 16384 CUDA 
+    - VRAM  : 24GB GDDR6X

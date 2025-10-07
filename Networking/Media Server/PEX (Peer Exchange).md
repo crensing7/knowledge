@@ -1,0 +1,1 @@
+- Feature in torrent clients that lets peers share information about other peers

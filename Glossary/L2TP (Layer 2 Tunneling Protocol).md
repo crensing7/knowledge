@@ -1,0 +1,11 @@
+- [[VPN (Virtual Private Network)|VPN]] [[Tunnel|tunneling]] protocol used to securely transmit data
+- Paired with [[IPSec (IP Security)|IPSec]]
+- Encapsulates data for secure transport
+- Supports multiple protocols
+- Lacks encryption
+- Supports [[PPP (Point-to-Point Protocol)|PPP]] authentication
+- Base L2TP
+	- [[TCP-UDP Ports|Port 1701]]-[[UDP (User Datagram Protocol)|UDP]]
+- L2TP/[[IPSec (IP Security)|IPSec]]
+	- [[TCP-UDP Ports|Port 500]]-[[UDP (User Datagram Protocol)|UDP]] for [[IKE (Internet Key Exchange)|IKE]]
+	- [[TCP-UDP Ports|Port 4500]]-[[UDP (User Datagram Protocol)|UDP]] for [[NAT (Network Address Translation)|NAT]]

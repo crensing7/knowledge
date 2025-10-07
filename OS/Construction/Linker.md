@@ -1,0 +1,8 @@
+- Static
+	- Compile-time links
+	- Final executable contains all the code from the libraries it links to
+	- Program is self-contained and does not need external libraries
+- Dynamic
+	- Runtime links	
+	- Executable only contains references to external libraries
+	- Program relies on shared libraries

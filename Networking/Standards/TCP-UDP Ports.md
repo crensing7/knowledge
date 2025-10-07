@@ -1,0 +1,36 @@
+- Ranges designated by IANA (Internet Assigned Numbers Authority)
+	- Well-Known : 0     - 1023
+	- Registered : 1024  - 49151
+	- Ephemeral  : 49162 - 65535 
+-    20 | [[TCP (Transport Control Protocol)|TCP]] | [[FTP (File Transfer Protocol)|FTP]] data
+-    21 | [[TCP (Transport Control Protocol)|TCP]] | [[FTP (File Transfer Protocol)|FTP]] control ^bb98ad
+-    22 | [[TCP (Transport Control Protocol)|TCP]] | [[SSH (Secure Shell)|SSH]] ^713294
+-    23 | [[TCP (Transport Control Protocol)|TCP]] | [[Telnet (Teletype Network)|Telnet]] ^5da07a
+-    25 | [[TCP (Transport Control Protocol)|TCP]] | [[SMTP (Simple Mail Transfer Protocol)|SMTP]] ^2a9f75
+-    49 | [[TCP (Transport Control Protocol)|TCP]] | TACACS+  ^961aea
+-    53 | [[UDP (User Datagram Protocol)|UDP]] | [[DNS (Domain Name System)|DNS]] ^0f657c
+-    67 | [[UDP (User Datagram Protocol)|UDP]] | [[DHCP (Dynamic Host Configuration Protocol)|DHCP]] server ^3f7b5f
+-    68 | [[UDP (User Datagram Protocol)|UDP]] | [[DHCP (Dynamic Host Configuration Protocol)|DHCP]] client ^2a394f
+-    69 | [[UDP (User Datagram Protocol)|UDP]] | [[TFTP (Trivial File Transfer Protocol)|TFTP]] ^50e04d
+-    80 | [[TCP (Transport Control Protocol)|TCP]] | [[HTTP (Hypertext Transfer Protocol)|HTTP]]
+-   110 | [[TCP (Transport Control Protocol)|TCP]] | [[POP3 (Post Office Protocol 3)|POP3]] ^6ca963
+-   123 | [[UDP (User Datagram Protocol)|UDP]] | [[NTP (Network Time Protocol)|NTP]] ^30ce90
+-   137 | [[UDP (User Datagram Protocol)|UDP]] | [[NetBIOS (Network BIOS)|NetBIOS]] find device ^b267e9
+-   138 | [[UDP (User Datagram Protocol)|UDP]] | [[NetBIOS (Network BIOS)|NetBIOS]] broadcast ^b9796d
+-   139 | [[TCP (Transport Control Protocol)|TCP]] | [[NetBIOS (Network BIOS)|NetBIOS]] transfer data ^79f38a
+-   143 | [[TCP (Transport Control Protocol)|TCP]] | [[IMAP (Internet Message Access Protocol)|IMAP4]]
+-   161 | [[UDP (User Datagram Protocol)|UDP]] | [[SNMP (Simple Network Management Protocol)|SNMP]] query information ^bb7797
+-   162 | [[UDP (User Datagram Protocol)|UDP]] | [[SNMP (Simple Network Management Protocol)|SNMP]] send information  ^2ba17a
+-   389 | [[TCP (Transport Control Protocol)|TCP]] | LDAP ^7a8ca9
+-   443 | [[TCP (Transport Control Protocol)|TCP]] | [[HTTP (Hypertext Transfer Protocol)|HTTPS]]
+-   445 | [[TCP (Transport Control Protocol)|TCP]] | [[SMB (Server Message Block)|SMB]]
+-   514 | [[UDP (User Datagram Protocol)|UDP]] | [[Syslog]] ^270087
+-  1812 | [[UDP (User Datagram Protocol)|UDP]] | RADIUS  ^799701
+-  1813 | [[UDP (User Datagram Protocol)|UDP]] | RADIUS
+-  3389 | [[TCP (Transport Control Protocol)|TCP]] | RDP
+-  5246 | [[UDP (User Datagram Protocol)|UDP]] | [[WAP (Wireless Access Point)#^eed22d|CAPWAP]] Control ^192a27
+-  5247 | [[UDP (User Datagram Protocol)|UDP]] | [[WAP (Wireless Access Point)#^eed22d|CAPWAP]] Data ^aa5f14
+-  8140 | [[TCP (Transport Control Protocol)|TCP]] | [[Puppet]] Master ^6e026e
+- 10002 | [[TCP (Transport Control Protocol)|TCP]] | [[Chef]] Master ^ab09c9
+- 12222 | [[UDP (User Datagram Protocol)|UDP]] | [[LWAPP (Lightweight Access Point Protocol)|LWAPP]] Control  ^eb413d
+- 12223 | [[UDP (User Datagram Protocol)|UDP]] | [[LWAPP (Lightweight Access Point Protocol)|LWAPP]] Data  ^1c38ea

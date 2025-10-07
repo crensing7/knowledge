@@ -1,0 +1,68 @@
+- Features
+	- Connection-oriented protocol 
+		- Hosts will establish connection before initiating the data transfer
+	- Reliable communication
+		- Destination host must acknowledge that it received each segment
+		- Segment will be resent if not ack
+	- Sequencing
+		- Allows destination hosts to put segments in the correct order even if they arrive at different times
+	- Flow Control
+		- Destination host can tell the source host to increase the rate that data is sent
+- Header Structure
+	- Source port
+		- 16 bits 
+	- Destination port
+		- 16 bits 
+	- Sequence number
+		- 32 bits 
+	- Acknowledgement number
+		- 32 bits 
+	- Data offset
+		- 4 bits
+	- Reserved
+		- 3 bits
+	- Flags
+		- NS
+		- CWR
+		- ECE
+		- URG
+		- ACK
+		- PSH
+		- RST
+		- SYN
+		- FIN
+	- Window Size
+		- 16 bits 
+		- Amount of SYN that can be sent without requiring ACK
+		- Dynamic
+			- Windows size increased until segment is dropped, then lowered to appropriate value
+	- Checksum
+		- 16 bits
+	- Urgent pointer
+		- 16 bits
+	- Options
+- Connections
+	- ACK field gives the next expected value of SYN
+	- If ACK not received it will retransmit SYN
+	- Three-Way Handshake (Establishing)
+		- SYN ( 1 > 2 )
+			- Seq : 10
+		- SYN-ACK ( 2 > 1 )
+			- Seq : 50, Ack : 11
+		- ACK ( 1 > 2 )
+			- Seq : 11, Ack : 51
+	- Four-Way Handshake (Terminating)
+		- FIN ( 1 > 2 )
+		- ACK ( 2 > 1 )
+		- FIN ( 2 > 1 )
+		- ACK ( 1 > 2 )
+- Global Synchronization ^3adfa2
+	- Network failure in which all devices get on the same cycle of changing the sliding window down and up
+	- Can be caused by [[QoS (Quality of Service)#^9e08b7|FIFO QoS]] method which will make all devices drop traffic at the same time, effectively synchronizing their windows changes
+- Protocols
+	- [[HTTP (Hypertext Transfer Protocol)|HTTP]]
+	- [[FTP (File Transfer Protocol)|FTP]]
+	- [[SMTP (Simple Mail Transfer Protocol)|SMTP]]
+	- [[IMAP (Internet Message Access Protocol)|IMAP]]
+	- [[POP3 (Post Office Protocol 3)|POP3]]
+	- [[Glossary/SSH (Secure Shell)|SSH]]

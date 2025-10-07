@@ -1,0 +1,5 @@
+- Developed by Apple used for live and on-demand video
+- Adaptive bitrate
+- Segmented delivery
+- Cross-platform support
+- Encryption and DRM support

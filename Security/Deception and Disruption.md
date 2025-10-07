@@ -1,0 +1,8 @@
+- Honeypot
+	- Fake machines that gather information
+- Honeynet
+	- Fake network of honeypots
+- Honeyfile
+	- Fake secret information files 
+- Honeytoken
+	- Data that can be traced back to source

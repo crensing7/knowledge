@@ -1,0 +1,6 @@
+- Digital
+- Video + Audio
+- Versions
+	- 1.4 : 4K at 30hz
+	- 2.0 : 4k at 60hz
+	- 2.1 : 10k at 120hz

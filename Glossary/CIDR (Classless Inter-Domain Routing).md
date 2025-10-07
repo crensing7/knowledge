@@ -1,0 +1,5 @@
+- [[IP Address (Internet Protocol Address)|IP addressing]] method that replaces classful networking system to allow more efficient and flexible allocations
+- Replaces bit mask (xxx.xxx.xxx.xxx) with /\[mask]
+- Used for [[Subnet|subnetting]], [[VLSM (Variable Length Subnet Masking)|VLSM]]
+- Notation
+	- Represents an [[IP Address (Internet Protocol Address)|IP address]] along with prefix length, which indicated the number of bits used for the [[Subnet|subnet mask]]

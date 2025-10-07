@@ -1,0 +1,59 @@
+- Environment
+	- GNOME
+		- *Nautilus* file manager
+		- Activities overview with dock
+		- Simplicity and user-friendliness
+	- KDE
+		- *Dolphin* file manager
+		- Panel and system tray
+		- Highly configurable features
+	- Xfce
+		- *Thunar* file manager
+		- Panel
+		- Lightweight and efficient
+	- LXQt
+		- *PCManFM* file manager
+		- Multiple Panels
+		- Lightweight and fast
+- Manager (Login Screen)
+	- GDM
+		- Default GNOME login manager
+	- SDDM
+		- Default KDE login manager
+	- LXDM
+		- Default LXQt login manager
+	- Ly
+		- Clean login
+	- LightDM
+		- Highly customizable
+	- XDM
+		- Minimalist
+	- SLiM
+		- Speed, minimalist
+- Display
+	- Server
+		- [[Wayland]]
+		- [[X11 (X Windows System 11)|X11]]
+	- Window (X11 only)
+		- Tiling
+			- i3
+				- Efficient, keyboard driven
+			- Awesome
+				- Configurable, extensible with lua
+			- dwm
+				- Simple, non-configurable
+		- Stacking
+			- Mutter
+				- Default for GNOME
+			- KWIN
+				- Default for KDE Plasma
+			- Blackbox
+				- Used for minimalism
+- Terminals
+	- GNOME Terminal
+	- Konsole
+	- Xfce Terminal
+	- LXTerminal
+- Toolkits
+	- GTK
+	- Qt

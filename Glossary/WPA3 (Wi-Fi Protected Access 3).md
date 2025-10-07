@@ -1,0 +1,10 @@
+- Released in 2018
+- Encryption: [[GCMP (Galois-Counter Mode Protocol)|GCMP]]
+- Authentication: [[802.1X (Network Access Control)|802.1X]], [[PSK (Pre-Shared Key)|PSK]] 
+- [[SAE (Simultaneous Authentication of Equals)|SAE]]
+	- Protects the four-way handshake when using personal mode authentication
+- PMF (Protected Management Frames)
+	- Protects management frames :O 
+- Forward Secrecy
+	- Protects past communications even if key is compromised
+- Allows easy setup of IoT and smart devices

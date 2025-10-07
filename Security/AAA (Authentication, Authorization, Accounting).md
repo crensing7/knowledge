@@ -1,0 +1,17 @@
+- Authenticity^f192f3
+	- Process of verifying a user's identity
+	- Methods
+		- [[Digital Signature|Digital Signatures]] 
+		- [[PKI (Public Key Infrastructure)|PKI]] and [[Digital Certificate|Digital Certificates]]
+		- [[MFA (Multi-Factor Authentication)|MFA]]
+- Authorization
+	- Process of granting the user the appropriate access and permissions
+- Accounting
+	- Process of recording the user's activities on the system
+- Servers
+	- RADIUS
+		- Open standard protocol
+		- [[TCP-UDP Ports#^799701|Port 1812]] - [[UDP (User Datagram Protocol)|UDP]]
+	- TACACS+
+		- Cisco proprietary protocol
+		- [[TCP-UDP Ports#^961aea|Port 49]] - [[TCP (Transport Control Protocol)|TCP]]

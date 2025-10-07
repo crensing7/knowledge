@@ -1,0 +1,31 @@
+- Standard for connecting devices
+- Standards
+	- USB 1.0
+		- 1.5 Mbps
+	- USB 1.1
+		- 12 Mbps
+	- USB 2.0
+		- 480 Mbps 
+	- USB 3.0
+		- 5 Gbps 
+	- USB 3.1 Gen 1
+		- 5 Gbps 
+	- USB 3.1 Gen 2
+		- 10 Gbps 
+	- USB 3.2 Gen 1x1 
+		- 5 Gbps
+	- USB 3.2 Gen 2x1 
+		- 10 Gbps
+	- USB 3.2 Gen 2x2 
+		- 20 Gbps
+- Types
+	- A
+		- KB/M
+	- B
+		- Printers
+	- Mini
+		- Cameras
+	- Micro
+		- Older smartphones and accessories
+	- C
+		- Reversible

@@ -1,0 +1,33 @@
+- Classifies websites based on their purpose, geography, or organization
+- Generic (gTLD)
+	- .com
+		- Commercial 
+	- .org
+		- Nonprofit
+	- .net
+		- General use
+	- .info
+		- Informational
+- Country Code (ccTLD)
+	- .us
+		- United States
+	- .uk
+		- United Kingdom
+	- .de
+		- Germany
+	- .jp
+		- Japan
+- Sponsored
+	- .edu
+		- Educational
+	- .gov
+		- Government
+	- .mil
+		- Military
+- Custom
+	- .tech
+		- Technology
+	- .shop
+		- E-commerce
+	- .app
+		- Web applications

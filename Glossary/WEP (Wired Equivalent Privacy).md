@@ -1,0 +1,6 @@
+- First Wi-Fi security protocol, designed to provide the same level of security as a wired connection
+- Encryption: [[RC4 (Rivest Cipher 4)|RC4]] stream cipher
+- Key Size: 64, 128-bit
+- Weaknesses
+	- Easily cracked to due small vector size
+	- Vulnerable to replay attacks and packet injection

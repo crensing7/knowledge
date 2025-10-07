@@ -1,0 +1,2 @@
+- Physical interface for system control, provides direct access to the computer's command line
+- Console is the actual system [[Terminal|terminal]], while terminal nowadays means an emulator connecting to a [[Shell]]

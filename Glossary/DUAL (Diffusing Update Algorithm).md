@@ -1,0 +1,3 @@
+- Key feature of [[EIGRP (Enhanced Interior Gateway Routing Protocol)|EIGRP]]
+- Ensures fast convergence and loop-free routes
+- Uses a feasible successor as a backup route if the primary route fails

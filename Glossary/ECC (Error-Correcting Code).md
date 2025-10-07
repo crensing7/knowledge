@@ -1,0 +1,2 @@
+- RAM that can detect and correct errors
+- Used in servers, more expensive

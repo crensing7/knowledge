@@ -1,0 +1,5 @@
+- Security vulnerability on SSL 3.0
+- Exploits the way the SSL 3.0 handles padding block cipher encryption
+- Method
+	- Attacker manipulates the encrypted data and observes the responses from the server to learn information about the plaintext
+	- Even if client and server supports better protocol the attacker may force a downgrade to SSL 3.0

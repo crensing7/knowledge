@@ -1,0 +1,7 @@
+- Standard for [[Digital Certificate]] used in [[TLS (Transport Layer Security)|TLS]]/[[SSL (Secure Sockets Layer)|SSL]]
+- Structure
+	- Public key
+	- Identity info
+	- Issuer info
+	- Validity period
+	- Digital signature

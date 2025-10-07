@@ -1,0 +1,6 @@
+- [[OSI Model (Open Systems Interconnection Model)#^4960d4|Layer 1]] network device that broadcasts data to all connected devices in a [[LAN (Local Area Network)|LAN]]
+- Forwards data to all connected devices, whether they need it or not
+- Very insecure, any on the hub can see all traffic
+- All devices on hub are in collision domain
+	- Frames may negate each other if sent at the same time
+- Utilize [[CSMA-CD (Carrier Sense Multiple Access with Collision Detection)|CSMA-CD]] to reduce occurrence of collisions

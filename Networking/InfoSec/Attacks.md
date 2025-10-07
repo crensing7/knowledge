@@ -1,0 +1,76 @@
+- Types
+	- DDoS (Distributed DoS)
+		- Attacker infects may Target computers into a botnet
+		- Target computers all work together for attack
+	- Spoofing
+		- Using a fake address to gain access to information
+	- Reflection
+		- Attacker sends traffic to a reflector, and spoofs the source address of its packets using the target's IP address
+		- Reflector sends traffic to desired Target 
+	- Amplification
+		- Reflection attack where the amount send by reflector is larger than the amount send by the attacker
+	- Man-in-the-Middle
+		- Attacker places himself between the source and destination to eavesdrop on communications, or to modify traffic before it reaches its destination
+	- Reconnaissance
+		- Using publicly available information to learn about potential weaknesses in the target system
+	- Malware
+		- Variety of harmful programs that can infect a computer
+	- Social Engineering
+		- Psychological manipulation to make the Target reveal information
+	- Login attacks
+		- Username is easy to guess
+		- Strength and security of passwords is the most important factor
+	- Side-Channel
+		- Method used by hackers to extract information from a cryptographic system by analyzing characteristics instead of breaking the system itself
+		- Exploits leakage from hardware or software such as timing, power consumption, electromagnetic emissions, sound
+- Methods
+	- TCP SYN flood
+		- Attacker sends TCP SYN to Target
+		- Target sends TCP SYN-ACK in response
+		- Attacker never completes the connection with ACK
+		- Target is left waiting for connection to timeout
+		- Eventually cannot make any legitimate connections
+	- DHCP Exhaustion attack
+		- Attackers uses fake [[MAC Address (Media Access Control Address)|MAC]] addresses to flood [[DHCP (Dynamic Host Configuration Protocol)|DHCP]] Discover messages
+		- Target server's pool becomes full and other devices are no longer able to connect
+	- ARP Spoofing
+		- Target sends ARP request
+		- Attacker creates fake ARP response pointing to their own address
+		- Target sends traffic to fake address which can then be inspected or modified
+		- Traffic is usually forwarded to the real destination so that a fake response can be generated as well to avoid detection
+	- DHCP Spoofing
+		- Attacker hosts a fake DHCP server on the network
+		- Devices get their address and gateway from the fake server
+		- All traffic is now routed through the Attackers network
+	- Malware
+		- Virus
+			- Infects other software
+			- Spreads as the software is shared by users
+			- Typically corrupt or modify files on the target computer
+		- Worm
+			- Does not require host program
+			- Spread on their own through a network
+			- Can slow down network or cause damage through payload
+		- Trojan
+			- Harmful software that is disguised as legitimate software
+			- Spread through user interaction such as opening email attachments, or downloading a file from the internet
+	- Social Engineering
+		- Phishing
+			- Fraudulent messages that appear to come from a legitimate source
+			- Spear phishing
+				- Targeted towards specific people
+			- Whaling
+				- Targeted towards high-profile individuals
+		- Vishing
+			- Phishing over the phone
+		- Smishing
+			- Phishing over text 
+		- Watering Hole
+			- Compromise sites that the target victim frequently visits
+		- Tailgating
+			- Entering a restricted area by simply walking in behind an authorized person as they enter
+	- Passwords
+		- Dictionary 
+			- Program runs through a list of common words to find the target's password
+		- Brute force
+			- Trying every possible combination to find the password

@@ -1,0 +1,4 @@
+- Protocol for event notifications and syncronization over a [[Network|network]]
+- Used in [[UPnP (Universal Plug 'n Play)|UPnP]] and [[WebDAV (Web Distributed Authoring and Versioning)|WebDAV]]
+- Real-time communication
+- Works over [[HTTP (Hypertext Transfer Protocol)|HTTP]]

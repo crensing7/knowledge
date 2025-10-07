@@ -1,0 +1,4 @@
+- Type    : Asymmetric 
+- Key Size: 256-bit
+- Same level of security as RSA with smaller key size
+- Based on math of elliptic curves over finite curves

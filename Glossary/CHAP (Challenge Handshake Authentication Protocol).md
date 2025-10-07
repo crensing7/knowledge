@@ -1,0 +1,3 @@
+- Used in [[PPP (Point-to-Point Protocol)|PPP]], [[VPN (Virtual Private Network)|VPN]], [[RADIUS (Remote Authentication Dial-In User Service)|RADIUS]]
+- Hash-based, challenge-response authentication
+- [[MD5 (Message Digest Algorithm 5)|MD5]] hash which is now considered weak

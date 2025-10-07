@@ -1,0 +1,5 @@
+- Geofencing
+	- Automatically allow or restrict access when a user is in a particular location
+- [[Encryption]]
+- [[Hashing]]
+- [[Obfuscation]]

@@ -1,0 +1,30 @@
+- Symmetric
+	- [[RC4 (Rivest Cipher 4)|RC4]]
+	- [[DES (Data Encryption Standard)|DES]]
+	- [[3DES (Triple DES)|3DES]]
+	- [[AES (Advanced Encryption Standard)|AES]]
+- Asymmetric
+	- [[RSA (Rivest-Shamir-Adleman)|RSA]]
+	- [[ECC (Error-Correcting Code)|ECC]]
+	- [[DSA (Digital Signature Algorithm)|DSA]]
+- Hash ^86945c
+	- [[MD5 (Message Digest Algorithm 5)|MD5]]
+	- [[SHA (Secure Hash Algorithm)|SHA]]
+- Key Exchange
+	- [[Diffie-Hellman]]
+	- [[RSA (Rivest-Shamir-Adleman)|RSA]]
+    - [[IKE (Internet Key Exchange)|IKE]]
+    - [[SRP (Secure Remote Password Protocol)|SRP]]
+- Wireless
+    - [[WEP (Wired Equivalent Privacy)|WEP]]
+    - [[WPA (Wi-Fi Protected Access)|WPA]]
+    - [[WPA2 (Wi-Fi Protected Access 2)|WPA2]]
+    - [[WPA3 (Wi-Fi Protected Access 3)|WPA3]]
+- General
+	- [[PGP (Pretty Good Privacy)|PGP]]
+	- [[GPG (GNU Privacy Guard)|GPG]]
+    - [[SSL (Secure Sockets Layer)|SSL]]/[[TLS (Transport Layer Security)|TLS]]
+    - [[IPSec (IP Security)|IPSec]]
+    - Homomorphic
+    - EE2E (End-to-End)
+    - QKD (Quantum Key Distribution)

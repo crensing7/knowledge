@@ -1,0 +1,23 @@
+- Used with [[IP Address (Internet Protocol Address)#^978817|IPv6]], replaces [[ARP (Address Resolution Protocol)|ARP]]
+- Uses [[ICMP (Internet Control Message Protocol)|ICMPv6]] and [[IP Address (Internet Protocol Address)#^dd1aa5|Solicited-node multicast]] addresses to learn the MAC address of other hosts
+- MAC Resolution Messages
+	- NS (Neighbor Solicitation)  : ICMPv6 135
+		- Sends request for [[MAC Address (Media Access Control Address)|MAC]] address to solicited-node multicast address based on the desired unicast [[IP Address (Internet Protocol Address)#^978817|IPv6]] address
+	- NA (Neighbor Advertisement) : ICMPv6 136
+		- Exact same structure as [[ARP (Address Resolution Protocol)|ARP]] reply but with [[IP Address (Internet Protocol Address)#^978817|IPv6]] instead
+- Neighbor Table
+	- Same as ARP table, maps [[IP Address (Internet Protocol Address)#^978817|IPv6]] addresses to [[MAC Address (Media Access Control Address)|MAC]] addresses along with the interface they are assigned to
+- Router Discovery Messages 
+	- RS (Router Solicitation)  : ICMPv6 133 ^24eea8
+		- Sent to [[Multicast Address]] FF02::2 (all routers)
+		- Asks all routers on the local link to identify themselves
+		- Sent when an interface is enabled/host is connected to the network
+	- RA (Router Advertisement) : ICMPv6 134
+		- Sent to [[Multicast Address]] FF02::1 (all nodes)
+		- Sent in response to RS messages, and periodically
+		- Router provides information about itself and current link
+- DAD (Duplicate Address Detection)
+	- Used every time a devices is initialized or gains a new address 
+	- Allows hosts to check if other devices on the local link are using the same address
+	- Uses NS/NA messages
+	- Sends a message to its own address, if it doesn't receive a reply, it means that no one else is using the address

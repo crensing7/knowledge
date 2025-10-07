@@ -1,0 +1,4 @@
+- VM escape
+	- Break out of VM into hypervisor
+- Resource reuse
+	- Overlap between VMs may allow unwanted shared resource access

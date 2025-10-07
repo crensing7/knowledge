@@ -1,0 +1,7 @@
+- Protocol for delivering low-latency data over the internet
+- [[TCP-UDP Ports|Port 1935]]-[[TCP (Transport Control Protocol)|TCP]] for stable transmission
+- Adaptive Bitrate
+- Various codec support
+- Chunk-based transmission
+- No longer supported in modern browsers
+	- Replaced by [[HLS (HTTP Live Streaming)|HLS]], [[DASH (Dynamic Adaptive Streaming over HTTP)|DASH]]

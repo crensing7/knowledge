@@ -1,0 +1,6 @@
+- Injection attacks
+- Buffer overflow
+- Replay attack
+- Privilege escalation
+- Cross-site request forgery
+- Directory traversal on web server

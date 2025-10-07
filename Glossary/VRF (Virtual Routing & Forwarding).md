@@ -1,0 +1,11 @@
+- Splits single router into multiple virtual routers
+- Router builds separate routing tables
+	- Interface are configured to be in specific VRF instance
+	- Traffic in one instance cannot be forwarded out of another instance
+	- Leaking
+		- Can be configured to allow traffic to pass between instances
+- Usage 
+	- MPLS
+	- Service Providers
+		- Each customer's traffic is isolated from others
+		- Customer [[IP Address (Internet Protocol Address)|IP]] address can overlap without issues

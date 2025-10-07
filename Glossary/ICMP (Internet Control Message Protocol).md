@@ -1,0 +1,5 @@
+- [[OSI Model (Open Systems Interconnection Model)#^ab329c|Network layer]] protocol used for diagnostics, error reporting, troubleshooting
+- Not used for data transmission
+- Sends control messages between devices
+- Stateless and connectionless
+- Most common is ping command

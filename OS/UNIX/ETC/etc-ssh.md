@@ -1,0 +1,7 @@
+- [[ssh]]
+	- [[SSH (Secure Shell)|SSH]] commands
+- Main dirs
+	- sshd_config
+		- Controls the server
+	- ssh_config
+		- Controls the client

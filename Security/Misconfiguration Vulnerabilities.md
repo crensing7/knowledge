@@ -1,0 +1,4 @@
+- Open permissions
+- Unsecured admin accounts
+- Insecure protocols
+- Open ports and services

@@ -1,0 +1,2 @@
+- Stream cipher that generates a pseudorandom keystream from a secret key, a nonce, and a counter
+- Plaintext is encrypted by XOR with the keystream which is reversible

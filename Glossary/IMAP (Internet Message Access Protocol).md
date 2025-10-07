@@ -1,0 +1,8 @@
+- Mail retrieval protocol used by email [[Client|clients]] to access messages stored on a remote mail [[Glossary/Server|server]]
+- Allows users to manage emails without downloading them locally
+- Two-way synchronization
+- Supports folders and labels
+- Efficient bandwidth usage
+- Allows partial downloading
+- [[TCP-UDP Ports|Port 143]]
+- [[ICMP Codes]]

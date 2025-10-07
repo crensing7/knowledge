@@ -1,0 +1,13 @@
+- [[IDS (Intrusion Detection System)|IDS]] that also prevents data from getting into the network
+- Failure Modes
+	- Fail-open
+		- Data continues to flow
+	- Fail-close
+		- Data does not flow
+- Connection
+	- Active
+		- System is connected inline
+		- Data can be blocked in real-time
+	- Passive
+		- Copy of the network traffic is examined using a tap or port monitor
+		- Data cannot be blocked in real-time

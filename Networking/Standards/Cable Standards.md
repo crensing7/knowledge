@@ -1,0 +1,71 @@
+- Copper
+	- TX/RX
+		- 10/100BASE-T
+			- 1 pair for TX
+			- 1 pair for RX
+		- 1000/10GBASE-T
+			- Each pair TX and RX
+	- Shielding
+		- UTP (Unshielded Twisted Pair)
+			- Standard, less interference protection 
+		- STP (Shielded Twisted Pair)
+			- Higher protection against EMI
+		- FTP (Foiled Twisted Pair)
+			- Additional foil shielding for each pair
+	- Wiring
+		- T568A
+			- WG, G, WO, B, WB, O, WK, K
+		- T568B
+			- WO, O, WG, B, WB, G, WK, K
+		- Crossover only works when using 2 pairs
+	- Types
+		- Straight-Through
+			- 1,2 - 1,2
+			- 3,6 - 3,6
+			- 4,5 - 4,5
+			- 7,8 - 7,8
+		- Crossover
+			- 1,2 - 3,6
+			- 3,6 - 1,2
+			- 4,5 - 7,8
+			- 7,8 - 4,5
+		- Auto MDI-X
+			- Automatically determines which pairs need to be used
+			- Negates the usage of crossover cables
+	- Categories
+		- Cat 5
+			- Speed    : 100 Mbps
+			- Distance : 100m
+		- Cat 5e
+			- Speed    : 1 Gbps
+			- Distance : 100m
+		- Cat 6
+			- Speed    : 10 Gbps
+			- Distance : 55m
+		- Cat 6a
+			- Speed    : 10 Gbps
+			- Distance : 100m
+		- Cat 7
+			- Speed    : 10 Gbps
+			- Distance : 100m
+		- Cat 8
+			- Speed    : 40 Gbps
+			- Distance : 30m
+- Fiber
+	- TX/RX
+		- 1 line for TX
+		- 1 line for RX
+	- Layers
+		- Fiberglass core
+		- Cladding that reflects light
+		- Protective buffer
+		- Outer jacket
+	- Mode
+		- Multi
+			- Uses LED to transmit
+			- Further than Copper
+			- Shorter than Single
+		- Single
+			- Uses laser to transmit
+			- Further than Copper
+			- Further than Multi

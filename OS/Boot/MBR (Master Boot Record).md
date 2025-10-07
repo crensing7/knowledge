@@ -1,0 +1,4 @@
+- [[BIOS (Basic Input Output System)|BIOS]] standard
+- First 512 bytes of a storage device
+- Contains information about how partitions are organized, 32 bit addressing system
+- Only supports 4 2TB partitions

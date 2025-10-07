@@ -1,0 +1,7 @@
+- [[OSI Model (Open Systems Interconnection Model)#^ab329c|Layer 3]] [[QoS (Quality of Service)|QoS]] marking that prioritizes network traffic
+- 3 bits
+- 6,7 : Network traffic
+- 5   : Voice
+- 4   : Video
+- 3   : Signaling
+- 0   : Best Effort

@@ -1,0 +1,7 @@
+- Introduced in 1997
+- Designed specifically for graphics cards to communicate with CPU
+- Speeds
+	- AGP 1 : 266 MB/s
+	- AGP 2 : 533 MB/s
+	- AGP 4 : 1   GB/s
+	- AGP 8 : 2   GB/s

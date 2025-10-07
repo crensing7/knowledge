@@ -1,0 +1,36 @@
+- [[Subnet|Subnetting]] technique that allows different mask lengths in the same network
+- Assign subnets in order of size, largest first
+- Masks
+	- /25 : 128
+		- 2 Subnet
+		- 126 Hosts
+	- /26 : 192
+		- 4 Subnets
+		- 62 hosts
+	- /27 : 224
+		- 8 Subnets
+		- 30 hosts
+	- /28 : 240
+		- 16 Subnets
+		- 14 hosts
+	- /29 : 248
+		- 32 Subnets
+		- 6 hosts
+	- /30 : 252
+		- 64 Subnets
+		- 2 hosts
+	- /31 : 254 
+		- 128 Subnets
+		- 0 hosts
+		- Can be used only for point-to-point connections
+		- No network or broadcast address
+		- Only the two addresses for the [[Router|routers]] themselves
+	- /32 : 255
+		- 256 Subnets
+		- -1 hosts lmao
+		- Used to specify exact address for static routing
+- Point-to-point link ^387fab
+	- ==How to determine if link is valid
+	- Subtract 1 from lowest address
+	- Divide by 4
+	- If even, it is valid

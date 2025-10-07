@@ -1,0 +1,24 @@
+- [[Bash Script]]
+- Coreutils
+	- Basic system utilities
+- Emacs
+	- Extremely powerful text editor
+- [[GRUB (Grand Unified Boot Loader)|GRUB]]
+- GIMP (GNU Image Manipulation Program)
+	- Image editing software
+- R
+	- Statistical Programming Language
+- [[LINUX Workflow#^b8783f|Tar]]
+	- Utility for archiving and compressing files
+- [[Commands#^1de1f7|WGET]] 
+	- Web file downloader
+- [[SED]]
+	- Stream text editor
+- [[AWK]]
+	- Text processing tool for pattern matching
+- [[Makefile|Make]]
+	- Compiler
+- [[gcc (GNU Compiler Compilation)|GCC]]
+	- Suite of compilers
+- [[gdb (GNU Debugger)|GDB]] (GNU Debugger)
+	- Debugger

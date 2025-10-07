@@ -1,0 +1,21 @@
+- Linux data structure used to represent file or directory
+- Metadata 
+	- File Type
+	- Permissions
+	- Owner and Group
+		- UID and GID
+	- File Size
+		- Size in bytes
+	- Timestamp
+		- ctime
+			- Creation
+		- mtime
+			- Modification
+		- atime
+			- Access
+	- Link Count
+		- Hard links pointing to inode
+	- Pointers to Data Blocks
+		- Contains pointers to the actual data where the content of the file is stored
+	- File System Information
+		- Flags

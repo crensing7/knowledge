@@ -1,0 +1,17 @@
+- Monitor and control network traffic based on configured rules
+- Can be placed inside or outside of the network
+- Types
+	- Network 
+		- Hardware
+		- Filter traffic based on port number or application
+		- Encrypt traffic
+		- May operate as router
+	- Host
+		- Software
+		- [[NetFilter]]
+			- Linux kernel firewall
+- Other
+	- WAF (Web-Application Firewall)
+		- Applies rules based on input/output of [[HTTP (Hypertext Transfer Protocol)|HTTP]] conversations
+	- [[NGFW (Next-Generation Firewall)|NGFW]]
+	- [[UTM (Unified Threat Management)|UTM]]

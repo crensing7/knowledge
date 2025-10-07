@@ -1,0 +1,17 @@
+- Too much demand
+	- Application slowdowns and outages
+- Too much supply
+	- Higher costs than necessary
+- Balanced
+	- Right amount of people
+	- Appropriate technology
+		- Web
+			- Distribute load
+		- Database
+			- Cluster servers
+			- Split database
+		- Cloud
+			- Services on demand
+	- Optimal infrastructure
+		- Physical devices
+		- Cloud-based devices

@@ -1,0 +1,5 @@
+- Performs [[POST (Power-On Self-Test)|POST]]
+- Boots [[GPT (GUID Partition Table)|GPT]] drives
+- 64-bit systems
+- GUI interface, mouse + keyboard
+- Secure boot, driver signing

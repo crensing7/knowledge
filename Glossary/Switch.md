@@ -1,0 +1,29 @@
+- Have many network interfaces for end hosts to connect to
+- Provide connectivity to hosts within the same [[LAN (Local Area Network)|LAN]]
+- Do not provide connections over the internet
+- Ports
+	- Access port (Untagged) ^2f4551
+		- Port which belongs to a single [[VLAN (Virtual LAN)|VLAN]] and connects end hosts
+	- Trunk port (Tagged) ^77f512
+		- Port which contains multiple [[VLAN (Virtual LAN)|VLANs]]
+- [[MAC Address (Media Access Control Address)|MAC]] Address Table
+	- Stores information on all known addresses and what interfaces they correspond to
+- [[MAC Address (Media Access Control Address)|MAC]] Types
+	- Dynamic
+		- Address that was learned and not manually set
+		- Addresses are added to table from source and destination fields in [[Frame|frames]]
+		- Removed after 5 minutes down for Cisco switches
+	- Manual
+		- Address that was been manually set 
+- Unicast
+	- Unknown
+			- [[Frame|Frames]] are flooded out of all ports when destination [[MAC Address (Media Access Control Address)|MAC]] is unknown
+	- Known
+			- [[Frame]] sent only to destination
+- Speed
+	- Bps speed of interface on switch
+- Duplex
+	- Half
+		- Send OR Receive
+	- Full
+		- Send AND Receive

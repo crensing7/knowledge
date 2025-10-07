@@ -1,0 +1,7 @@
+ - Usually a [[Router]] that serves as the exit point for traffic leaving a [[LAN (Local Area Network)|LAN]]
+ - Typically is the first or last [[IP Address (Internet Protocol Address)|IP address]] in the [[Subnet|subnet]]
+ - Operation
+	 - Devices sends a [[Packet|packet]]
+	 - If destination [[IP Address (Internet Protocol Address)|IP address]] is within the subnet, the device communicates directly
+	 - If destination [[IP Address (Internet Protocol Address)|IP address]] is outside the subnet, the device forwards the [[Packet|Packet]] to the default gateway
+	 - The default gateway then decides where to send the [[Packet|packet]]

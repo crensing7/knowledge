@@ -1,0 +1,26 @@
+- Windows Shell
+    - Provides the GUI and UX for interacting with the OS
+    - Desktop, Start Menu, Taskbar, File Explorer, Control Panel, Notifications
+- Service Account
+    - Special type of user account used by the operating system to run [[Service|services]] and background [[Process|processes]]
+- Trusted Installer
+    - Enables installation, removal, and modification of Windows Updates and components
+- KB (Knowledge Base)
+    - Prefix for update ID's
+- Schema
+    - Definition of attributes and classes that are part of AD
+- Services
+    - Essential background [[Service|services]] such as networking, print spooler, update services
+- Registry
+    - Stores configuration settings and options for the OS
+    - Hives
+        - Major sections of the registry
+        - HKEY_LOCAL_MACHINE, HKEY_CURRENT_USER
+- Windows Defender
+    - Real-time virus protection
+- UAC (User Account Control)
+    - Manages permissions and prevents unauthorized changes to the system
+- BitLocker
+    - Provides FDE
+- NTLite
+    - Customize ISO files and Windows settings

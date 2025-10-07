@@ -1,0 +1,24 @@
+- ActiveX Framework
+	- Enables the creation of software components that can be used in multiple applications
+	- Controls can interact with various applications and systems
+	- Provides a way to integrate complex functionalities like multimedia, data access
+- .NET Framework
+	- Software development platform designed by Microsoft
+	    - CLR (Common Language Runtime)
+	        - Responsible for managing memory, handling exceptions, executing code written in various [[Language|languages]]
+	    - BCL (Base Class Library)
+	        - Wide range of pre-built functionality for common programming tasks
+	            - I/O, networking, cryptography, database access
+	    - GAC (Global Assembly Cache)
+	        - Central repo for .NET assemblies that are shared across multiple platforms
+	        - Assemblies can be versioned, allowing different versions of the same assembly to coexist
+	    - Language Interoperability
+	        - Allows developers to write code in multiple programming [[Language|languages]] and seamlessly integrate then within the same application
+	    - Development Tools
+	        - Visual Studio IDE
+	            - Streamline the process of building, debugging, deploying applications
+- UWP (Universal Windows Platorm)
+	- Development platform that allows for applications to run cross-platform
+- OneCore
+	- Underlying architecture of Win10
+	- Allows access to [[API (Application Programming Interface)|API's]] and services for application development

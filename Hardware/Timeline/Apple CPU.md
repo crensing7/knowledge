@@ -1,0 +1,37 @@
+## Silicon
+- (2010) A-Series
+    - High performance and energy efficiency
+    - Integrates CPU, GPU, specialized components
+- (2016) T-Series
+    - Offloads specific security and low-level tasks form the main CPU
+    - Handles Touch-ID, secure boot, encryption functions
+    - T1
+        - Appeared in first MacBook Pro with Touch Bar
+    - T2
+        - Provides more functions
+            - System management controller
+            - Audio controller
+            - SSD controller
+        - Enhanced security features
+- (2020) M-Series
+    - Built on the ARM architecture
+    - High performance and power efficiency
+    - UMA (Unified Memory Architecture)
+        - Allows for high-speed access to memory by all components
+    - Integration of multiple specialized units on a single chip
+    - M1
+        - First chip for Macs
+            - Macbook Air
+            - Macbook Pro
+            - Mac mini
+            - iMac
+    - M1 Pro
+        - Enhanced version with more CPU and GPU cores
+        - More memory bandwidth
+        - Support for more RAM
+    - M1 Max
+        - Further enhanced version with even more corse and high performance capabilities
+    - M1 Ultra
+        - Combines two M1 Max chips for even higher performance
+    - M2
+        - Introduced in 2022, featuring improved performance, efficiency, additional features

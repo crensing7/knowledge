@@ -1,0 +1,9 @@
+- Frequency
+	- Hourly, Daily, Weekly, Monthly
+- Storage location
+	- Onsite vs Offsite
+- Total amount of data
+- Type of backup
+- Backup media
+- Recovery software
+- Journaling support

@@ -1,0 +1,9 @@
+- PDU for [[OSI Model (Open Systems Interconnection Model)|OSI]] and [[TCP-IP Model]]
+- Contains [[TCP-UDP Ports|Port]] numbers 
+- Ensures end-to-end communication
+- Structure
+	- Source [[TCP-UDP Ports|Port]]
+	- Destination [[TCP-UDP Ports|Port]]
+	- Sequence Number
+	- Acknowledgement Number
+	- Flags

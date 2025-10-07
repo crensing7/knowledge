@@ -1,0 +1,37 @@
+- Security feature of Cisco switches
+- Allows you to control which source [[MAC Address (Media Access Control Address)|MAC]] addresses are allowed to enter the switchport
+	- If unauthorized address enters the port the interface is disabled
+	- Default is to allow the first address that enters the interface
+		- This can be manually changed to allow as many addresses as necessary 
+- Since [[MAC Address (Media Access Control Address)|MAC]] addresses can be spoofed, it is more important that you are able to limit the number of addresses not specifically which address
+- Port must be in static access mode
+- Violation Modes
+	- Shutdown
+		- Places interface in err-disabled state
+		- Generates a [[Syslog]] or [[SNMP (Simple Network Management Protocol)|SNMP]] message
+		- Violation counter is set to 1
+	- Restrict
+		- Switch discards traffic from unauthorized [[MAC Address (Media Access Control Address)|MAC]] addresses
+			- Interface is not disabled
+		- Generates a [[Syslog]] or [[SNMP (Simple Network Management Protocol)|SNMP]] message
+		- Violation counter is incremented by 1 for each unauthorized frame
+	- Protect
+		- Switch discards traffic from unauthorized [[MAC Address (Media Access Control Address)|MAC]] addresses
+			- Interface is not disabled
+		- Doesn't generate a [[Syslog]] or [[SNMP (Simple Network Management Protocol)|SNMP]] message
+		- Violation counter is not incremented 
+- Aging
+	- Absolute
+		- Address will timeout no matter what
+	- Inactivity
+		- Address resets timer on frame
+- Sticky
+	- Learned addresses can be made into sticky addresses that will never timeout even if configured to
+- Default ^boson
+	- When first enabled the following settings are applied
+		- Sticky address learning is disabled
+		- Maximum of one [[MAC Address (Media Access Control Address)|MAC]] address allowed
+		- Shutdown violation mode is enabled
+		- Aging time is set to zero
+		- Aging type is absolute
+		- Static aging is disabled

@@ -1,0 +1,1 @@
+- Used for [[EGP (Exterior Gateway Protocol)|EGP]]

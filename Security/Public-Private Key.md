@@ -1,0 +1,15 @@
+- Pair of keys used in asymmetric cryptography
+- Public key is shared to everyone
+- Private key is kept secret
+- Usage
+	- Secure Communication [[SSL (Secure Sockets Layer)|SSL]]/[[TLS (Transport Layer Security)|TLS]]
+	- Authentication [[ssh]]
+	- Cryptocurrency
+	- [[Digital Signature]] 
+- Methods
+	- [[Encryption]]
+		- Sender encrypts message with recipients public key
+		- Only the recipient can decrypt with private key
+	- [[Digital Signature]]
+		- Sender encrypts with private key
+		- Only sender's public key can decrypt

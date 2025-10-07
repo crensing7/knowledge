@@ -1,0 +1,2 @@
+- Used to share routes within a single AS (Autonomous System)
+- [[OSPF (Open Shortest Path First)|OSPF]]

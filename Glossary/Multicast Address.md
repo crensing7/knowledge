@@ -1,0 +1,24 @@
+- All nodes
+	- IPv4 : 224.0.0.1 
+	- IPv6 : FF02::1
+- All routers 
+	- IPv4 : 224.0.0.2 
+	- IPv6 : FF02::2
+- All [[OSPF (Open Shortest Path First)|OSPF]] routers
+	- IPv4 : 224.0.0.5 
+	- IPv6 : FF02::5
+- All [[OSPF (Open Shortest Path First)|OSPF]] DR/BDRs
+	- IPv4 : 224.0.0.6 
+	- IPv6 : FF02::6
+- All [[RIP (Routing Information Protocol)|RIP]] routers
+	- IPv4 : 224.0.0.9 
+	- IPv6 : FF02::9
+- All [[EIGRP (Enhanced Interior Gateway Routing Protocol)|EIGRP]] routers
+	- IPv4 : 224.0.0.10
+	- IPv6 : FF02::A
+- [[VRRP (Virtual Router Redundancy Protocol)|VRRP]]
+	- IPv4 : 224.0.0.18
+- [[GLBP (Gateway Load Balancing Protocol)|GLBP]]
+	- IPv4 : 224.0.0.102
+- [[HSRP (Hot Standby Router Protocol)|HSRP]]
+	- IPv4 : 224.0.0.102

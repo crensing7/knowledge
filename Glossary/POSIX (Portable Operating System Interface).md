@@ -1,0 +1,2 @@
+- Family of standards for maintaining compatibility between operating systems
+- Defines both the system and user-level APIs, along with command line shells and utility interfaces

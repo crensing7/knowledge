@@ -1,0 +1,47 @@
+- Creates CAPWAP tunnels with [[WAP (Wireless Access Point)|WAP]]
+	- One for control, one for data
+- Creates and manages WLANs which are mapped to [[VLAN (Virtual LAN)|VLANs]]
+- Client associates with [[WAP (Wireless Access Point)|WAP]] which then forwards the data to WLC which places the traffic in the correct [[VLAN (Virtual LAN)|VLAN]]
+- Interfaces
+	- Management
+		- Web GUI/SSH access
+		- Control plane communication with [[WAP (Wireless Access Point)|WAP]]
+		- [[RADIUS (Remote Authentication Dial-In User Service)|RADIUS]] communication
+	- AP-Manager Interface
+		- [[IP Address (Internet Protocol Address)|IP]] address used for [[WAP (Wireless Access Point)|WAP]] to communicate with WLC
+	- Virtual Interface
+		- Used internally, [[Loopback Address]]
+		- Mobility Management
+			- Static [[IP Address (Internet Protocol Address)|IP]] address that allows devices to roam between controllers
+		- [[DHCP (Dynamic Host Configuration Protocol)|DHCP]] proxy, Web authentication
+	- Service Port Interface
+		- Physical port for out-of-band management
+	- Dynamic Interface
+		- Maps [[Wireless Networks#^fcd6d0|SSID]] to [[VLAN (Virtual LAN)|VLAN]]
+		- Sends client data out trunk port with proper tag
+- Deployments
+	- Unified
+		- WLC is hardware appliance in central location of the network
+	- Cloud-based
+		- WLC is VM running on a server, usually in a private cloud
+	- Embedded
+		- WLC is integrated within a switch
+	- Mobility Express
+		- WLC is integrated within an AP
+- Security
+	- Layer 2
+		- None
+		- [[WPA (Wi-Fi Protected Access)|WPA]] + [[WPA2 (Wi-Fi Protected Access 2)|WPA2]]
+		- [[802.1X (Network Access Control)|802.1X]]
+		- Static [[WEP (Wired Equivalent Privacy)|WEP]]
+		- Static [[WEP (Wired Equivalent Privacy)|WEP]] + [[802.1X (Network Access Control)|802.1X]]
+		- CKIP
+		- None + [[EAP (Extensible Authentication Protocol)|EAP]] Passthrough
+	- Layer 3
+		- None
+		- [[IPSec (IP Security)|IPSec]]
+		- [[VPN (Virtual Private Network)|VPN]] Pass-Through
+		- Web Authentication
+			- Enables security for Guest [[LAN (Local Area Network)|LAN]] by prompting for username and password when client connects to the network
+		- Web Passthrough
+			- Enables direct access to the network for Guest [[LAN (Local Area Network)|LAN]] without prompting for username and password

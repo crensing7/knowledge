@@ -1,0 +1,4 @@
+- Network protocol used for delivering real-time data over a network
+- Used in [[VoIP (Voice over IP)|VoIP]], video calls, live streaming
+- Typically uses [[UDP (User Datagram Protocol)|UDP]]
+- Supports multiple codec types

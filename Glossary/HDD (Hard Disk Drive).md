@@ -1,0 +1,6 @@
+- Storage device that uses spinning magnetic disks to store data
+- Slower
+- Less durable
+- Consumes more power
+- Less expensive
+- Bigger capacities

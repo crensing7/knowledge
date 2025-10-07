@@ -1,0 +1,3 @@
+- Brute force
+- Access cloning
+- Environmental attacks

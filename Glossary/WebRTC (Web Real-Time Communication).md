@@ -1,0 +1,3 @@
+- Open-source technology that enables real-time audio, video, and data communication directly between web browsers and applications without requiring plugins or external software
+- Uses [[ICE (Interactive Connectivity Establishment)|ICE]] to find the best way to connect two peers
+- Uses [[STUN (Session Traversal Utilities for NAT)|STUN]] and determines if [[TURN (Traversal Using Relays around NAT)|TURN]] is necessary

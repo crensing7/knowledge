@@ -1,0 +1,6 @@
+- Unsigned max value of 'n' bits
+	- 2^n - 1
+- Signed max value of 'n' bits
+	- 2^(n - 1) - 1
+- Signed min value of 'n' bits
+	- -2^(n - 1)

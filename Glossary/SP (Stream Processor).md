@@ -1,0 +1,3 @@
+- AMD GPU Core standard
+- Small execution units designed to process streams of data in parallel
+- Optimized for floating-point operations and logical operations

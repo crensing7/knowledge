@@ -1,0 +1,36 @@
+- Allows you to configure [[VLAN (Virtual LAN)|VLANs]] on a central [[Glossary/Server|server]] which will synchronize with other switches
+- Designed for large networks will many [[VLAN (Virtual LAN)|VLANs]], so that you don't have to configure each one
+- Rarely used, recommended manual configuration for security
+- Modes
+	- Server
+		- Default
+		- Add, modify, delete [[VLAN (Virtual LAN)|VLANs]]
+		- Store the database in [[NVRAM (Non-Volatile RAM)|NVRAM]] 
+		- Will increase revision number every time a change is made
+		- Will advertise the latest version on trunk interfaces for clients to synchronize with
+		- Also function as clients, and will synchronize with other servers that have higher revision numbers
+	- Client
+		- Cannot add, modify, or delete
+		- Do not store the database
+		- Synchronize their database to the server with the highest revision
+		- In VTP3, will advertise their database and forward over trunk ports
+	- Transparent
+		- Does not sync database
+		- DOES forward advertisements that are in the same domain
+- Status
+	- Capable
+		- Shows version supported
+	- Running
+		- Currently running version
+	- Domain
+		- Domain for synchronization
+		- Switches with no domain will automatically join when receiving advertisement
+	- Operating Mode
+		- Server, Client, Transparent
+	- Maximum VLAN supported
+		- Only VTP3 supports the full 1-4094 range
+	- Configuration Revision
+		- Number of changes that have been made to the database
+		- Reset Value
+			- Change to unused domain
+			- Change to transparent mode

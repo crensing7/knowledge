@@ -1,0 +1,21 @@
+- [[Configuration Management]] tool made by Red Hat
+- Written in [[Python Syntax]]
+- Push Model
+	- [[TCP-UDP Ports#^713294|Port 22]] - [[TCP (Transport Control Protocol)|TCP]]
+	- Ansible server uses [[SSH (Secure Shell)|SSH]] to make changes on devices 
+- Agentless
+	- Doesn't require any special software to run on the managed devices
+- Files
+	- Playbooks
+		- [[YAML (YAML Ain't Markup Language)|YAML]] format
+		- Blueprints of automation tasks
+		- Outline logic and actions of tasks
+	- Inventory
+		- List the devices that will be managed
+		- Characteristics of each device
+	- Templates
+		- Jinja2 format
+		- Represent device configuration, with no data
+	- Variables
+		- [[YAML (YAML Ain't Markup Language)|YAML]] format
+		- Data to be merged with templates

@@ -1,0 +1,7 @@
+- Small, fixed size value that is calculated from a block of data using a specific algorithm
+- Used to verify the integrity of data during transmission
+- Usage
+	- File Integrity Verification
+	- Data Transmission
+	- Storage Systems
+	- Software Distributions

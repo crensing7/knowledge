@@ -1,0 +1,5 @@
+- Widely used image compression format designed for photographs and complex images
+- Balances image quality and file size
+- Lossy compression
+- Adjustable quality
+- 24-bit depth

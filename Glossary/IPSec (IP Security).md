@@ -1,0 +1,30 @@
+- Network security protocol suite that provides encryption, [[CIA (Confidentiality, Integrity, Availability)#^09f820|integrity]], and [[CIA (Confidentiality, Integrity, Availability)#^f192f3|authenticity]]
+- Commonly used in [[VPN (Virtual Private Network)|VPNs]]
+- Cannot use broadcast or multicast
+	- Routing protocols cannot be used over a [[Tunnel]]
+	- Can be solved with [[GRE (Generic Routing Encapsulation)|GRE]] 
+- Tunnel is formed only between endpoints
+	- Configuring full mesh of tunnels is very labor intensive
+	- Can be solved with [[DMVPN (Dynamic Multipoint VPN)|DMVPN]]
+- Protocols
+	- AH (Authentication Header) ^ce1d7e
+		- Provides [[CIA (Confidentiality, Integrity, Availability)#^09f820|integrity]] and [[CIA (Confidentiality, Integrity, Availability)#^f192f3|authenticity]] but no encryption
+		- Uses [[HMAC (Message Authentication Code)|HMAC]] for verification
+	- ESP (Encapsulating Security Payload) ^413fbc
+		- Provides encryption
+		- Supports [[AES (Advanced Encryption Standard)|AES]], [[3DES (Triple DES)|3DES]], and other algorithms
+		- Much more common than AH because it provides encryption
+- Operation
+	- Sending device combines the original packet and session key and runs them through an encryption formula
+	- The sending device encapsulates the encrypted packet with a VPN header and NEW ip header
+	- The sending device sends the new packet to the device on the other side of the tunnel
+	- The receiving device decrypts the data to get the original packet, and then forwards the original packet to its destination
+- Modes
+	- Transport
+		- Encrypts only the data portion of each packet
+		- Does not effect the header
+		- Gateway or host implementations
+	- Tunnel
+		- Encrypts both the payload and the header
+		- Networks with unregistered IP addresses
+			- Address can be tunneled from one gateway device to another by hiding the unregistered addresses in the tunneled packet

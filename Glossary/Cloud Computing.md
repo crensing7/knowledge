@@ -1,0 +1,62 @@
+- Traditional Structure
+	- On-Premises
+		- All infrastructure located on company property
+		- All equipment is purchased and owned by the company using it
+		- The company is responsible for the necessary space, power and cooling
+	- Colocation
+		- Data centers that rent out space for customers to put their infrastructure
+			- Provide space, electricity, cooling
+			- Devices are still the responsibility of the end user
+- Benefits
+	- Cost
+		- Eliminate cost of setting up hardware on personal property
+	- Global Scale
+		- Services can be set up and offered to customers from any location
+	- Speed
+		- Services are provided on demand with vast resources available
+	- Productivity
+		- Remove the need for time-consuming tasks
+	- Reliability
+		- Backups are very easy to perform, data can be mirrored to multiple sites
+- 5 Essential Characteristics
+	- On-demand self-service
+		- Consumer can provision computing capabilities, such as server time and network storage
+		- Does not need human interaction with service provider
+	- Broad network access
+		- Capabilities are available through standard network connections with standard devices
+	- Resource Pooling
+		- Providers serves multiple customers
+		- Customer has no control over the location of resources
+		- Providers allocated resources upon request from the customer
+	- Rapid Elasticity
+		- Capabilities can be elastically provisioned and released
+		- Demand from customer will determine the scaling
+	- Measured Service
+		- Resource usage can be monitored, controlled, reported
+		- Optimize use by leveraging metering
+- 3 Service Models
+	- SaaS (Software as a Service)
+		- Customer uses provider's applications
+		- Access through various client devices
+		- Customer does not manage or control infrastructure
+	- PaaS (Platform as a Service)
+		- Customer uses provider's platform to make applications
+		- Customer does not manage or control infrastructure
+		- Customer does have control over the applications
+	- IaaS (Infrastructure as a Service)
+		- Customer uses provider's hardware
+		- Customer may use the hardware for various needs
+		- Customer has control over OS, storage, applications
+	- FaaS (Function as a Service)
+		- Applications are separated into individual, autonomous functions
+		- Removes the operating system from the equation
+		- Developer still creates the server-side logic
+- 4 Deployment Models
+	- Private
+		- Exclusive use of single organization comprising multiple business units
+	- Community
+		- Use by community of consumers from organizations that have shared interests
+	- Public
+		- Open use by the general public
+	- Hybrid
+		- Any combination of the above models

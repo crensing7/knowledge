@@ -1,0 +1,2 @@
+- Stores data in capacitors
+- Requires frequent refresh cycles

@@ -1,0 +1,9 @@
+- 1980 was the standard interface for connecting storage
+- Integrated the controller into the devices
+- Each IDE supported master and slave device
+- Ribbon cables, low transfer rates
+- Speeds
+	- 33 MB/s
+	- 66 MB/s
+	- 100 MB/s
+	- 133 MB/s

@@ -1,0 +1,9 @@
+- Trusted organization that plays a central role in PKI by issuing [[Digital Certificate|Digital Certificates]] 
+- Identity Verification
+	- CA verifies the identity of an entity
+	- Might involve checking domain ownership, credentials or even personal identification documents
+- Issuing [[Digital Certificate|Digital Certificates]] 
+	- CA signs the certificate with its own private key, allowing anyone who trusts the CA to verify that the certificate is authentic 
+- Maintaining Trust
+	- Major operating systems, web browsers, and applications maintain a list of trusted CAs
+	- Manage [[CRL (Certificate Revocation List)|CRL's]] or use [[OCSP (Online Certificate Status Protocol)|OCSP]] to ensure that compromised or invalid certificates are no longer trusted

@@ -1,0 +1,5 @@
+- Jailbreaking
+	- Install custom firmware and replace existing operating system
+	- Circumvents all security features
+- Sideloading
+	- Installing a malicious application from outside a trusted installation source

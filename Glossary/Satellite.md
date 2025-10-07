@@ -1,0 +1,9 @@
+- Provides internet via satellite communication, typically only used in rural areas
+- Geostationary
+	- 35,000 km above earth
+	- High availability
+	- High latency
+- Low Orbit
+	- 2000 km above earth
+	- Low availability
+	- Low latency

@@ -1,0 +1,16 @@
+- [[Configuration Management]] tool 
+- Written in Ruby
+- Pull Model
+	- [[TCP-UDP Ports#^6e026e|Port 8140]] - [[TCP (Transport Control Protocol)|TCP]]
+	- Clients use [[REST (Representational State Transfer)|REST]] [[API (Application Programming Interface)|API]] to contact server 
+- Agent-based
+	- Puppet agent must be installed on managed devices
+	- Some devices do not support the agent which makes it less popular
+- Agentless
+	- Puppet connects to proxy agent on an external host which then makes the connection to the device
+- Files
+	- ==Uses proprietary language for files
+	- Manifest
+		- Defines the desired configuration state of the network device
+	- Templates
+		- Used to generated manifests

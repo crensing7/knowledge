@@ -1,0 +1,1 @@
+- Core component of CPU responsible for performing arithmetic and logical operations

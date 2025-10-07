@@ -1,0 +1,19 @@
+- Decentralized
+- P2P (Peer-to-peer)
+	- Download from other users
+- Format
+	- .torrent
+	- magnet link
+- Needs port forwarding for good speed
+- Can be public or private
+- IP LEAK WITHOUT [[VPN (Virtual Private Network)|VPN]]
+- Clients
+	- uTorrent
+	- PicoTorrent
+	- qBittorent
+	- Deluge
+	- TransmissionQT
+- Indexers
+	- 1337x
+	- IPTorrents
+	- Nyaa

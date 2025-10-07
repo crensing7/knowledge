@@ -1,0 +1,13 @@
+- Cisco Proprietary
+- Allows Cisco switches to dynamically determine their interface status without manual configuration
+- Can also negotiate the usage of [[802.1Q (VLAN Tagging)|802.1Q]] or ISL [[VLAN (Virtual LAN)|VLAN]] tagging
+- Enabled by default
+	- DTP should always be disabled for security
+- Does not connect to access mode switchports
+- Modes
+	- Dynamic Desirable
+		- Will actively try to make connections with other trunks
+		- Desirable, Auto, Trunk
+	- Dynamic Auto
+		- Only accepts requests, does not initiate connections
+		- Desirable, Trunk

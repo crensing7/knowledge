@@ -1,0 +1,2 @@
+- Value changing after being checked for conditional evaluation
+- Causes two different instances of the variable being checked and can lead to incorrect execution

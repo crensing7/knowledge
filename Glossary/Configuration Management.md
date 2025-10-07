@@ -1,0 +1,12 @@
+- Network automation tools that facilitate the centralized control of large numbers of network devices
+- Manages existing infrastructure by installing software, configuring settings, maintaining system state
+- Tools were originally created for VM but have been repurposed to network management
+- Tasks
+	- Generated configurations on large scale
+	- Perform configuration changes on devices
+	- Check device configurations for compliance
+	- Compare configurations between devices
+- Examples
+	- [[Ansible]]
+	- [[Puppet]]
+	- [[Chef]]

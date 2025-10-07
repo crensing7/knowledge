@@ -1,0 +1,5 @@
+- Modify DNS server to return false information
+- Modify host files on client computer
+- Send fake response to valid request
+- Domain hijacking
+- [[URL (Uniform Resource Locator)|URL]] hijacking

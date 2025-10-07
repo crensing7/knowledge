@@ -1,0 +1,4 @@
+- Kernel lets root do anything
+	- Override files permissions
+	- Can use open() with write flags regardless of permissions
+	- Visudo used to edit [[etc-sudoers]] file

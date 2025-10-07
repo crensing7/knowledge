@@ -1,0 +1,21 @@
+- Low-Level binary tools
+	- as
+		- Assembler
+	- ld
+		- Linker
+	- objcopy
+		- Copies and translates object files between formats
+	- objdump
+		- Displays contents of object files and executables
+	- nm
+		- Lists functions, variables in object files
+	- ar
+		- Creates and manages static libraries
+	- ranlib
+		- Generates an index for .a libraries
+	- readelf
+		- Inspects [[ELF (Executable and Linkable Format)|ELF]] binaries
+	- strip
+		- Removes debug symbols to reduce binary size
+	- addr2line
+		- Debugging and symbol translation helpers

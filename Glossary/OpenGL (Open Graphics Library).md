@@ -1,0 +1,4 @@
+- Cross-platform [[API (Application Programming Interface)|API]]
+- High-level
+- Real-time rendering and pre-rendered data storage
+- Less complex but also less efficient

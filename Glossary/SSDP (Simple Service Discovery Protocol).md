@@ -1,0 +1,5 @@
+- Network protocol used for device discovery on local networks
+- Allows devices to communicate with each other without needing prior configuration
+- Core component of the UPnP protocol suite
+- [[TCP-UDP Ports|Port 1900]]-[[UDP (User Datagram Protocol)|UDP]]
+- 239.255.255.250

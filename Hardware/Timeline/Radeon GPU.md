@@ -1,0 +1,76 @@
+- (2000) 7000
+    - One of the first [[DirectX (GPU API)|DirectX]] 7-compliant GPUs
+    - Offering improved graphics rendering and multimedia capabilites
+    - ARCH  : N/A
+    - CORES : N/A
+    - VRAM  : 32MB DDR
+- (2002) 9700 Pro
+    - Significant improvements in graphics performance and image quality
+    - ARCH  : N/A
+    - CORES : N/A 
+    - VRAM  : 128MB DDR
+- (2004) X800
+    - Improved performance and image quality over its predecessors
+    - Becoming popular with gamers and enthusiasts
+    - ARCH  : N/A
+    - CORES : N/A 
+    - VRAM  : 128MB GDDR3
+- (2006) X1000
+    - Enhanced performance and support for new rendering techniques
+    - HDR (High Dynamic Range), and Shader Model 3.0 support
+    - ARCH  : N/A
+    - CORES : N/A 
+    - VRAM  : 512MB GDDR3
+- (2008) HD 4000
+    - Improved performance, power efficiency, multimedia capabilities
+    - ARCH  : N/A
+    - CORES : 800 SP 
+    - VRAM  : 512MB GDDR3
+- (2009) HD 5000
+    - [[DirectX (GPU API)|DirectX]] 11 support
+    - Enhanced graphics rendering capabilities
+        - Tessellation
+        - Multi-display support
+    - ARCH  : N/A
+    - CORES : 1600 SP 
+    - VRAM  : 1GB GDDR5
+- (2010) HD 6000
+    - Enhanced graphics performance and power efficiency
+    - ARCH  : N/A
+    - CORES : 1536 SP 
+    - VRAM  : 2GB GDDR5
+- (2013) R9
+    - Mantle [[API (Application Programming Interface)|API]] and TrueAudio technology
+    - ARCH  : N/A
+    - CORES : 2816 SP
+    - VRAM  : 4GB GDDR5
+- (2015) R9 Fury
+    - HBM technology
+    - ARCH  : N/A
+    - CORES : 4096 SP
+    - VRAM  : 4GB HBM
+- (2016) RX 400
+    - ARCH  : Polaris
+    - CORES : 2304 SP
+    - VRAM  : 8GB GDDR5
+- (2017) RX 500
+    - ARCH  : Polaris
+    - CORES : 2304 SP
+    - VRAM  : 8GB GDDR5
+- (2019) RX 5000
+    - ARCH  : RDNA
+    - CORES : 2560 SP 
+    - VRAM  : 8GB GDDR6
+- (2020) RX 6000
+    - ARCH  : RDNA 2
+    - CORES : 4068 SP 
+    - VRAM  : 8GB GDDR6
+- (2023) RX 7000
+    - ARCH  : RDNA 3
+    - CORES : 6144 SP
+    - VRAM  : 24GB GDDR6
+
+
+
+
+

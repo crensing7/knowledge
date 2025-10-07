@@ -1,0 +1,13 @@
+- Data that is used at each layer of the [[OSI Model (Open Systems Interconnection Model)|OSI Model]]
+- Layer 4 (Transport)
+	- [[Segment]]
+- Layer 3 (Network)
+	- [[Packet]] 
+- Layer 2 (Link)
+	- [[Frame]]
+- Structure
+	- L2 (Segment) header
+	- L3 (Packet) header
+	- L4 (Frame) header
+	- DATA
+	- L2 (Frame) trailer

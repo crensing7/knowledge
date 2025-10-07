@@ -1,0 +1,2 @@
+- Trusted entity within the [[PKI (Public Key Infrastructure)|PKI]] that acts as an intermediary between clients and [[CA (Certificate Authority)|CAs]]
+- Applicants submit [[CSR (Certificate Signing Request)|CSR]] which is reviewed and then passed to [[CA (Certificate Authority)|CA]]

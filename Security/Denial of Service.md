@@ -1,0 +1,2 @@
+- Force a service to fail, may be unintentional
+- Distributed, reflected, amplification

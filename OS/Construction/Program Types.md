@@ -1,0 +1,15 @@
+- Compiled
+	- Source code is translated into machine code before running
+	- Single executable file
+	- Advantages
+		- Faster
+	- Disadvantages
+		- Requires compiling
+		- Harder to debug
+- Interpreted
+	- Source code is run line-by-line by an interpreter at runtime
+	- No executable is produced
+	- Advantages
+		- Easier to test and debug
+	- Disadvantages
+		- Slower

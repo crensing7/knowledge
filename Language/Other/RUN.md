@@ -1,0 +1,98 @@
+## General
+- control - Control Panel
+- regedit
+    - Registry Editor
+- ms-settings:
+    - system
+    - display
+    - network
+    - devices
+    - personalization
+    - windowsupdate
+    - appsfeatures
+    - defaultapps
+    - startupapps
+    - utilman (Ease of Access)
+    - dateandtime
+    - privacy
+    - bluetooth
+    - sound
+- ms-windows-store:
+    - Microsoft Store
+- appwiz.cpl
+    - Manage Programs
+- eventvwr.msc
+    - Event Viewer
+- services.msc
+    - Services
+- taskschd.msc
+    - Task Scheduler
+## Info
+- msinfo32
+    - System Information
+- msconfig
+    - System Configuration
+## Manager
+- mmc
+    - Microsoft Management Console
+- taskmgr
+    - Task Manager
+- cleanmgr
+    - Disk Cleanup
+- defrag
+    - Disk Defragmentation
+- certmgr
+    - Certificate Manager
+- lusrmgr
+    - Local Users and Groups
+- devmgmt.msc
+    - Device Manager
+- diskmgmt.msc
+    - Disk Management
+- compmgmt.msc
+    - Computer Management
+## Networking
+- ncpa.cpl
+    - Network Connections
+- control netconnections
+    - Network and Sharing Center
+- inetcpl.cpl
+    - Internet Properties
+- wf.msc
+    - Windows Firewall
+## Monitor
+- perfmon
+    - Performance Monitor
+- resmon
+    - Resource Monitor
+## Diag
+- dxdiag
+    - DirectX Diagnostic Tool
+- MdSched
+    - Windows Memory Diagnostic Tool
+## Security
+- netplwiz
+    - User Accounts
+- useraccountcontrolsettings
+    - User Account Control Settings
+- secpol.msc
+    - Local Security Policy
+- gpedit.msc
+    - Group Policy Editor
+- wscui.cpl
+    - Security and Maintenance
+- windowsdefender
+    - Windows Defender Settings
+- wscui.cpl
+    - Action Center
+## Accessibility
+- osk
+    - On-screen Keyboard
+- magnify
+    - Magnify
+- narrator
+    - Narrator
+- timedate.cpl
+    - Date & Time Settings
+- mmsys.cpl
+    - Sound settings

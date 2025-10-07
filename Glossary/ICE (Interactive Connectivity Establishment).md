@@ -1,0 +1,9 @@
+- Framework used in real-time communication to establish a direct connection between devices over the internet
+- Used in [[WebRTC (Web Real-Time Communication)|WebRTC]], [[VoIP (Voice over IP)|VoIP]], video conferencing
+- Helps traverse [[NAT (Network Address Translation)|NAT]]/[[Firewall]]
+- Enables seamless audio/video streaming
+- Operation
+	- Each device collects [[IP Address (Internet Protocol Address)|IP addresses]] that could be used to establish a connection
+	- Devices exchange ICE candidates through a signaling [[Glossary/Server|server]]
+	- Devices test which candidates work by sending [[STUN (Session Traversal Utilities for NAT)|STUN]] or [[TURN (Traversal Using Relays around NAT)|TURN]]
+	- Best working connection is chosen

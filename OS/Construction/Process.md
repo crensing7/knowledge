@@ -1,0 +1,3 @@
+- Instance of a program in execution
+- Includes the program code and its current activity
+- Process can run on one [[Core|core]] or be divided into [[Thread|threads]] on multiple cores

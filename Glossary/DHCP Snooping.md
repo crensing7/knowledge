@@ -1,0 +1,18 @@
+- Filters [[DHCP (Dynamic Host Configuration Protocol)|DHCP]] messages received on untrusted ports
+- Trusted
+	- Uplink, points towards the network
+	- Forward as normal
+- Untrusted
+	- Downlink, points towards the end user
+	- DHCP Server
+		- Discard it
+	- DHCP Client
+		- Discover/Request
+			- Check if frame's source address matches the CHADDR field
+		- Release/Decline
+			- Check if packet's source address and receiving interface match the entry in the DHCP Snooping Binding Table
+- Rate Limiting
+	- If too many DHCP messages are received the interface will be err-disabled
+	- Disabled on all interfaces by default
+- Binding Table
+	- Holds entries on current [[IP Address (Internet Protocol Address)|IP]] and [[MAC Address (Media Access Control Address)|MAC]] address leases on specific interfaces

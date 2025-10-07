@@ -1,0 +1,28 @@
+- Topology
+	- Star
+		- When several devices all connect to one central device they make a star shape
+	- Full Mesh ^9d5400
+		- When each device is connected to each other device
+	- Partial Mesh
+		- Some device are connected to multiple
+- Tiers
+	- 2 Tier
+		- Access Layer
+			- Layer that end hosts connect to
+			- QoS marking
+			- Security functions
+			- PoE
+		- Distribution Layer (Aggregation Layer)
+			- Aggregates connections from the Access Layer
+			- Border between [[OSI Model (Open Systems Interconnection Model)#^07bd7e|Layer 2]] and [[OSI Model (Open Systems Interconnection Model)#^ab329c|Layer 3]]
+	- 3 Tier
+		- Core Layer
+			- Connects Distribution Layers together in large networks
+			- Typically used when there are 3+ Layers in the same location
+			- Only goal is maximum speed
+			- All [[OSI Model (Open Systems Interconnection Model)#^ab329c|Layer 3]] connections
+- Spine-Leaf (Data Centers)
+	- Two sets of switches that are all interconnected to the other set, but not each other
+	- End hosts connect to one set of switches
+- SOHO
+	- Single device provides all functions of the network

@@ -1,0 +1,3 @@
+- NVIDIA GPU Core standard
+- Small processing units that execute parallel tasks
+- Optimized for floating-point operations and logical operations

@@ -1,0 +1,10 @@
+- Different method of threat detection that does not rely on signatures alone
+- Uses lightweight agent on the endpoint machine, [[API (Application Programming Interface)|API]] driven
+- Investigates and responds to the threat
+	- Isolate the system
+	- Quarantine the threat
+	- Rollback to previous config
+- Methods
+	- Behavioral analysis
+	- Process monitoring
+	- Machine learning

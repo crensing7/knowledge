@@ -1,0 +1,3 @@
+- Type    : Asymmetric
+- Key Size: 3072-bit
+- Designed only for digital signatures

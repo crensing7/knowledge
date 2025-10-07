@@ -1,0 +1,244 @@
+## General
+- ca
+	- --Allows for managing a simple Certificate Authority--
+	- in 
+		- In file
+	- out
+		- Out file
+	- keyfile
+		- Private key of the CA
+	- cert
+		- The certificate file of the CA
+- ciphers
+	- --Lists cipher suites--
+	- v
+		- Verbose
+	- V
+		- Very Verbose
+	- s
+		- List only supported cipher suites
+	- tls1_\[version]
+		- List only cipher suites supported by this version
+- cmp  (Certificate Management Protocol)
+	- --Allows requesting certificates, revoking certificates, interacting with CMP servers--
+	- server
+		- The server URL
+	- user
+		- User for the authentication
+	- password
+		- The password for authentication
+	- keyfile
+		- The private key files for authentication
+	- cert
+		- The certificate file for authentication
+	- verify
+		- Verification level for server certificates
+	- v
+		- Verbose
+	- out
+		- Out file for the response
+- cms (Cryptographic Message Protocol)
+	- --Allows for various cryptographic operations such as encrypting, signing, verifying digital messages--
+	- encrypt
+		- Encrypt a message
+	- decrypt
+		- Decrypt a message
+	- sign
+		- Sign message
+	- verify
+		- Verify signed message
+	- resign
+		- Resign a signed message
+	- inkey
+		- Input private key file
+	- passin
+		- Input file pass phrase source
+- crl (Certificate Revocation List)
+	- --Lists of digital certificates that have been revoked by the Certificate Authority before their expiration date--
+	- verify
+		- Verify CRL signature
+- dgst 
+	- --Used for hashing data and generating digital signatures--
+	- algorithm
+		- Specify hashing algorithm to be used
+	- sign
+		- Sign message using private key
+	- hex
+		- Output as a hexdump
+	- binary
+		- Output in binary
+- enc
+	- Used for symmetric encryption and decryption
+	- cipher
+		- Choose which cipher to use
+- errstr
+	- Used to get human readable info for error code
+- kdf
+	- Generates a derived key from either a secret or password
+	- keylen
+		- Output size of the derived key
+	- cipher
+		- Cipher to be used
+	- digest
+		- Digest to be used
+	- mac
+		- Mac to be used
+- mac
+	- Perform Message Authentication Code operations
+	- cipher
+		- Cipher to be used
+	- digest
+		- Digest to be used
+- ocsp (Online Certificate Status Protocol)
+	- Enables applications to determine the revocation state of an identified certificate
+	- issuer
+		- Specify issuer certificate
+	- cert
+		- Specify certificate to check
+	- url
+		- Specify responder url
+- passwd
+	- Hashes password with specified algorithm
+- prime
+	- Generate and manipulate prime numbers
+	- hex
+		- Generate hex output
+	- generate
+		- Generate a prime number
+	- bits
+		- Generate a prime with n bits
+	- safe
+		- Generates a safe prime
+- rand
+	- Generates a random number
+- rehash
+	- Create symbolic links to files named by the hash values of the files
+- req
+	- Certificate request and certificate generating utility
+- smime
+	- Handles operations for S/MIME mail
+- speed
+	- Test the performance of cryptograpic algorithms
+- verify
+	- Verifies certificate chains
+- x509
+	- Certificate handling, print information, convert, edit trust settings, generate
+## SSL/TLS Program
+- s_client
+	- SSL/TLS Client Program
+	- connect
+		- Specifies host:port to connect to
+	- showcerts
+		- Displays the server's certificate chain
+	- verify
+		- Verify certificate chain up to specified depth
+	- cert
+		- Specifies client certificate file
+	- key
+		- Specifies client private key file
+	- CAfile
+		- Specifies a file containing trusted CA Certificates
+	- CApath
+		- Specifies a directory containing trusted CA Certificates
+	- cipher
+		- Specifies ciphers to use during handshake
+	- tlsextdebug
+		- Print verbose debug information about TLS extensions
+	- debug
+		- Print verbose debug information about SSL/TLS connection
+- s_server
+	- SSL/TLS Server Program
+	- accept
+		- Specifies port to listen for incoming connections
+	- cert
+		- Specifies the server certificate file
+	- key 
+		- Specifies the server private key file
+	- CAfile
+		- Specifies a file containing trusted CA certificates for client authentication
+	- nocert
+		- Disable Certificate based authentication
+	- cipher
+		- Specifies the list of ciphers supported by the server
+	- ssl2/3 tls1/2/3
+		- Specifies specific protocol to be used
+	- debug
+		- Print verbose debug information
+ - s_time
+	- SSL/TLS Timing Program
+	- connect 
+		- Specifies host:port to connect to
+	- www
+		- Specifies the page to GET from the server
+	- new
+		- Performs new connection for each iteration
+	- reuse
+		- Reuses the connection for each iteration
+	- verify
+		- Specifies depth to verify certificate chain
+	- cipher
+		- Specifies cipher to use during handshake
+	- time
+		- Specifies the time to attmept connections
+	- ssl2/3 tls1/2/3
+		- Specifies specific protocol to be used
+- ts (Time Stamping Authority)
+	- Can be used as part of a PKI to provide long term proof of the existence of a certain datum before a particular time
+	- Protocol
+		- Client computes hash of data and sends to TSA
+		- TSA attaches the current date and time to hash and signs them, and sends back the token
+		- Client recieves the timestamp toek and verifies the signature on it, checks if the token contains the same hash as sent
+## Generator
+- gendsa
+- genpkey
+- genrsa
+## Keys
+- dsa
+- ec
+- rsa
+- pkey
+## Param
+- dhparam
+- dsaparam
+- ecparam
+- pkeyparam
+## Standards
+- pkcs7
+- pkcs8
+- pkcs12
+## Utilities
+- pkeyutl
+	- Perform low-level public key operations using any supported algorithm
+- rsautl
+	- Perform RSA operations with public and private keys
+- storeutl
+	- Used to display the contents fetched from the given URI
+## Unused
+- asn1parse
+	- Parse ASN.1
+- crl2pkcs7
+	- Convert CRL to PCKS.7
+- engine
+	- Select engine for calculations
+- fipsinstall
+	- Install federal information processing standards
+- nseq
+	- Netscape certificate sequence parsing
+- spkac
+	- Processes Netscape signed public key and challenge files
+- sess id
+	- Process the encoded version of the SSL session structure and prints out SSL session details
+- srp (Secure Remote Password)
+	- **deprecated**
+	- Used to maintain secure remote password file
+
+
+
+
+
+
+
+
+
+
+ 

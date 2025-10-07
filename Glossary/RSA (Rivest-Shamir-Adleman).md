@@ -1,0 +1,7 @@
+- Type    : Asymmetric
+- Key Size: 4098-bit
+- Oldest and most widely used asymmetric encryption algorithms
+- Based on factoring primes
+- Key Exchange
+	- Using the functionality of RSA to achieve key exchange
+	- Sender generates symmetric key and encrypts with receiver's public key which can then be decrypted by the receiver with their private key

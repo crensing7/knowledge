@@ -1,0 +1,55 @@
+- Approach to [[Enterprise Networking]] that centralizes the control plane into an application called a controller
+- Controller can interact with the network devices through an [[API (Application Programming Interface)|API]]
+- SBI (Southbound Interface)
+	- Communication between the controller and the devices
+	- Consists of communication protocol and [[API (Application Programming Interface)|API]]
+	- Facilitate data exchange between programs
+	- Examples
+		- OpenFlow
+		- Cisco OpFlex
+		- Cisco onePK
+		- NETCONF
+- NBI (Northbound Interface)
+	- Communication between manager and controller
+	- Access data, program, make changes in the network
+	- [[REST (Representational State Transfer)|REST]] is used on the controller as an interface for applications
+	- [[JSON (Javascript Object Notation)|JSON]] or [[XML (Extended Markup Language)|XML]] used for data structure
+- Layers
+	- Application Layer
+		- Contains scripts that tell the SDN controller what network behaviors are desired
+	- Control Layer
+		- Contains the SDN controller that receives and processes instructions from the application layer
+	- Infrastructure Layer
+		- Contains the network devices that are responsible for forwarding message across the network
+- Solutions
+	- SD-Access
+		- [[LAN (Local Area Network)|LAN]]
+	- ACI (Application Centric Infrastructure)
+		- Data Center
+	- SD-WAN
+		- WAN
+- Fabric
+	- Underlay
+		- Physical network of devices and connections
+		- Nodes
+			- Edge
+				- Connect to end hosts
+			- Border
+				- Connect to devices outside domain
+			- Control
+				- Use LISP for control functions
+	- Overlay
+		- Virtual network built on top of the underlay
+		- VXLAN (Virtual Extensible LAN) creates [[Tunnel|tunnels]]
+		- CTS (Cisco TrustSec) provides policy control
+		- LISP (Locator ID Separation Protocol) 
+			- List of mappings 
+			- EID
+				- Identify end hosts connected to edge switches
+			- RLOC
+				- Identify the edge switch which can be used to reach the end host
+- DNA Center
+	- Has [[REST (Representational State Transfer)|REST]] [[API (Application Programming Interface)|API]]
+	- SBI support NETCONF and RESTCONF 
+	- IBN (Intent-Based Networking)
+		- Allows engineers to communicate their intent for network behavior and the necessary actions will be taken by the application

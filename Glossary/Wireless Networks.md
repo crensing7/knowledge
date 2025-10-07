@@ -1,0 +1,105 @@
+- Always operates in half-duplex
+- Issues
+	- All devices within range receive all frames, similar to [[Hub]]
+		- Privacy is a great concern even within the [[LAN (Local Area Network)|LAN]]
+		- [[CSMA-CA (Carrier Sense Multiple Access with Collision Avoidance)|CSMA-CA]] is used to avoid collisions
+	- Regulation from various international groups
+	- Several factors that effect how far a signal can travel intact 
+		- Absorption
+			- Signal passes through a material and is converted into heat
+		- Reflection
+			- Signal bounces off a material
+		- Refraction
+			- Signal is bent when entering a medium where speed is different
+		- Diffraction
+			- Signal encounters an obstacle and travels around it
+		- Scattering
+			- Signal hits a material and scatters in all directions
+	- Other devices using the same channels can cause interference
+- Radio Frequency ^e8857c
+	- Sender applies alternating current to an antenna to generate radio waves
+	- Wave can be measured in multiple ways
+		- Amplitude
+			- Maximum strength of the field
+		- Frequency
+			- Number of cycles per unit of time
+		- Period 
+			- Inverse of Frequency
+	- Ranges
+		- 2.4 Ghz
+			- More range
+			- Slower
+		- 5 Ghz
+			- Less range
+			- Faster
+	- Channels
+		- Devices are configured to transmit and receive traffic on one or more channels
+		- Channels have overlap and selection is important to reduce interference
+		- 2.4 Ghz : 1, 6, 11
+- [[Wi-Fi Standards]]
+- Service Sets
+	- IBSS (Independent Basic Service Set)
+		- Wireless network in which two or more wireless devices connect directly without using an [[WAP (Wireless Access Point)|AP]]
+		- 'Ad hoc' network
+		- Generally used for file transfer
+	- BSS (Basic Service Set)
+		- Clients connect to each other via an [[WAP (Wireless Access Point)|AP]]
+		- SSID (Service Set ID) ^fcd6d0
+			- Displayed name of the Wi-Fi network
+		- BSSID (Basic Service Set ID)
+			- Used to identify the [[WAP (Wireless Access Point)|AP]]
+			- [[MAC Address (Media Access Control Address)|MAC]] address of the radio
+		- BSA (Basic Service Area)
+			- Area where the signal is usable
+	- ESS (Extended Service Set)
+		- Two separate BSS are wired to main switch
+		- Different BSSID, channel, but same name
+		- Clients can pass between them without having to reconnect
+			- Seamless Wi-Fi experience 'Roaming'
+	- MBSS (Mesh Basic Service Set)
+		- Large net of interconnected [[WAP (Wireless Access Point)|APs]] 
+		- One radio to provide service to clients
+		- One radio to bridge traffic between the AP
+		- RAP (Root Access Point)
+			- Connected directly to the wired network 
+		- MAP (Mesh Access Point)
+			- Connected to other access points
+- Operational Modes
+	- Repeater
+		- Retransmit any signal it receives from an [[WAP (Wireless Access Point)|AP]]
+	- WGB (Workgroup Bridge)
+		- Takes input from wired devices and transmits wirelessly to another [[WAP (Wireless Access Point)|AP]]
+	- Outdoor Bridge
+		- Used for connections over long distances without cables
+		- Uses specialized antennas that focus signal power in one direction
+- Association Process
+	- Not authenticated, not associated
+		- Active scan
+			- Send probe requests and listen for response
+		- Passive scan
+			- Listen for beacon messages only
+	- Authenticated, not associated
+		- Request for authentication
+		- Response to authentication
+	- Authenticated, Associated
+		- Request association
+		- Response for association
+- Message Types
+	- Management
+		- Beacon
+		- Probe request, response
+		- Authentication
+		- Association
+	- Control
+		- RTS (Request to Send)
+		- CTS (Clear to Send)
+		- ACK
+	- Data
+		- Actual data packets
+
+
+
+
+
+
+

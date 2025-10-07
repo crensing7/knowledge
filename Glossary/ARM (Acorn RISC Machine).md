@@ -1,0 +1,10 @@
+- Used in most mobile devices and embedded systems
+- Recently being implemented in workstation and server PCs
+- RISC (Reduced Instruction Set Computing)
+	- Smaller set of simpler instructions
+	- Designed to execute very quickly
+	- Large set of general-purpose registers
+		- Enhance performance by reducing the need for frequent memory access
+	- All operations are performed on registers, not directly on memory
+	- Designed for low power consumption
+		- Ideal for mobile

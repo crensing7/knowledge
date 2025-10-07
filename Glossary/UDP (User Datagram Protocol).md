@@ -1,0 +1,22 @@
+- Non-connection oriented
+	- Sending host does not establish connection with destination and sends data immediately
+- Non-reliable connection
+	- If segment is lost, it will not be retransmitted
+- Non-sequencing
+	- If segments arrive out of order, they cannot be put back
+- Non-flow control
+	- No method to determine the rate of data transmission
+- Header Structure
+	- Source port
+		- 16 bits
+	- Destination port
+		- 16 bits
+	- Length
+		- 16 bits
+	- Checksum
+		- 16 bits
+- Uses
+	- [[DNS (Domain Name System)|DNS]]
+	- [[VoIP (Voice over IP)|VoIP]]
+	- Gaming
+	- Live Streaming

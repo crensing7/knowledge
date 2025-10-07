@@ -1,0 +1,4 @@
+- Hash Length: 128-bit
+- Outdated, weak
+	- Two different inputs can produce the same hash
+	- Hash can be reversed

@@ -1,0 +1,17 @@
+- Filters [[ARP (Address Resolution Protocol)|ARP]] messages received on untrusted ports 
+- Trusted
+	- Connected to networking devices
+- Untrusted
+	- Connected to end hosts
+		- Checks if sender [[MAC Address (Media Access Control Address)|MAC]] and sender [[IP Address (Internet Protocol Address)|IP]] address are in the DHCP snooping binding table
+		- Can also be configured to check ACL table instead
+- Rate Limiting
+	- If too many ARP messages are received the interface will be err-disabled
+	- Enabled on untrusted ports at 15 per second default
+- Optional Checks
+	- Destination MAC
+		- Ethernet header <> ARP body
+	- IP
+		- Invalid addresses, 0.0.0.0, 255.255.255.255, multicast
+	- Source MAC
+		- Ethernet header <> ARP body

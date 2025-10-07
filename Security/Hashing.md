@@ -1,0 +1,9 @@
+- Mathematical function used to transform input data into a fixed-size string 
+- Usage
+	- Data Integrity
+	- Password Storage
+	- Data Indexing
+	- Digital Signatures
+- Algorithms
+	- [[MD5 (Message Digest Algorithm 5)|MD5]]
+	- [[SHA (Secure Hash Algorithm)|SHA]]

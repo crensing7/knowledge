@@ -1,0 +1,5 @@
+- Technology that allows voice communication over the internet instead of using phone lines
+- Converts voice into digital data packets and transmits them over an [[IP Address (Internet Protocol Address)|IP network]]
+- IP Phones are connected to switches just like any other end host
+- [[CoS (Class of Service)#^779293|CoS 3]] - Call connection
+- [[CoS (Class of Service)#^b9f4ff|CoS 5]] - Audio data

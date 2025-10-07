@@ -1,0 +1,84 @@
+## General
+- Sessions are retained in the background and even over network error through ssh
+- Prefix + :
+    - Command mode
+- Prefix + ?
+    - Show shortcuts
+## Sessions
+- tmux new
+    - Start new session
+    - -s [name]
+        - Name session
+- tmux rename-session [name]
+    - Rename session to [name]
+- tmux kill-session
+    - -a
+        - Kill all sessions
+    - -t [session]
+        - Kill [session]
+- tmux ls 
+    - List sessions
+- tmux a
+    - Attach to session
+    - -t [session]
+        - Attach to [session]
+- Prefix
+	- Prefix + $
+	    - Rename session
+	- Prefix + (
+	    - Previous session
+	- Prefix + )
+	    - Next session
+	- Prefix + d
+	    - Detach from session
+	- Prefix + s
+	    - List sessions interactive
+## Windows
+- tmux new-window
+    - New window
+- tmux rename-window [name]
+    - Rename window
+-  Prefix
+	- Prefix + c
+	    - Creates new window
+	- Prefix + ,
+	    - Rename window
+	- Prefix + p
+	    - Previous window
+	- Prefix + n
+	    - Next window
+	- Prefix + &
+	    - Kill window
+	- Prefix + w
+	    - List windows
+	- Prefix + [num]
+	    - Switch to [num] window
+
+## Panes
+- split-window -h
+    - Split horizontal
+- split-window -v
+    - Split vertical
+- Prefix
+	- Prefix + %
+	    - Horizontal Split
+	- Prefix + "
+	    - Vertical Split
+	- Prefix + x
+	    - Close pane
+	- Prefix + arrow
+	    - Move between panes
+	- Prefix + {/}
+	    - Move pane left/right
+	- Prefix + q
+	    - Show pane numbers
+	- Prefix + q [num]
+	    - Switch to [num] pane
+	- Prefix + Ctrl arrow
+	    - Resize panes
+	- Prefix + !
+	    - Convert pane to window
+	- Prefix + {
+	    - Swap pane right
+	- Prefix + }
+	    - Swap pane left

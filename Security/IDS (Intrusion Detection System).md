@@ -1,0 +1,32 @@
+- Security tool that monitors network traffic or system behavior to detect suspicious activity
+- Types
+	- NIDS (Network IDS)
+		- Watches all network traffic
+		- Similar to Wireshark
+	- HIDS (Host IDS)
+		- Watches traffic on single host
+		- File changes, logs
+- Techniques
+	- Signature-Based
+		- Matches known patterns, similar to antivirus
+		- Pros
+			- Very accurate for known threats
+			- Low false positives
+		- Cons
+			- Can't detect new threats
+			- Needs constant updates
+	- Anomaly-Based
+		- Uses machine learning to determine when traffic deviates from normal 
+		- Pros
+			- Can catch unknown attacks
+			- Learns over time
+		- Cons
+			- High false positives
+			- Needs training period
+	- Protocol-Based
+		- Detects when network protocols are being used incorrectly
+		- Pros
+			- Good for detecting low-level threats
+		- Cons
+			- Resource intensive
+			- Requires updates for new behaviors

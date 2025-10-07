@@ -1,0 +1,2 @@
+- Standard format for executables, object code, shared libraries, core dumps in Unix
+	- Primarily used to store binaries that can be executed directly by the operating system

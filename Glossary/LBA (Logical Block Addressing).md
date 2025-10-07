@@ -1,0 +1,3 @@
+- Modern addressing system for storage drives
+- Treats the disk as a flat array of numbered sectors
+- \[0, 1, 2, 3, 4]

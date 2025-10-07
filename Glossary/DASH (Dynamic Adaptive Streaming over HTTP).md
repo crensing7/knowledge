@@ -1,0 +1,6 @@
+- Open-source alternative to [[HLS (HTTP Live Streaming)|HLS]], developed by MPEG group
+- Adaptive bitrate
+- Various codec support
+- Segmented delivery
+- Lower latency options
+- Encryption and DRM support

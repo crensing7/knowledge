@@ -1,0 +1,2 @@
+- Communication protocol that allows a program to execute a procedure on a remote system as if it were a local function call
+- [[Client]]-[[Glossary/Server]] model

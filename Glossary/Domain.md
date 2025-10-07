@@ -1,0 +1,10 @@
+- Human-readable name used to identify websites and online resources
+- Domains are apart of [[DNS (Domain Name System)|DNS]] system
+- Structure
+	- Subdomain 
+		- www.
+	- Second-level (User defined)
+		- example.
+	- [[TLD (Top-Level Domain)|TLD]]
+- Localhost ^3c7c7c
+	- Special domain name that refers to the same computer, used with [[Loopback Address|loopback address]]

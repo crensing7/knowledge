@@ -1,0 +1,24 @@
+- Standardized protocol that allows a [[WLC (Wireless LAN Controller)|WLC]] to manage multiple [[WAP (Wireless Access Point)#^a71dca|Lightweight WAP]] across the network
+- Newer than [[LWAPP (Lightweight Access Point Protocol)|LWAPP]]
+- Vendor neutral
+- More scalable
+- Support dynamic discovery, configuration, management
+- Supports [[802.1X (Network Access Control)|802.1X]]
+- Creates two tunnels
+	- Control
+		- Management traffic
+		- Encrypted with [[DTLS (Datagram Transport Layer Security)|DTLS]]
+		- [[TCP-UDP Ports#^192a27|Port 5246]] - [[UDP (User Datagram Protocol)|UDP]]
+	- Data
+		- Client traffic
+		- Unencrypted, can use [[DTLS (Datagram Transport Layer Security)|DTLS]] if configured
+		- [[TCP-UDP Ports#^aa5f14|Port 5247]] - [[UDP (User Datagram Protocol)|UDP]]
+- Operation
+	- AP boots up and tries to discover WLC
+		- Option 43
+		- DNS
+		- Broadcast
+		- Preconfig
+	- Tunnel is established
+	- [[WLC (Wireless LAN Controller)|WLC]] sends config
+	- [[WAP (Wireless Access Point)|WAP]] starts service wireless clients

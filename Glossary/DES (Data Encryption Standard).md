@@ -1,0 +1,5 @@
+- Type      : Symmetrical
+- Block Size: 64-bit
+- Key Length: 56-bit
+- Rounds    : 16
+- Considered weak today based on small key size, brute force will work

@@ -1,0 +1,28 @@
+- How different processes on a system talk to each other
+- Since each process runs in its own memory space, they can't directly access each other's memory
+## Types
+- Pipes
+	- Unidirectional data stream between processes
+	- Shell commands
+- Named Pipe
+	- >(command)
+	- Pipes but with a name in the filesystem
+	- Logging, backgrounds information
+- Socket
+	- Bidirectional communication, can work over network
+	- Client-serve
+- Message Queues
+	- Queue messages between processes
+	- Fast communication with ordering
+- Shared Memory
+	- Share a block of memory between processes
+	- High-performance data exchange
+- Mutex
+	- Control access to shared resource
+	- Thread synchronization
+- [[D-Bus]]
+	- High-level message bus
+	- System services, desktop integration
+- Netlink
+	- Kernel-to-user space communication
+	- ip, udev

@@ -1,0 +1,17 @@
+- printf("%format", format)
+	- Prints formatted string to stdout
+- a = getchar();
+	- Reads **next** input character from text stream
+- putchar(a);
+	- Outputs contents of character variable
+- strlen(s);
+	- Returns the length of its character string
+	- Excludes '\0'
+- isdigit(x);
+	- Returns true if x is digit
+- isalpha(x);
+	- Returns true if x is letter
+- tolower(x);
+	- Converts UPPER to lower
+- toupper(x);
+	- Converts lower to UPPER

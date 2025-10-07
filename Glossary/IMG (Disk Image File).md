@@ -1,0 +1,2 @@
+- Raw disk image that contains a binary copy of the data from a disk, including the file system and data structures
+	- Not limited to optical disks and can represent hard drives, USB drives, other storage media

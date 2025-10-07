@@ -1,0 +1,14 @@
+- Data at rest
+	- [[HDD (Hard Disk Drive)|HDD]]/[[SSD (Solid State Drive)|SSD]]
+	- [[Encryption]]
+	- Permissions
+- Data in transit
+	- Network
+	- [[Firewall]]/[[IPS (Intrusion Prevention System)|IPS]]
+	- [[TLS (Transport Layer Security)|TLS]]/[[IPSec (IP Security)|IPSec]]
+- Data in use
+	- [[RAM]]/[[CPU]]
+	- Decrypted
+- Data sovereignty
+	- Data that resides in a different country
+	- Laws of that country apply to your own data

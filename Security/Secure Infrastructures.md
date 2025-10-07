@@ -1,0 +1,16 @@
+- Device placement
+	- Firewalls
+	- Honeypots
+	- Jump server
+	- Load balancer
+	- Sensors
+- Security zones
+	- Trusted, untrusted
+	- Internal, external
+- Attack surface
+	- Combination of potential openings in network
+	- Minimize the surface
+		- Audit code
+		- Block ports
+		- Monitor traffic
+		- Encryption

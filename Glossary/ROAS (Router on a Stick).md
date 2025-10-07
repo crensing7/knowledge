@@ -1,0 +1,3 @@
+- Allows for multiple logical interfaces to be on the same physical interface
+- Separates [[VLAN (Virtual LAN)|VLAN]] traffic even if there is only one physical connection with multiple tags
+- Automatically adds tags when sending frames through the sub-interface

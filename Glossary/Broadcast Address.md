@@ -1,0 +1,13 @@
+- Special address used to send data to all devices on a [[Network|network]] segment
+- Type
+	- Local
+		- 255.255.255.255
+		- FF:FF:FF:FF:FF:FF
+			- Sends to all devices on the local network, not beyond [[Router|routers]]
+	- Directed
+		- 192.168.1.255
+			- Sends data to all devices within a [[Temp|subnet]]
+- Usage
+	- [[DHCP (Dynamic Host Configuration Protocol)#^31a29d|DHCP Discovery]]
+	- [[ARP (Address Resolution Protocol)|ARP]]
+	- Other network announcements

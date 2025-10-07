@@ -1,0 +1,21 @@
+- Splits up single [[LAN (Local Area Network)|LAN]] into multiple [[Broadcast Address|broadcast]] domains
+- Operates at [[OSI Model (Open Systems Interconnection Model)#^07bd7e|Layer 2]]
+- Configured on a per-interface basis
+- Manages traffic and improves security
+- [[Switch|Switches]] do not perform inter-VLAN [[Routing|routing]]
+- [[Router]] is needed for inter-VLAN [[Routing|routing]]
+- Native VLAN should be set to unused for security purposes
+- VLAN 1
+	- Default, cannot be deleted
+- VLAN 1002-1005
+	- Legacy, cannot be deleted
+	- FDDI, Token Ring
+- Tagging
+	- Switches will tag all, frames that they send over a trunk link
+	- This allows the receiving switch to know which VLAN the frame belongs to
+- Ranges
+	- 4094 Possible VLANs
+	- Normal
+		- 1 - 1005
+	- Extended
+		- 1006 - 4094

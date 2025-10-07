@@ -1,0 +1,3 @@
+- Used in [[VPN (Virtual Private Network)|VPN]], [[RADIUS (Remote Authentication Dial-In User Service)|RADIUS]], wireless networks
+- Uses mutual authentication and stronger encryption
+- Both server and client authenticate each other

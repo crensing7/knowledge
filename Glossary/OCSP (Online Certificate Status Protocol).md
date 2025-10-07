@@ -1,0 +1,2 @@
+- Protocol used for obtaining the revocation status of a specific digital certificate in real time
+- Instead of downloading an entire list, the client queries an OCSP responder provided by the CA

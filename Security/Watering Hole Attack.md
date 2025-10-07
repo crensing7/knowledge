@@ -1,0 +1,1 @@
+- Attackers set traps at common third-party locations instead of trying to break into the internal network 

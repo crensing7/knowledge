@@ -1,0 +1,18 @@
+- Distributes load to multiple servers
+- Large-scale implementations
+	- Web server farms, database farms
+- Fault tolerance
+	- Server outages have no effect
+	- Very fast convergence
+- Types
+	- Active/Active
+		- All servers active, all the time
+		- Configurable load
+		- [[TCP (Transport Control Protocol)|TCP]] offload
+		- [[SSL (Secure Sockets Layer)|SSL]] offload
+		- Caching
+		- [[QoS (Quality of Service)|QoS]]
+		- Content Switching
+	- Active/Passive
+		- Only some servers active at any time
+		- Passive servers will replace active servers upon failure

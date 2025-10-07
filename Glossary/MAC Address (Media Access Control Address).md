@@ -1,0 +1,24 @@
+- Also known as BIA (Burned in Address)
+- Unique hardware identifier assigned to a [[NIC (Network Interface Card)|NIC]]
+- Operates at Layer 2 of [[OSI Model (Open Systems Interconnection Model)|OSI Model]] and is used for local network communication within a [[LAN (Local Area Network)|LAN]]
+- Address Flapping
+	- Issue that occurs in looped network topologies in which the source address is received on different interfaces
+	- Solved through the usage of [[STP (Spanning Tree Protocol)|STP]]
+- Format
+	- 6 byte, 48-bit
+	- Hexadecimal
+	- First 3 bytes
+		- OUI
+	- Last 3 bytes
+		- Unique Device
+- Types
+	- Unicast
+		- Single Device
+	- [[Multicast Address]]
+		- Multiple Devices
+			- 224.0.0.0 - 239.255.255.255
+			- 01:00:5E:xx:xx.xx
+	- [[Broadcast Address]]
+		- All devices
+			- 255.255.255.255
+			- FF:FF:FF:FF:FF:FF

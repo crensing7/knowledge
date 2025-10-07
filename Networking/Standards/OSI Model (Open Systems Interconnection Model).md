@@ -1,0 +1,26 @@
+- Conceptual framework that standardizes how devices communicate over a network
+- Layers
+	- (7) Application ^df93b1
+		- User interaction & data services
+		- [[HTTP (Hypertext Transfer Protocol)|HTTP]], [[FTP (File Transfer Protocol)|FTP]], [[SMTP (Simple Mail Transfer Protocol)|SMTP]], [[DNS (Domain Name System)|DNS]] 
+	- (6) Presentation
+		- Data formatting, encryption, compression
+		- [[SSL (Secure Sockets Layer)|SSL]]/[[TLS (Transport Layer Security)|TLS]], [[JPEG (Joint Photographic Experts Group)|JPEG]], [[ASCII (American Standard Code for Information Interchange)|ASCII]]
+	- (5) Session
+		- Manages sessions between devices
+		- [[NetBIOS (Network BIOS)|NetBIOS]], [[RPC (Remote Procedure Call)|RPC]], [[PPTP (Point-to-Point Tunneling)|PPTP]]
+	- (4) Transport ^eda059
+		- PDU: [[Segment]]
+		- Ensures reliable data transfer and flow control
+		- [[TCP (Transport Control Protocol)|TCP]], [[UDP (User Datagram Protocol)|UDP]] 
+	- (3) Network ^ab329c
+		- PDU: [[Packet]]
+		- Routing & logical addressing
+		- [[IP Address (Internet Protocol Address)|IP]], [[ICMP (Internet Control Message Protocol)|ICMP]], [[ARP (Address Resolution Protocol)|ARP]], [[RIP (Routing Information Protocol)|RIP]], [[OSPF (Open Shortest Path First)|OSPF]]
+	- (2) Data Link ^07bd7e
+		- PDU: [[Frame]]
+		- [[MAC Address (Media Access Control Address)|MAC addressing]], switching, error detection
+		- [[Ethernet Standards|Ethernet]], [[Wi-Fi Standards|Wi-Fi]], [[MAC Address (Media Access Control Address)|MAC]], [[VLAN (Virtual LAN)|VLAN]]
+	- (1) Physical ^4960d4
+		- PDU: Bits
+		- Transmits raw bits through cables or radio signals

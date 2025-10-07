@@ -1,0 +1,19 @@
+- Fundamentals
+	- Based on the [[CIA (Confidentiality, Integrity, Availability)|CIA]] triad
+	- Vulnerability
+		- Any potential weakness that can compromise a system or information within it
+	- Exploit
+		- Something that can potentially be used to exploit a vulnerability
+	- Threat
+		- Potential of a vulnerability to be exploited
+	- Mitigation
+		- Something that can protect against threats
+		- [[MFA (Multi-Factor Authentication)|MFA]]
+		- [[AAA (Authentication, Authorization, Accounting)|AAA]]
+- [[OSI Model (Open Systems Interconnection Model)#^07bd7e|Layer 2]]
+	- [[Cisco Port Security]]
+	- [[DHCP Snooping]]
+	- [[DAI (Dynamic ARP Inspection)|ARP Inspection]]
+- [[Physical Security]]
+- [[Wireless Security]]
+- [[IDS (Intrusion Detection System)|IDS]]

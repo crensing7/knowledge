@@ -1,0 +1,1 @@
+- Software or hardware components that handles media file for storage, playback, or transmission

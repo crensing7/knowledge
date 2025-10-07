@@ -1,0 +1,2 @@
+- File-based disk image format developed by Microsoft to deploy Windows operating systems
+	- Allows the storage of multiple disk images in a single file and supports compression and file-level deduplication

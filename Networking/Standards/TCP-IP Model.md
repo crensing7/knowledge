@@ -1,0 +1,18 @@
+- Conceptual framework that standardizes how devices communicate over a network
+- Similar to [[OSI Model (Open Systems Interconnection Model)|OSI Model]] except that Layer 4 of TCP is Layers 5, 6, 7 of [[OSI Model (Open Systems Interconnection Model)|OSI]]
+- Layers
+	- (4) Application
+		- Provides user services and network communication
+		- [[HTTP (Hypertext Transfer Protocol)|HTTP]], [[FTP (File Transfer Protocol)|FTP]], [[SMTP (Simple Mail Transfer Protocol)|SMTP]], [[DNS (Domain Name System)|DNS]] 
+	- (3) Transport
+		- PDU: [[Segment]]
+		- Manages end-to-end communication and reliability
+		- [[TCP (Transport Control Protocol)|TCP]], [[UDP (User Datagram Protocol)|UDP]]
+	- (2) Internet
+		- PDU: [[Packet]]
+		- Handles logical addressing and routing
+		- [[IP Address (Internet Protocol Address)|IP]], [[ICMP (Internet Control Message Protocol)|ICMP]], [[ARP (Address Resolution Protocol)|ARP]]
+	- (1) Link
+		- PDU: [[Frame]]/Bits
+		- Defines physical hardware
+		- [[Ethernet Standards|Ethernet]], [[Wi-Fi Standards|Wi-Fi]], [[PPP (Point-to-Point Protocol)|PPP]], [[MAC Address (Media Access Control Address)|MAC]], [[ARP (Address Resolution Protocol)|ARP]]

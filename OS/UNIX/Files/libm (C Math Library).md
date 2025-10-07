@@ -1,0 +1,4 @@
+- Separate from [[glibc (GNU C Library)|libc]]
+- Not linked by default to keep binaries small
+- Must be linked with [[gcc (GNU Compiler Compilation)#^92760d|gcc -lm]]
+- sin(), cos(), tan(), pow(), exp(), log()

@@ -1,0 +1,18 @@
+- [[Configuration Management]] tool 
+- Written in Ruby
+- Pull Model
+	- [[TCP-UDP Ports#^ab09c9|Port 10002]] - [[TCP (Transport Control Protocol)|TCP]]
+	- Clients use [[REST (Representational State Transfer)|REST]] [[API (Application Programming Interface)|API]] to contact server 
+- Agent-based
+	- Chef agent must be installed on managed devices
+	- Some devices do not support the agent which makes it less popular
+- Files
+	- Uses DSL (Domain-Specific Language) based on Ruby
+	- Resources
+		- Configuration objects
+	- Recipes
+		- Outline the logic and actions of the tasks performed on the resources
+	- Cookbooks
+		- Set of related recipes together
+	- Run-list
+		- Ordered list of recipes that are run to bring a device to the desired configuration state

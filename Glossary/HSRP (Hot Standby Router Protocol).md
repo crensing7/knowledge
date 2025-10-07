@@ -1,0 +1,11 @@
+- Cisco proprietary, uses active and passive
+- Versions non-compatible
+- Versions
+	- 1 
+		- Standard 
+		- [[Multicast Address]] : 224.0.0.2
+		- Virtual MAC : 0000.0c07.acxx (group number)
+	- 2 
+		- IPv6 support and grouping 
+		- [[Multicast Address]] : 224.0.0.102 
+		- Virtual MAC : 0000.0c9f.fxxx (group number)

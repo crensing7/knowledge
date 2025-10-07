@@ -1,0 +1,25 @@
+- Message 
+	- Text
+	- Email
+	- [[Phishing]]
+	- Vishing
+- File
+	- SVG using XML
+		- HTML injection
+		- Javascript attack
+	- PDF
+	- ZIP/RAR files
+	- Documents with Macros
+	- Browser Extensions
+- Physical
+	- USB drive
+- Software
+	- Client-based
+	- Agentless
+- Legacy systems
+	- Unpatched operating systems
+	- Outdated network protocols
+- Service ports
+- Default credentials
+- Supply chain
+	- MSP

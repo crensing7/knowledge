@@ -1,0 +1,2 @@
+- Background [[Process|process]] that runs on an OS to perform specific tasks without requiring direct user interaction
+- Commonly used for system maintenance, networking, security, application support

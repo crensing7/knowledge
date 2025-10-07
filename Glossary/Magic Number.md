@@ -1,0 +1,1 @@
+- Numbers or values hardcoded instead of being placed in a variable

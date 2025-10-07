@@ -1,0 +1,7 @@
+- Network protocol used to help devices discover their public [[IP Address (Internet Protocol Address)|IP address]] and [[NAT (Network Address Translation)|NAT]] type when operating behind a [[NAT (Network Address Translation)|NAT]] [[Firewall|firewall]]
+- Used for [[VoIP (Voice over IP)|VoIP]], video calling, real-time communication applications 
+- [[TCP-UDP Ports|Port 3478]]-[[UDP (User Datagram Protocol)|UDP]]
+- Operation
+	- Clients sends request to STUN server
+	- Server replies with [[IP Address (Internet Protocol Address)|IP address]] and [[TCP-UDP Ports|port]]
+	- Client determines whether to try direct communication or use [[TURN (Traversal Using Relays around NAT)|TURN]] relay server

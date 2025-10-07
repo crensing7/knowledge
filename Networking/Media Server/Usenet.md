@@ -1,0 +1,15 @@
+- Centralized
+- Provider server 
+	- Download from main server 
+- Format
+	- .nzb 
+- Uses [[SSL (Secure Sockets Layer)|SSL]] for speed and privacy
+- Clients
+	- NZBGeek
+	- NZBPlanet
+- Providers
+	- Eweka
+	- Newshosting
+- Downloader
+	- NZBGet
+	- SABnzbd

@@ -1,0 +1,12 @@
+- Graphical windowing system used in Unix
+- Provides the basic framework for a GUI environment
+- Provides
+	- Drawing windows on the screen
+	- Managing input from the keyboard and mouse
+	- Communicating between applications and the display
+- X Server
+	- Communicates with X Clients
+	- Relies on external programs called compositors
+		- mutter
+		- compiz
+		- compton

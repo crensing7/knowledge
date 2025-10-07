@@ -1,0 +1,1 @@
+- AMD memory overclocking standard

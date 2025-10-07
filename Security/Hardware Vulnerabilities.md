@@ -1,0 +1,9 @@
+- Everything is connecting to the network
+- The more things that are added to the network, the more potential security issues
+- Firmware is the software inside of hardware
+	- Vendors are the only ones who can fix their hardware
+- EOL (End of Life)
+	- Manufacturer stops selling the product
+	- May continue to support with security patches
+- EOSL (End of Service Life)
+	- No longer receives security patches

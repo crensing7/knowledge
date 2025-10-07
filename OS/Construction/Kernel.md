@@ -1,0 +1,18 @@
+- Core component of an operating system that manages hardware resources and provides services to software
+- Memory management
+	- kernel memory is at highest possible addresses
+	- stores information about current processes
+- Process management
+- Device control
+- System calls and [[API (Application Programming Interface)|API]]
+- Types
+	- Monolithic
+		- All functionality runs in a single address space
+	- Microkernel
+		- Minimal functionality with services running in user space
+- Mac Kernel
+	- XNU
+- Windows Kernel
+	- NT Kernel
+- Linux
+	- Linux is the kernel

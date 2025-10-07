@@ -1,0 +1,16 @@
+- 1   | [[ICMP (Internet Control Message Protocol)|ICMP]]
+- 2   | IGMP
+- 3   | GGP
+- 4   | IP-in-IP
+- 5   | ST
+- 6   | [[TCP (Transport Control Protocol)|TCP]]
+- 17  | [[UDP (User Datagram Protocol)|UDP]]
+- 47  | GRE ^376550
+- 50  | [[IPSec (IP Security)#^413fbc|ESP]]
+- 51  | [[IPSec (IP Security)#^ce1d7e|AH]]
+- 58  | [[ICMP (Internet Control Message Protocol)|ICMPv6]]
+- 88  | [[EIGRP (Enhanced Interior Gateway Routing Protocol)|EIGRP]]
+- 89  | [[OSPF (Open Shortest Path First)|OSPF]] ^18c1d4
+- 112 | VRRP
+- 115 | [[L2TP (Layer 2 Tunneling Protocol)|L2TP]]
+- 132 | SCTP

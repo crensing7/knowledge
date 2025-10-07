@@ -1,0 +1,2 @@
+- Full system for secure communication that incorporates several methods
+- Encryption, decryption, digital signatures, key management

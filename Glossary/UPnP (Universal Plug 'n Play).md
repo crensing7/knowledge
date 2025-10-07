@@ -1,0 +1,6 @@
+- Networking protocol that allows devices to automatically discover and communicate with each other on a LAN without requiring manual configuration
+- Operation
+	- Discovery Request
+	- Receive Response
+	- Open Ports
+	- Communicate 

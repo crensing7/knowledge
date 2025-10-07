@@ -1,0 +1,6 @@
+- Used to represent binary numbers in shorter form
+- One hexadecimal character can have 16 values
+- 0 = 0000
+- F = 1111
+- 1 Hex = 4 Bits
+- 2 Hex = 1 Byte

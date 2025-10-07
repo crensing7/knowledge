@@ -1,0 +1,4 @@
+- Gap between where you are and where you want to be
+- Baseline
+	- Internal or external set of goals
+	- NIST, ISO

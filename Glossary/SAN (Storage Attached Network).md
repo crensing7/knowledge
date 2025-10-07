@@ -1,0 +1,4 @@
+- High-speed network that provides block-level storage to multiple [[Glossary/Server|servers]]
+- Designed for fast, centralized storage access ideal for enterprise environments
+- Uses [[Fiber|fiber]] or [[iSCSI (Internet SCSI)|iSCSI]]
+- Data is accesses as though it is a local hard drive

@@ -1,0 +1,9 @@
+- Software packages that contain applications and all required dependencies
+- Container Engine (Docker)
+	- Runs all containers
+	- Hosted on OS
+- Container Orchestrator (Kubernetes, Docker Swarm) 
+	- Software platform that automates the deployment, management, scaling of containers
+- Microservices
+	- Approach to software architecture that divides a larger solution into smaller parts
+	- Smaller parts are run in containers which are orchestrated to provide solution

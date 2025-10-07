@@ -1,0 +1,48 @@
+- Industry-standard framework and protocol released in 1988
+- Difference from [[Syslog]]
+	- Able to query and change information on clients
+	- Can retrieve more specific hardware information
+- [[TCP-UDP Ports#^bb7797|Port 161]] - [[UDP (User Datagram Protocol)|UDP]] : Agent
+- [[TCP-UDP Ports#^2ba17a|Port 162]] - [[UDP (User Datagram Protocol)|UDP]] : Manager
+- Device Types
+	- Managed Devices
+		- Agent
+			- Interacts with the manager
+		- MIB (Management Information Base)
+			- Structure that contains the variables being managed
+			- Each variable is identified with an OID
+	- NMS (Network Management Station)
+		- Manager
+			- Interacts with the agent 
+		- Application
+			- GUI for the Manager
+- Operations
+	- Managed devices can notify the NMS of events
+	- NMS can ask devices for information about their status
+	- NMS can tell the managed devices to change aspects of their configuration
+- OID Structure
+	- x.x.x.x.x.x.x.x
+	- Tree format of variables
+- Versions
+	- v1  : Original
+	- v2c : Several versions but 'c' is the most common
+		- Created single request that would send large amount of information
+		- 'c' refers to community strings that were used as passwords in v1, removed in v2, added back in v2c
+	- v3  : Best version
+		- More secure, supports strong encryption and authentication
+- Messages
+	- Read : NMS > Clients
+		- Get
+		- GetNext
+		- GetBulk
+	- Write : NMS > Clients
+		- Set
+			- ro : public (default password)
+			- rw : private (default password)
+	- Notification : Clients > NMS
+		- Trap
+			- No response 
+		- Inform
+			- Ack with response
+	- Response
+		- Response

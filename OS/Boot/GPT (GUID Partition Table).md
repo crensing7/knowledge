@@ -1,0 +1,4 @@
+- [[UEFI (Unified Extensible Firmware Interface)|UEFI]] standard
+- Uses a globally unique identifier for each partition
+- Protective MBR partition, GPT header, partition entries
+- Up to 128 partitions of ZB size

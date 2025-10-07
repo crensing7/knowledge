@@ -1,0 +1,34 @@
+- Cisco proprietary that has now been open sourced but is still rarely used
+- Designed for fast convergence, efficient use of bandwidth, scalability
+- [[Dynamic Routing]] [[IGP (Interior Gateway Protocol)|IGP]] protocol
+- Hybrid Vector
+	- Much faster at reacting to changes in the network
+	- Does not have the 15 hop count limit
+	- [[Multicast Address]] to 224.0.0.10
+	- Can perform unequal-cost load-balancing
+		- Default is ECMP over 4 paths
+- Uses inverted mask for configuration
+- Metric
+	- Basic
+		- Bandwidth of slowest link
+		- Delay of all links
+	- Multiple factor metric calculation
+		- Bandwidth, delay, load, reliability, [[MTU (Maximum Transmission Unit)|MTU]]
+		- K1 = 1
+		- K2 = 0
+		- K3 = 1
+		- K4 = 0
+		- K5 = 0
+	- Distance
+		- Feasible Distance
+			- This router's metric value to the destination
+		- Reported Distance
+			- Neighbor's metric value to the destination
+		- Successor
+			- Route with the lowest metric to the destination
+		- Feasible Successor
+			- Alternative route that meets feasibility condition 
+				- Reported distance is lower than the successors routes feasible distance
+- Unequal-Cost Load-Balancing
+	- Variance 1 : Only ECMP
+	- Variance * : Multiple of FD that can be balanced

@@ -1,0 +1,7 @@
+- Simultaneously provides [[CIA (Confidentiality, Integrity, Availability)|CIA]]
+- Unlike traditional methods that might require separate [[HMAC (Message Authentication Code)|MAC]], [[AEAD (Authenticated Encryption with Associated Data)|AEAD]] schemes include an authentication tag within the [[Encryption|encryption]] process
+- Allows you to authenticate data that is not [[Encryption|encrypted]], known as associated data
+	- Useful when you want to protect headers or metadata
+- Methods
+	- [[AES (Advanced Encryption Standard)|AES]]-[[GCMP (Galois-Counter Mode Protocol)|GCMP]] 
+	- [[ChaCha20]]-[[Poly1305]]

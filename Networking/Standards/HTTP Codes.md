@@ -1,0 +1,57 @@
+## Informational
+- 100
+	- Continue
+- 101
+	- Switching Protocols
+- 102
+	- Processing
+## Success
+- 200
+	- OK
+- 201
+	- Created
+- 202
+	- Accepted
+- 204
+	- No Content
+- 206
+	- Partial Content
+## Redirection
+- 300
+	- Multiple Choices
+- 302
+	- Found
+- 302
+	- Not Modified
+- 307
+	- Temporary Redirect
+## Client Error
+- 400
+	- Bad Request
+- 401
+	- Unauthorized
+- 403
+	- Forbidden
+- 404
+	- Not Found
+- 405
+	- Method Not Allowed
+- 408
+	- Request Timeout
+- 409
+	- Conflict
+- 410
+	- Gone
+## Server Error
+- 500
+	- Internal Server Error
+- 501
+	- Not Implemented
+- 502
+	- Bad Gateway
+- 503
+	- Service Unavailable
+- 504
+	- Gateway Timeout
+- 505
+	- HTTP Version Not Supported

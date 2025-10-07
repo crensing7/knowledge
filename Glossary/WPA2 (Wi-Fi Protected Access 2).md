@@ -1,0 +1,6 @@
+- Released in 2004
+- Encryption: [[CCMP (Counter Mode with Cipher Block Chaining Message Authentication Code Protocol)|CCMP]] 
+- Authentication: [[802.1X (Network Access Control)|802.1X]], [[PSK (Pre-Shared Key)|PSK]] 
+- Weaknesses
+	- Vulnerable to brute-force and dictionary attacks
+	- KRACK allows an attacker to replay and decrypt traffic by exploiting 4-way handshake

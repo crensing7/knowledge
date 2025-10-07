@@ -1,0 +1,2 @@
+- Used to facilitate half-duplex communications
+- Device will wait for other devices to stop transmitting before it transmits data itself

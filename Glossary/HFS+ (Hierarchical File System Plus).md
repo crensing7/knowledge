@@ -1,0 +1,3 @@
+- 1998 (macOS)
+- Journaling, unicode support
+- 8 EB max file size

@@ -1,0 +1,6 @@
+- Specific type of [[RAM]] that retains its contents even when the device is powered off
+- Usage
+	- System settings
+	- Boot-up instructions
+	- Configuration data 
+- Widely used in [[SSD (Solid State Drive)|SSDs]], [[USB (Universal Serial Bus)|USB drives]], memory cards

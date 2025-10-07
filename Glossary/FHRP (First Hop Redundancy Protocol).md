@@ -1,0 +1,9 @@
+- Allows for backup of [[Default Gateway]] in the event of a failure
+- Routers share virtual [[IP Address (Internet Protocol Address)|IP address]] and [[MAC Address (Media Access Control Address)|MAC address]], which is used as the default gateway on the clients
+- Routers negotiate who active and standby using various protocols
+	- [[HSRP (Hot Standby Router Protocol)|HSRP]]
+	- [[VRRP (Virtual Router Redundancy Protocol)|VRRP]]
+	- [[GLBP (Gateway Load Balancing Protocol)|GLBP]]
+- Current active router will not automatically give up its role, even if the former active router returns
+	- It is possible to configure the routers to do this if necessary
+- A different active [[Router]] may be chosen for each [[VLAN (Virtual LAN)|VLAN]]

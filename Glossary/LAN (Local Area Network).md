@@ -1,0 +1,19 @@
+- Single [[Broadcast Address|broadcast]] domain, including all devices within the domain
+- Network that connects computers and devices within a limited geographic area
+- Allows devices to communicate and share resources like files and printers
+- Features
+	- Limited range
+	- High speed
+	- Wired or Wireless
+	- Private
+	- Low Latency
+- Devices
+	- [[Switch]]
+	- [[Router]]
+	- [[Firewall]]
+	- [[WAP (Wireless Access Point)|AP]]
+	- [[NAS (Network Attached Storage)|NAS]]
+- Protocols
+	- [[Ethernet Standards]]
+	- [[Wi-Fi Standards]]
+	- [[TCP-IP Model]]

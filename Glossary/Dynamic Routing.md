@@ -1,0 +1,78 @@
+- Process by which [[Router|routers]] automatically determine the best path to reach a specific network or end host
+- If an interface goes down the [[Router|routers]] will automatically reconfigure themselves with a backup route
+- Routers can use protocols to advertise information about the routes they know and can access
+	- Form adjacencies with routers it is directly connected to
+- If multiple routes to a destination are learned, the router determines which route metric is superior and adds it to the routing table
+- Types
+	- [[IGP (Interior Gateway Protocol)|IGP]]
+	- [[EGP (Exterior Gateway Protocol)|EGP]] 
+- Method
+	- Distance Vector
+		- 'Routing by rumor'
+			- Router only knows information given by neighbor routers
+				- Known destination networks
+				- Metric to reach networks
+	- Link State
+		- Connectivity map
+			- Router advertises information about its interfaces
+			- Each router independently uses this map to calculate the best routes to each destination
+	- Path Vector
+- Metric
+	- Lowest metric is the best
+	- Used to compare routes learned via the same protocol
+	- ECMP (Equal Cost Multi-Path)
+		- Can also be done manually with static routes but usually occurs with dynamic routing
+		- Load-balancing occurs if there are two routes with the same 
+			- Protocol
+			- Destination
+			- Metric
+- Administrative Distance
+	- Used to determine which routing protocol is preferred
+	- A lower value is preferred and indicated that the routing protocol is considered more accurate
+	- Cisco Ranking Table
+		- Direct : 0
+		- Static : 1
+		- eBGP   : 20
+		- iEIGRP : 90
+		- IGRP   : 100
+		- OSPF   : 110
+		- IS-IS  : 115
+		- RIP    : 120
+		- eEIGRP : 170
+		- iBGP   : 200
+		- BROKEN : 255
+- Abbreviations
+	- Direct : C  
+	- Static : S 
+	- RIP    : R 
+	- BGP    : B
+	- EIGRP  : D
+	- eEIGRP : EX
+	- OSPF   : O
+	- EGP    : E
+	- IS-IS  : I
+- Protocols
+	- [[RIP (Routing Information Protocol)|RIP]] 
+		- Type   : Distance Vector
+		- Metric : Hop Count
+			- Each router in the path counts as one hop
+			- Total metric is the total number of hops to the destination
+	- [[EIGRP (Enhanced Interior Gateway Routing Protocol)|EIGRP]]
+		- Type   : Distance Vector
+		- Metric : Bandwidth
+			- Complex formula that can take into account many values
+			- Bandwidth of the slowest link in the route and the total delay of all links in the route are used
+	- [[OSPF (Open Shortest Path First)|OSPF]]
+		- Type   : Link State 
+		- Metric : Cost
+			- Cost of each link is calculated based on bandwidth
+			- Total metric is the total cost of each link in the route
+	- IS-IS
+		- Type   : Link State 
+		- Metric : Cost
+			- Cost of each link is not automatically calculated
+			- Total metric is the total cost of each link in the route
+
+
+
+

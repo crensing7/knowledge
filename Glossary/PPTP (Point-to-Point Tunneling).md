@@ -1,0 +1,12 @@
+- Developed by Microsoft, one of the oldest protocols
+- [[VPN (Virtual Private Network)|VPN]] protocol that enables secure communication between remote users and a private network by [[Tunnel|tunneling]] network traffic over the internet
+- Considered insecure now due to weak encryption
+- Features
+	- Encapsulates [[PPP (Point-to-Point Protocol)|PPP]]
+	- Supports basic encryption
+	- Low overhead, high performance
+	- Very compatible
+- Control
+	- [[TCP-UDP Ports|Port 1723]]-[[TCP (Transport Control Protocol)|TCP]]
+- Data
+	- [[IP Ports#^376550|IP Port 47]]

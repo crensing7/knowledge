@@ -1,0 +1,4 @@
+- Using different port number on [[OSI Model (Open Systems Interconnection Model)#^eda059|Layer 4]] to differentiate between different sessions in a connection between the same end hosts
+- Source Port is randomly chosen by the client PC so that the server knows how to return the data to the correct session
+- 65535 possible different ports
+- 

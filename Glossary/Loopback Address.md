@@ -1,0 +1,7 @@
+- Special [[IP Address (Internet Protocol Address)|IP address]] used by a device to refer to itself, known as [[Domain#^3c7c7c|localhost]]
+- Allows a system to send and receive network traffic to itself for testing and diagnostics
+- Can also be used to reach an endpoint given an interface failure
+- [[IP Address (Internet Protocol Address)#^5985f9|IPv4 Loopback]]
+	- 127.0.0.1/8
+- [[IP Address (Internet Protocol Address)#^978817|IPv6 Loopback]]
+	- ::1

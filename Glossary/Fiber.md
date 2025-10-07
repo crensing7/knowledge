@@ -1,0 +1,12 @@
+- Transmits data using light signals through fiber optic cables, offering the fastest and most reliable internet
+- Speeds up to 10 Gbps
+- Low latency
+- Symmetrical
+- Single Mode
+	- 9 micron core
+	- 1550 wavelength
+	- 80 km distance
+- Multi Mode
+	- 62.5 micron core
+	- 850 wavelength
+	- 2 km distance

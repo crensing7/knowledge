@@ -1,0 +1,8 @@
+- Jump server
+	- Provides access mechanism to a protected network
+	- Highly-secured
+	- [[SSH (Secure Shell)|SSH]]/[[Tunnel]]/[[VPN (Virtual Private Network)|VPN]]
+- [[Proxy]]
+- [[Load Balancer]]
+- Sensors/ Collectors
+	- Aggregate information from network devices

@@ -1,0 +1,14 @@
+- Updates
+- User account security
+	- Password policy
+	- Permission limitation
+- [[Encryption]]
+- FDE/EFS
+- [[VPN (Virtual Private Network)|VPN]]
+- Endpoints
+	- [[EDR (Endpoint Detection and Response)|EDR]] 
+	- Host firewall
+	- Host [[IDS (Intrusion Detection System)|IDS]]
+- Close ports and services
+- Change default passwords
+- Remove unnecessary software

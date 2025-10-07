@@ -1,0 +1,13 @@
+- Powerful and widely used [[Bootloader|bootloader]] for Linux and other Unix operating systems
+- Features
+	- Multi-Boot
+	- Configurable menu
+	- Kernel parameter editing
+	- Supports various filesystems
+	- Graphical and CLI interface
+- Process
+	- [[BIOS (Basic Input Output System)|BIOS]]/[[UEFI (Unified Extensible Firmware Interface)|UEFI]] INIT
+	- First part of GRUB is located in the [[MBR (Master Boot Record)|MBR]] or [[UEFI (Unified Extensible Firmware Interface)|EFI]] partition 
+	- Second part reads the configuration file grub.cfg
+		- Displays the boot menu
+		- Loads [[Kernel|kernel]] into [[RAM]] and transfers control

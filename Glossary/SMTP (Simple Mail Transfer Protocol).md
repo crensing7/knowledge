@@ -1,0 +1,5 @@
+- Standard protocol for sending emails across networks
+- Responsible for relaying email messages from [[Client|client]] to [[Glossary/Server|server]]
+- Works with [[POP3 (Post Office Protocol 3)|POP3]]/[[IMAP (Internet Message Access Protocol)|IMAP]]
+- [[TCP-UDP Ports#^2a9f75|Port 25]]-[[TCP (Transport Control Protocol)|TCP]]
+- Supports authentication, email queues, retry mechanisms

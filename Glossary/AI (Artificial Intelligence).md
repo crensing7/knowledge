@@ -1,0 +1,78 @@
+- Machine Learning
+	- Subset of AI that focuses on enabling computers to learn from data and improve without the need for explicit programming
+	- Algorithms identify patterns in data and make predictions or decisions based on the patterns
+	- Supervised Learning
+		- Model is trained on labeled data, where the correct answers are provided
+		- Strength
+			- Highly accurate when data is available
+			- Straightforward to understand and implement
+		- Weakness 
+			- Requires large datasets which are expensive and time consuming
+			- Output is limited to the labels in the training data
+	- Unsupervised Learning
+		- Model is trained on raw, unlabeled data and attempts to find patterns
+		- Strength
+			- No need for labeled data
+			- Reveals hidden patterns
+		- Weakness 
+			- Interpretation and labeling of results is required
+			- Less accurate
+	- Reinforcement Learning
+		- Model learns by interacting with an environment, receiving rewards or penalties based on its actions to maximize performance over time
+		- Strength
+			- Capable of learning complex behaviors
+			- Adapts to dynamic environments
+		- Weakness 
+			- Resource intensive
+			- Risk of suboptimal learning if reward system isn't properly designed
+	- Deep Learning
+		- Multi-layered neural networks handle large datasets and perform complex tasks like image recognition and natural language processing
+		- Strength
+			- Excels at handling large, unstructured datasets like images, audio and text
+			- Achieves state of the art performance
+		- Weakness 
+			- Resource intensive
+			- Difficult to interpret how it arrives at its decisions
+- AI Types
+	- Predictive
+		- Predict future outcomes or trends
+		- Applications
+			- Healthcare
+			- [[Network Security]]
+			- Traffic management
+			- Business forecasting
+			- Weather forecasting
+		- Strength
+			- Improves decision-making by providing actionable insights
+			- Detects potential problems before they occur
+		- Weakness
+			- Requires high-quality, relevant historical data
+			- Accuracy depends on how well the patterns in past data generalize to new scenarios
+	- Generative
+		- Create new content
+		- Applications
+			- Text generation
+			- Image generation
+			- Video generation
+		- Strength
+			- Great for creative tasks where human input is limited or time-consuming
+			- Enables automation of content creation across various fields
+		- Weakness
+			- Risk of misuse
+			- Generated content is only as good as the quality of the training material
+- Cisco Catalyst Center
+	- AI Network Analytics
+		- Uses AI to establish the baseline behavior of the network
+		- Provides insights and recommendations for optimizing network performance
+		- Continuously monitors the network to detect and predict anomalies
+	- MRE (Machine Reasoning Engine)
+		- Uses AI to perform root-cause analysis when network issues arise
+		- Suggest resolutions or takes automated corrective actions without requiring manual intervention
+		- Reduces downtime by identifying and resolving issues faster than traditional methods
+	- AI Endpoint Analytics
+		- Identifies and classifies devices on the network, providing detailed visibility
+		- Detects unauthorized devices or unusual behavior
+		- Simplifies device onboarding by automating profiling and segmentation
+	- RRM (Radio Resource Management)
+		- Optimizes wireless network performance by dynamically adjusting radio settings
+		- Uses AI to balance load, reduce interference, and improve coverage across wireless access points

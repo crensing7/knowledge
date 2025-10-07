@@ -1,0 +1,10 @@
+- Security mechanism that requires users to provides two or more independent authentication factors to verify their identity
+- Types
+	- Something you know
+	- Something you have
+	- Something you are
+- Methods
+	- [[TOTP (Time-Based One-Time Passwords)|TOTP]]
+	- Text/Email
+	- Hardware Security
+	- Push Notifications

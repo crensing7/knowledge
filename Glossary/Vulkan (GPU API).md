@@ -1,0 +1,4 @@
+- Cross-platform [[API (Application Programming Interface)|API]]
+- Direct control over resources
+- Parallel processing
+- More control, better performance, harder to utilize

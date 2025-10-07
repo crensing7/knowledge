@@ -1,0 +1,19 @@
+- Defines the actual methods to be used within [[802.1X (Network Access Control)|802.1X]]
+- TLS
+	- Requires server and every single client to have a [[Digital Certificate]]
+	- Most secure wireless authentication method, but very difficult to implement
+	- No need to authenticate within the [[Tunnel]], used for exchanging encryption key information
+- PEAP
+	- [[Digital Certificate]] sent from server to client
+	- Secure [[TLS (Transport Layer Security)|TLS]] [[Tunnel]] is established between the client and authentication server
+	- Client is authenticated within [[Tunnel]], [[MS-CHAPv2 (Microsoft CHAP)|MSCHAP]]
+- FAST
+	- Developed by Cisco
+	- PAC (Protected Access Credential) is generated and passed form the server to the client
+	- Secure [[TLS (Transport Layer Security)|TLS]] [[Tunnel]] is established between the client and authentication server
+	- Client and server communicate further within the [[Tunnel]] to authenticate the client
+- LEAP
+	- Developed by Cisco
+	- Clients must provide a username and password to authenticate
+	- Mutual authentication is provided by both the client and server sending a challenge phrase to each other
+	- Dynamic [[WEP (Wired Equivalent Privacy)|WEP]] keys are used, meaning this method is considered vulnerable

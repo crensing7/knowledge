@@ -1,0 +1,4 @@
+- Replay information that has already been sent across the network
+	- Cookies, Session IDs
+- Session Hijacking
+- Header Manipulation

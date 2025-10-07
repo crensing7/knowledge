@@ -1,0 +1,6 @@
+- Allows secure authentication without transmitting password
+- Operation
+	- User enters their password
+	- Server sends 'salt' to client
+	- Client derives key and sends to server
+	- Server verifies proof without knowing the password

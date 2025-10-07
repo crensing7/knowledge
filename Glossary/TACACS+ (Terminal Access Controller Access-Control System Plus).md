@@ -1,0 +1,7 @@
+- Cisco proprietary protocol for [[AAA (Authentication, Authorization, Accounting)|AAA]]
+- Very granular control over user permissions on network devices
+- Fully encrypted
+- [[TCP-UDP Ports#^961aea|Port 49]] - [[TCP (Transport Control Protocol)|TCP]]
+- Usage
+	- Managing logins to routers, switches, firewalls
+	- Allows different command-level access

@@ -1,0 +1,1 @@
+- Small patch or tweak applied to applications to make them work correctly on newer Windows versions

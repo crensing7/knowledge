@@ -1,0 +1,10 @@
+- Patching
+	- Monthly updates
+	- Third-party updates
+	- Auto-update
+	- Out-of-band updates
+- [[Encryption]]
+- Monitoring
+- [[Syslog]]
+- Least privilege
+- Configuration enforcement

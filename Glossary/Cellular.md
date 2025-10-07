@@ -1,0 +1,4 @@
+- Provides internet through mobile networks
+- 3G - 2 Mbps
+- 4G - 100 Mbps
+- 5G - 10 Gbps

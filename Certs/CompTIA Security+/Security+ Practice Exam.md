@@ -1,0 +1,50 @@
+- 1. 
+- 2. 
+- 3. 
+- 4. 
+- 5. 
+- 6. 
+- 7. 
+- 8. 
+- 9. 
+- 10. 
+- 11. 
+- 12. 
+- 13. 
+- 14. 
+- 15. 
+- 16. 
+- 17. 
+- 18. 
+- 19. 
+- 20. 
+- 21. 
+- 22. 
+- 23. 
+- 24. 
+
+- Security Controls
+- Encryption
+- Hashing
+- Digital Signatures
+- Digital Certificates
+- Threat Actor
+- Threat Vectors & Attack Surfaces
+- Social Engineering
+- Security Vulnerabilities
+- Malware Attacks
+- Network Attacks
+- Application Attacks
+- Indicators of Malicious Activity
+- Data Protection Concepts
+- Resilience & Recovery
+- Wireless Security Settings
+- Application Security
+- Vulnerability Management
+- Secure Network Protocols
+- Access Controls
+- Password Concepts
+- Incident Response Activities
+- Risk Management Concepts
+- Agreement Types
+- Penetration Testing

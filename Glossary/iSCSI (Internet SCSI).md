@@ -1,0 +1,9 @@
+- Storage networking protocol that allows devices to use block-level storage over a standard Ethernet network
+- Cheaper alternative to [[Fiber|fiber]]
+- Uses standard [[TCP-IP Model|TCP-IP]]
+- Supports authentication and security
+	- [[CHAP (Challenge Handshake Authentication Protocol)|CHAP]]
+	- [[IPSec (IP Security)|IPSec]]
+	- [[ACL (Access Control List)|ACL]]
+- Allows booting from [[SAN (Storage Attached Network)|SAN]]
+- [[TCP-UDP Ports|Port 3260]]-[[TCP (Transport Control Protocol)|TCP]]

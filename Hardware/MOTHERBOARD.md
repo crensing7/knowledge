@@ -1,0 +1,44 @@
+## Components
+- Socket
+	- [[LGA (Land Grid Array)|LGA]]
+	- [[PGA (Pin Grid Array)|PGA]]
+- Chipset
+	- Northbridge
+	- Southbridge
+- RAM Slots
+	- Dual-Channel
+	- Quad-Channel
+- Expansion Slots
+	- [[AGP (Accelerated Graphics Port)|AGP]]
+	- [[PCI (Peripheral Component Interconnect)|PCI]]
+	- [[PCIe (PCI Express)|PCIe]]
+- Storage Connectors
+	- [[IDE (Integrated Device Electronics)|IDE]]
+	- [[SCSI (Small Computer System Interface)|SCSI]]
+	- [[SATA (Serial Attached Technology Attachment)|SATA]]
+	- [[NVMe (Non-Volatile Memory Express)|NVMe]]
+## Operation
+- [[POST (Power-On Self-Test)|POST]]
+- [[XMP (Extreme Memory Profile)|XMP]]/[[DOCP (Direct Overclocking Memory Profile)|DOCP]]
+- Secure Boot
+	- Security features designed to ensure that only trusted software components are loaded during the system boot process
+- Fast Boot
+	- Saves the system in hibernation file which is then used to quickly reboot the system
+- Protected Mode
+	- Provides a more advanced and secure environment compared to real mode
+	- Hardware-based memory protection
+	- Support virtual memory
+	- Privilege levels that define the level of access that a program has over system resources
+- Real Mode
+	- Primarily used by legacy operating systems
+	- Limited 1MB memory addressing
+	- No memory protection or privilege levels
+## Performance
+- [[PCIe (PCI Express)|PCIe]] version and lane count
+- Memory channels and speed
+- Additional features
+- Form Factor
+	- ATX
+	- Micro-ATX
+	- Mini-ITX
+	- E-ATX

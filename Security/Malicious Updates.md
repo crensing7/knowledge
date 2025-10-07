@@ -1,0 +1,3 @@
+- Always keep your operating system and applications updated
+	- Not every update is equally secure
+	- Most systems will required digital signature from trusted source to run application

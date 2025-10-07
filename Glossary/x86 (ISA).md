@@ -1,0 +1,9 @@
+- Used in most personal computers (Intel, AMD)
+- CISC (Complex Instruction Set Computing)
+	- Large set of instructions
+	- Can execute complex tasks in single instruction
+	- Backwards compatible
+	- Supports various addressing modes
+		- Immediate, Register, Direct, Indirect, etc.
+	- Numerous extensions for multimedia processing
+		- MMX, SSE, SEE2, AVX

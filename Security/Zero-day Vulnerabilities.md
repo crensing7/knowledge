@@ -1,0 +1,2 @@
+- Many applications have vulnerabilities we just haven't found them yet
+- Race between patching and exploiting when found

@@ -1,0 +1,2 @@
+- Extension of [[HTTP (Hypertext Transfer Protocol)|HTTP]] that allows users to create, edit, move, delete files on a remote web server, similar to a network drive
+- Enables collaborative document editing and file management over the internet

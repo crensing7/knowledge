@@ -1,0 +1,6 @@
+- Type      : Symmetric
+- Key Length: 256-bit
+- Operates as a stream cipher, encrypts one byte at a time
+- Weaknesses
+	- Algorithm can be easily broken
+	- Attackers can derive the data from repeated usage

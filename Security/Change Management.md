@@ -1,0 +1,28 @@
+- Formal process for managing change
+	- Avoid downtime, confusion, mistakes
+- Typical process
+	- Complete the request
+	- Determine the purpose
+	- Identify the scope
+	- Schedule a date and time
+	- Determine affected systems
+	- Analyze the risk
+	- Get approval
+	- End-user acceptance
+- Three parties
+	- Data owner
+		- Controls data, doesn't make change
+	- Change committee 
+		- Executes change
+		- Ensures the process is followed and acceptable
+	- Stakeholders
+		- Who is impacted by the change
+- Impact analysis
+	- Determine risk value
+		- Risk of making change
+		- Risk of not making change
+- Backout plan
+	- Ability to revert original configuration
+- Maintenance Window
+	- When will the changes be made
+	- Least disruption to standard workflow

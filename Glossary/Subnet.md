@@ -1,0 +1,22 @@
+- 32-bit number used in [[IP Address (Internet Protocol Address)#^5985f9|IPv4 networking]] to divide an [[IP Address (Internet Protocol Address)|IP Address]] into network and [[Host|host]] portions
+- May use [[CIDR (Classless Inter-Domain Routing)|CIDR]] notation
+- Classless
+	- 2^(network bits)  = Max subnets
+	- 2^(host bits) - 2 = Usable hosts
+		- First address 
+			- Network Address, is not assigned to host
+		- Last address
+			- [[Broadcast Address]]
+- Classful
+	- Class A
+		- /8 
+		- 255.xxx.xxx.xxx
+		- 16,777,214 [[Host|hosts]]
+	- Class B 
+		- /16 
+		- 255.255.xxx.xxx
+		- 65,534 [[Host|hosts]]
+	- Class C
+		- /24
+		- 255.255.255.xxx
+		- 254 [[Host|hosts]]

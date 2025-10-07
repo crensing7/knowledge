@@ -1,0 +1,3 @@
+- Firefox transparent PDF background with NVIDIA drivers
+	- about:config
+	- gfx.canvas.accelerated=false

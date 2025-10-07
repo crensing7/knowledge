@@ -1,0 +1,29 @@
+- [[OSI Model (Open Systems Interconnection Model)#^ab329c|Layer 3]] [[QoS (Quality of Service)|QoS]] marking that prioritizes network traffic
+- Replaces older [[IPP (IP Precedence)|IPP]] method that only had 3 bits 
+- 6 bits
+- DF (Best Effort)
+	- 000000
+- EF (Expedited Forwarding)
+	- 101110 : 46
+- AF (Assured Forwarding)
+	- xxx.yy.0
+	- 4 classes     : x
+		- Higher better
+	- 3 drop levels : y
+		- Lower better
+- CS (Class Selector)
+	- 8 values
+	- Backwards compatibility with [[IPP (IP Precedence)|IPP]]
+	- xxx.000
+- Standards (RFC 4954)
+	- Voice              : EF
+	- Interactive video  : AF4x
+	- Streaming video    : AF3x
+	- High priority data : AF2x
+	- Best effort        : DF
+- Trust Boundaries
+	- Defines where devices trust the markings of received messages
+	- Markings may need to be changed if the received message is not from a trusted location
+	- Prevents end users from changing their own computers to run high priority
+	- Should be enabled close to end devices so that real services are trusted
+		- Generally on IP phones

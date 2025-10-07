@@ -1,0 +1,7 @@
+- Originally meant to be a markup language, (Yet Another Markup Language)
+- Whitespace is significant
+- Very human-readable
+- Used by the network automation tool [[Ansible]]
+- Starts with ---
+- List -
+- key:value

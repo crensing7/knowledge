@@ -1,0 +1,12 @@
+- Secure connection between two networks over an existing network, often used for [[VPN (Virtual Private Network)|VPNs]]
+- Operation
+	- Encapsulation
+		- Data is wrapped in an additional header
+	- Encryption
+		- Optional security
+	- Transmission
+		- Data is sent over the tunnel between endpoints
+	- De-encapsulation
+		- Receiving device extracts the data
+- Protocol
+	- [[L2TP (Layer 2 Tunneling Protocol)|L2TP]], [[PPTP (Point-to-Point Tunneling)|PPTP]], [[IPSec (IP Security)|IPSec]]

@@ -1,0 +1,11 @@
+- Dedicated storage device connected to a network, allowing multiple users and devices to access, share, and store data remotely over a [[LAN (Local Area Network)|LAN]]
+- Data is accessed through a network share
+- Features
+	- Centralized storage
+	- Accessible from multiple devices
+		- [[SMB (Server Message Block)|SMB]], [[NFS (Network File System)|NFS]], [[FTP (File Transfer Protocol)|FTP]], or [[WebDAV (Web Distributed Authoring and Versioning)|WebDAV]]
+	- [[RAID (Redundant Array of Independent Disks)|RAID]] support
+	- Scalable
+	- User authentication and permissions
+	- Remote access
+	- Low power consumption

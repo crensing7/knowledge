@@ -1,0 +1,5 @@
+- Algorithms are secure
+- Implementation is wrong
+	- Hash collision
+	- Downgrade attack
+		- [[SSL (Secure Sockets Layer)|SSL]] stripping

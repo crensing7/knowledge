@@ -1,0 +1,8 @@
+- Storage addressing system for physical hard drives
+- Cylinder
+	- Vertical stack of tracks on all platters
+- Head
+	- Read/write head
+- Sector
+	- Subdivision of track
+- Cylinder : 255, Head : 128, Sector : 64

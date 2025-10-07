@@ -1,0 +1,3 @@
+- Stores data in flip-flops
+- No refreshing needed
+- Faster but more expensive

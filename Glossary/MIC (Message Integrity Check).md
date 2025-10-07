@@ -1,0 +1,4 @@
+- Detects data tampering in Wi-Fi packets
+- Prevents packet injection attacks by verifying data integrity though hashing
+- MIC Attack
+	- Attackers could exploit weaknesses in TKIP and inject malicious packets

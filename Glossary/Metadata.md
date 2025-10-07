@@ -1,0 +1,4 @@
+- Provides descriptive information about a file, document, or digital object
+- Provides details about files
+- Explains how different data elements relate to each other
+- Contains technical or legal information
