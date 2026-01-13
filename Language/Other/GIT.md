@@ -71,6 +71,12 @@
 	- Reset to previous commit
 - git diff
 	- Shows differences between current and commit
+## Filter-Repo (change commit history)
+- Create mailmap file
+```
+New Name <new@email.com> <old@email.com>
+```
+- git filter-repo --use-mailmap
 
 
 

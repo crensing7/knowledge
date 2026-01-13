@@ -27,7 +27,7 @@ for (i=0; c = getchar(); ++i) {
 	- Used to terminate string arrays
 - For loop can be used just as iterator
 	- Doesn't need inside function
-- Assigments 
+- Assignments 
 	- Read from RIGHT to LEFT
 	- ( x = y = 0 )	
 	- ( x = ( y = 0 ) )

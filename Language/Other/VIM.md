@@ -146,6 +146,10 @@
         - Conjoin lines with no spaces
     - g&
         - Re-run substitution command on entire document
+    - gt
+        - Next tab
+    - gT
+        - Prev tab
     - gCtrl-A
         - Outputs sequential numbers in selected column
 ### Replace/Change
@@ -226,6 +230,8 @@
     - Open explorer in vertical pane
 - :Texplore
     - Open explorer in new tab
+- :Lexplore
+    - Open explorer in sidebar
 - :cd
     - Print current directory
 - :put=range(i,j,step)
@@ -299,7 +305,11 @@
     - Set unix line endings
 - set fileformat=dox
     - Set windows line endings
-
+## Netrw
+- gn
+    - Reset current dir to top level of tree view
+- Ctrl-w [j, k]
+    - Switch between splits
 
 
 

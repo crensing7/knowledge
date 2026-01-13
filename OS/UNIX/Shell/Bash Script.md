@@ -10,6 +10,8 @@
 		- x = 'string'
 	- Numbers
 		- x = 9999
+    - Range
+        - y = {0..100}
 - Shell
 	- Reference
 		- $variable
@@ -47,11 +49,6 @@
 			- If parameter is unset, set to \[word]
 		- ${parameter:?\[word]}
 			- If parameter is unset, returns \[word] error message
-- Syntax
-	- Range
-		- y = {0..100}
-	- String Formatting
-		- printf '%s %03d' $i $j
 - Logical Operators
 	- \[command1] ; \[command2]
 	    - Do command1, then command2
@@ -119,3 +116,21 @@ case [$variable] in
 esac
 
 ```
+- Formatting
+    - String
+        - printf '%s %03d' $i $j
+        - %s
+            String
+        - %d
+            Number
+    - Trim
+        - printf "${s\[type]\[glob]}
+        - Types
+            - #  (Prefix short)
+            - ## (Prefix long)
+            - %  (Suffix short)
+            - %% (Suffix long)
+
+
+
+
